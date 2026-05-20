@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Pre-Board Easy Answers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0B0F1A;
+            --card: rgba(22, 30, 50, 0.8);
+            --border: rgba(255,255,255,0.08);
+            --text: #E2E8F0;
+            --muted: #94A3B8;
+            --accent1: #6366F1;
+            --accent2: #EC4899;
+            --green: #10B981;
+            --red: #EF4444;
+            --amber: #F59E0B;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            padding: 40px 20px;
+            background-image:
+                radial-gradient(ellipse at 10% 10%, rgba(99,102,241,0.12) 0%, transparent 50%),
+                radial-gradient(ellipse at 90% 90%, rgba(16,185,129,0.10) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+        .container { max-width: 950px; margin: 0 auto; }
+
+        .header { text-align: center; margin-bottom: 50px; }
+        .header h1 {
+            font-size: 2.5rem; font-weight: 700; letter-spacing: -1.5px;
+            background: linear-gradient(135deg, #10B981, #6366F1);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+        .header .sub { color: var(--muted); font-size: 1.05rem; }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 30px 32px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+            transition: transform 0.25s, border-color 0.25s;
+        }
+        .card:hover { transform: translateY(-2px); border-color: rgba(99,102,241,0.3); }
+
+        .badge {
+            display: inline-block; padding: 4px 14px; border-radius: 20px;
+            font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 1.5px; margin-bottom: 16px;
+        }
+        .badge-red { background: rgba(239,68,68,0.12); color: var(--red); border: 1px solid rgba(239,68,68,0.4); }
+        .badge-amber { background: rgba(245,158,11,0.12); color: var(--amber); border: 1px solid rgba(245,158,11,0.4); }
+        .badge-green { background: rgba(16,185,129,0.12); color: var(--green); border: 1px solid rgba(16,185,129,0.4); }
+
+        h2 {
+            font-size: 1.3rem; color: #fff; margin-bottom: 18px;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--border); padding-bottom: 14px;
+        }
+        h3 { font-size: 1.05rem; color: #a5b4fc; margin: 22px 0 10px; }
+        h4 { font-size: 0.95rem; color: #f0abfc; margin: 16px 0 8px; }
+        .marks-tag {
+            background: rgba(255,255,255,0.08); padding: 4px 12px;
+            border-radius: 20px; font-size: 0.75rem; color: var(--muted); font-weight: 400;
+        }
+
+        p { color: var(--muted); margin-bottom: 12px; font-size: 0.95rem; }
+        strong { color: #fff; }
+        em { color: #fbbf24; font-style: normal; }
+
+        ul, ol { color: var(--muted); padding-left: 20px; font-size: 0.95rem; }
+        li { margin-bottom: 8px; }
+
+        .highlight-box {
+            background: rgba(99,102,241,0.08);
+            border: 1px solid rgba(99,102,241,0.2);
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin: 15px 0;
+        }
+        .highlight-box p { margin-bottom: 6px; }
+
+        .tip-box {
+            background: rgba(16,185,129,0.08);
+            border: 1px solid rgba(16,185,129,0.2);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin: 15px 0;
+            font-size: 0.9rem;
+            color: #6ee7b7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.9rem;
+        }
+        th {
+            background: rgba(99,102,241,0.15);
+            color: #c7d2fe;
+            padding: 10px 14px;
+            text-align: left;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        td {
+            padding: 10px 14px;
+            border: 1px solid rgba(255,255,255,0.06);
+            color: var(--muted);
+        }
+        tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+
+        pre {
+            background: rgba(0,0,0,0.5);
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid rgba(255,255,255,0.05);
+            color: #e2e8f0;
+            font-size: 0.85rem;
+            font-family: 'Courier New', monospace;
+            line-height: 1.5;
+            margin: 12px 0;
+        }
+
+        .divider { border: none; border-top: 1px solid rgba(255,255,255,0.06); margin: 45px 0 35px; }
+
+        .section-title {
+            font-size: 1.5rem; font-weight: 700; color: #fff;
+            margin-bottom: 25px; padding-left: 15px;
+            border-left: 3px solid var(--accent1);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>SAD (CSC 315) — Easy Answers</h1>
+        <p class="sub">Read, understand, then write in your own words in the exam</p>
+    </div>
+
+    <!-- ================================================================ -->
+    <h3 class="section-title">🚨 Guaranteed Questions — Learn These First</h3>
+    <!-- ================================================================ -->
+
+    <!-- Q1: DFD -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 10 Marks</span>
+        <h2>1. Data Flow Diagram (DFD) — Level 0, 1, 2, 3</h2>
+
+        <h3>What is a DFD?</h3>
+        <p>A DFD is a simple diagram that shows <strong>how data moves through a system</strong>. Think of it like a map showing where information comes from, what happens to it, and where it goes.</p>
+
+        <h3>The 4 Symbols You Must Know:</h3>
+        <table>
+            <tr><th>Symbol</th><th>Shape</th><th>Meaning</th><th>Example</th></tr>
+            <tr><td>External Entity</td><td>Rectangle / Square</td><td>Person or system OUTSIDE our system that sends or receives data</td><td>Customer, Bank</td></tr>
+            <tr><td>Process</td><td>Circle / Rounded Rectangle</td><td>An action that TRANSFORMS data</td><td>"Validate Order", "Calculate Total"</td></tr>
+            <tr><td>Data Store</td><td>Open-ended rectangle (two lines)</td><td>Where data is SAVED</td><td>Student Database, Order File</td></tr>
+            <tr><td>Data Flow</td><td>Arrow</td><td>DIRECTION data moves</td><td>Order Details →</td></tr>
+        </table>
+
+        <h3>The Levels — Think of it as Zooming In:</h3>
+        <div class="highlight-box">
+            <p><strong>Level 0 (Context Diagram):</strong> The most zoomed-out view. Your ENTIRE system is just <em>one single circle</em> in the middle. Around it, you draw the external entities (users, other systems) and show what data goes in and comes out. <strong>No data stores at this level.</strong></p>
+            <p><strong>Level 1:</strong> You "explode" (break open) that one circle into its <em>major processes</em> (3-7 processes typically). Now you also show the main data stores.</p>
+            <p><strong>Level 2:</strong> Pick one complex process from Level 1 and break IT open into its sub-processes.</p>
+            <p><strong>Level 3:</strong> Pick one complex process from Level 2 and break it further down. Each level adds more detail.</p>
+        </div>
+
+        <h3>Example: Online Ordering System (2023 Exam)</h3>
+
+        <h4>Level 0 (Context Diagram):</h4>
+        <pre>
+  [Customer] ---Order Details--→ (Online Ordering System) ---Delivery Info--→ [Carrier]
+  [Customer] ←--Order Status----  (Online Ordering System) ←--Stock Info----- [Warehouse]
+        </pre>
+        <p>Just ONE big circle for the entire system, with external entities around it.</p>
+
+        <h4>Level 1 (Major Processes):</h4>
+        <pre>
+  [Customer] --Order--→ (1.0 Place Order) --Order Details--→ D1: Order Database
+                         (2.0 Process Order) ←--reads--→ D1: Order Database
+                         (2.0 Process Order) --Pick List--→ [Warehouse]
+                         (3.0 Ship Order) ←--Packed Items-- [Warehouse]
+                         (3.0 Ship Order) --Shipment--→ [Carrier]
+                         (4.0 Track Order) --Status--→ [Customer]
+        </pre>
+
+        <h4>Level 2 (Expanding "2.0 Process Order"):</h4>
+        <pre>
+  (2.1 Verify Payment) ←--Payment Info-- D1: Order DB
+  (2.1 Verify Payment) --Verified Order--→ (2.2 Check Inventory)
+  (2.2 Check Inventory) ←--Stock Level-- D2: Inventory DB
+  (2.2 Check Inventory) --Pick List--→ (2.3 Generate Pick List)
+  (2.3 Generate Pick List) --Pick List--→ [Warehouse]
+        </pre>
+
+        <h4>Level 3 (Expanding "2.2 Check Inventory"):</h4>
+        <pre>
+  (2.2.1 Read Item Qty) ←-- D2: Inventory DB
+  (2.2.1 Read Item Qty) --Qty--→ (2.2.2 Compare with Order Qty)
+  (2.2.2 Compare) --Sufficient--→ (2.2.3 Reserve Stock)
+  (2.2.2 Compare) --Insufficient--→ (2.2.4 Generate Back-Order)
+        </pre>
+
+        <div class="tip-box">💡 <strong>Exam Tip:</strong> You don't need to memorize a specific scenario. Just learn the METHOD. When you see any scenario in the exam, identify: Who are the external entities? What are the major processes? What data is stored? Then draw level by level.</div>
+    </div>
+
+    <!-- Q2: Maintenance -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 10 Marks</span>
+        <h2>2. Software Maintenance — Types &amp; Costs</h2>
+
+        <h3>What is Software Maintenance?</h3>
+        <p>After software is built and delivered, the work isn't over. <strong>Maintenance</strong> is all the work done on the software AFTER it goes live. Think of it like maintaining a car — you need to fix breakdowns, adapt to new roads, improve performance, and prevent future problems.</p>
+
+        <h3>The 4 Types of Maintenance (Memorize This!):</h3>
+        <table>
+            <tr><th>Type</th><th>What It Means (Simple)</th><th>Example</th><th>% of Cost</th></tr>
+            <tr><td><strong>Corrective</strong></td><td>Fixing bugs and errors found after delivery</td><td>Login page crashes on Safari — fix it</td><td>~20%</td></tr>
+            <tr><td><strong>Adaptive</strong></td><td>Changing software to work with new environment</td><td>Updating the app to work on Windows 11 or a new database version</td><td>~25%</td></tr>
+            <tr><td><strong>Perfective</strong></td><td>Adding new features or improving performance based on user requests</td><td>Users want a "dark mode" option — add it</td><td>~50%</td></tr>
+            <tr><td><strong>Preventive</strong></td><td>Changing code NOW to prevent problems LATER</td><td>Cleaning up messy code, adding comments, restructuring database before it becomes too slow</td><td>~5%</td></tr>
+        </table>
+
+        <div class="highlight-box">
+            <p><strong>Key Fact for Exam:</strong> Perfective maintenance takes the <em>largest share (~50%)</em> of the total maintenance cost. This means most maintenance effort goes into improving and adding features, not fixing bugs!</p>
+            <p><strong>Another Key Fact:</strong> Maintenance typically consumes <em>60-80% of the total software lifecycle cost</em>. So building the software is only 20-40% of the work!</p>
+        </div>
+
+        <h3>Managing the Maintenance Lifecycle:</h3>
+        <ol>
+            <li><strong>Change Request:</strong> User submits a request (bug report, feature request)</li>
+            <li><strong>Impact Analysis:</strong> Team analyzes how much work and what parts of the system will be affected</li>
+            <li><strong>Planning:</strong> Schedule the change, allocate resources</li>
+            <li><strong>Implementation:</strong> Make the actual code changes</li>
+            <li><strong>Testing:</strong> Test the changes thoroughly (regression testing — make sure old stuff still works)</li>
+            <li><strong>Delivery:</strong> Release the updated software</li>
+            <li><strong>Documentation:</strong> Update all documentation to reflect changes</li>
+        </ol>
+
+        <h3>Why is Maintenance Expensive?</h3>
+        <ul>
+            <li>Understanding old code written by someone else is hard</li>
+            <li>Documentation is often outdated or missing</li>
+            <li>Changes in one part can break another part (ripple effect)</li>
+            <li>The original developers may have left the team</li>
+        </ul>
+    </div>
+
+    <!-- Q3: Normalization -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 5 Marks</span>
+        <h2>3. Database Normalization &amp; 3NF</h2>
+
+        <h3>Why Do We Need Normalization?</h3>
+        <p>Imagine a table where you store a student's name, roll number, course, and teacher — all in one big table. If "Binesh" takes 3 courses, his name and roll number are written 3 times! This causes:</p>
+        <ul>
+            <li><strong>Redundancy:</strong> Same data stored multiple times — wastes space</li>
+            <li><strong>Update Anomaly:</strong> If Binesh changes his phone number, you must update it in ALL 3 rows (easy to miss one)</li>
+            <li><strong>Insertion Anomaly:</strong> Can't add a new course unless a student enrolls in it</li>
+            <li><strong>Deletion Anomaly:</strong> If the last student drops a course, you lose the course info too</li>
+        </ul>
+        <p><strong>Normalization</strong> solves this by breaking one big messy table into smaller, cleaner tables.</p>
+
+        <h3>The Normal Forms — Step by Step:</h3>
+
+        <h4>Original Messy Table (Unnormalized):</h4>
+        <table>
+            <tr><th>StudentID</th><th>Name</th><th>Courses</th><th>Instructor</th><th>Department</th></tr>
+            <tr><td>101</td><td>Ram</td><td>Math, Science</td><td>Mr. A, Mrs. B</td><td>Engineering</td></tr>
+            <tr><td>102</td><td>Sita</td><td>English</td><td>Mr. C</td><td>Arts</td></tr>
+        </table>
+        <p>❌ Problem: "Courses" column has multiple values in one cell!</p>
+
+        <h4>1NF (First Normal Form) — No multi-valued cells:</h4>
+        <p><strong>Rule:</strong> Each cell must contain only ONE value (atomic). Split multi-valued fields into separate rows.</p>
+        <table>
+            <tr><th>StudentID</th><th>Name</th><th>Course</th><th>Instructor</th><th>Department</th></tr>
+            <tr><td>101</td><td>Ram</td><td>Math</td><td>Mr. A</td><td>Engineering</td></tr>
+            <tr><td>101</td><td>Ram</td><td>Science</td><td>Mrs. B</td><td>Engineering</td></tr>
+            <tr><td>102</td><td>Sita</td><td>English</td><td>Mr. C</td><td>Arts</td></tr>
+        </table>
+        <p>✅ Now each cell has one value. But Ram's name is repeated — redundancy!</p>
+
+        <h4>2NF (Second Normal Form) — No partial dependency:</h4>
+        <p><strong>Rule:</strong> Must be in 1NF + every non-key column must depend on the <em>entire</em> primary key, not just part of it.</p>
+        <p>Here the composite key is (StudentID, Course). But "Name" and "Department" depend on StudentID alone — they don't need Course. So split:</p>
+        <p><strong>Student Table:</strong></p>
+        <table>
+            <tr><th>StudentID (PK)</th><th>Name</th><th>Department</th></tr>
+            <tr><td>101</td><td>Ram</td><td>Engineering</td></tr>
+            <tr><td>102</td><td>Sita</td><td>Arts</td></tr>
+        </table>
+        <p><strong>Enrollment Table:</strong></p>
+        <table>
+            <tr><th>StudentID (FK)</th><th>Course</th><th>Instructor</th></tr>
+            <tr><td>101</td><td>Math</td><td>Mr. A</td></tr>
+            <tr><td>101</td><td>Science</td><td>Mrs. B</td></tr>
+            <tr><td>102</td><td>English</td><td>Mr. C</td></tr>
+        </table>
+
+        <h4>3NF (Third Normal Form) — No transitive dependency:</h4>
+        <p><strong>Rule:</strong> Must be in 2NF + no non-key column should depend on another non-key column.</p>
+        <p>In the Enrollment table, "Instructor" depends on "Course" (not on StudentID). So <em>Course → Instructor</em> is a transitive dependency. Split again:</p>
+        <p><strong>Enrollment Table (cleaned):</strong></p>
+        <table>
+            <tr><th>StudentID (FK)</th><th>Course (FK)</th></tr>
+            <tr><td>101</td><td>Math</td></tr>
+            <tr><td>101</td><td>Science</td></tr>
+            <tr><td>102</td><td>English</td></tr>
+        </table>
+        <p><strong>Course Table (new):</strong></p>
+        <table>
+            <tr><th>Course (PK)</th><th>Instructor</th></tr>
+            <tr><td>Math</td><td>Mr. A</td></tr>
+            <tr><td>Science</td><td>Mrs. B</td></tr>
+            <tr><td>English</td><td>Mr. C</td></tr>
+        </table>
+        <p>✅ Now every non-key column depends ONLY on the primary key. No redundancy. No anomalies. This is 3NF!</p>
+
+        <div class="tip-box">💡 <strong>Easy Memory Trick:</strong> "The key, the whole key, and nothing but the key — so help me Codd." <br>1NF = the key (unique rows), 2NF = the whole key (no partial dep), 3NF = nothing but the key (no transitive dep).</div>
+    </div>
+
+    <!-- Q4: NPV -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 5 Marks (Free Marks!)</span>
+        <h2>4. Net Present Value (NPV) Calculation</h2>
+
+        <h3>The Question (Same Numbers BOTH Years!):</h3>
+        <p>Benefits = $85,000/year, One-time costs = $75,000, Recurring costs = $35,000/year, Discount rate = 12%, Time = 5 years.</p>
+
+        <h3>What is NPV? (Simple Explanation)</h3>
+        <p>₹100 today is worth MORE than ₹100 next year (because of inflation, interest, etc.). NPV calculates the <em>current value</em> of all future money — both what you'll earn (benefits) and what you'll spend (costs). If NPV &gt; 0, the project is profitable!</p>
+
+        <h3>The Formula:</h3>
+        <div class="highlight-box">
+            <p><strong>Discount Factor for Year n</strong> = 1 / (1 + rate)<sup>n</sup></p>
+            <p><strong>Present Value</strong> = Future Amount × Discount Factor</p>
+            <p><strong>Net Cash Flow per Year</strong> = Benefits − Costs</p>
+        </div>
+
+        <h3>Step-by-Step Calculation:</h3>
+
+        <h4>Year 0 (Today):</h4>
+        <p>Benefits = $0, Costs = $75,000 (one-time) + $35,000 (recurring) = $110,000</p>
+        <p>Net Cash Flow = $0 − $110,000 = <strong>−$110,000</strong></p>
+        <p>Discount Factor = 1/(1.12)<sup>0</sup> = 1.0000</p>
+        <p>PV = −$110,000 × 1.0 = <strong>−$110,000</strong></p>
+
+        <h4>Years 1 through 5:</h4>
+        <p>Each year: Benefits = $85,000, Costs = $35,000 (recurring only), Net = $85,000 − $35,000 = <strong>$50,000</strong></p>
+
+        <table>
+            <tr><th>Year</th><th>Net Cash Flow</th><th>Discount Factor (1/1.12^n)</th><th>Present Value</th></tr>
+            <tr><td>0</td><td>−$110,000</td><td>1.0000</td><td><strong>−$110,000.00</strong></td></tr>
+            <tr><td>1</td><td>$50,000</td><td>0.8929</td><td><strong>$44,645.00</strong></td></tr>
+            <tr><td>2</td><td>$50,000</td><td>0.7972</td><td><strong>$39,860.00</strong></td></tr>
+            <tr><td>3</td><td>$50,000</td><td>0.7118</td><td><strong>$35,590.00</strong></td></tr>
+            <tr><td>4</td><td>$50,000</td><td>0.6355</td><td><strong>$31,775.00</strong></td></tr>
+            <tr><td>5</td><td>$50,000</td><td>0.5674</td><td><strong>$28,370.00</strong></td></tr>
+            <tr><td colspan="3" style="text-align:right; font-weight: bold; color: #fff;">Total NPV =</td><td style="color: #10b981; font-weight: bold;">$70,240.00</td></tr>
+        </table>
+
+        <div class="highlight-box">
+            <p><strong>Conclusion:</strong> NPV = <em>$70,240</em> which is <strong>positive</strong>. Therefore, the information system IS worth investing in — it will generate more value than it costs over 5 years.</p>
+        </div>
+
+        <div class="tip-box">💡 <strong>Exam Tip:</strong> Just memorize the discount factors for 12%: Year 1 = 0.8929, Year 2 = 0.7972, Year 3 = 0.7118, Year 4 = 0.6355, Year 5 = 0.5674. Multiply and add. That's it — guaranteed 5 marks!</div>
+    </div>
+
+    <!-- Q5: Decision Table & Tree -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 5 Marks</span>
+        <h2>5. Decision Table &amp; Decision Tree</h2>
+
+        <h3>What are These?</h3>
+        <p>Both are tools to organize complex <strong>IF-THEN business rules</strong> into a clear, visual format. The difference is just the shape:</p>
+        <ul>
+            <li><strong>Decision Table</strong> = organized like a SPREADSHEET (rows &amp; columns)</li>
+            <li><strong>Decision Tree</strong> = organized like a TREE (branches going left to right)</li>
+        </ul>
+
+        <h3>Example: Payroll System (2023 Exam)</h3>
+        <p><strong>Rules:</strong> If salaried → pay basic salary. If hourly and hours &lt; 40 → pay hourly wages + absence report. If hourly and hours = 40 → pay hourly wages only. If hourly and hours &gt; 40 → pay hourly + overtime wages.</p>
+
+        <h4>Decision Table:</h4>
+        <table>
+            <tr><th>Conditions</th><th>Rule 1</th><th>Rule 2</th><th>Rule 3</th><th>Rule 4</th></tr>
+            <tr><td>Employee Type = Salaried?</td><td>Y</td><td>N</td><td>N</td><td>N</td></tr>
+            <tr><td>Hours &lt; 40?</td><td>—</td><td>Y</td><td>N</td><td>N</td></tr>
+            <tr><td>Hours = 40?</td><td>—</td><td>N</td><td>Y</td><td>N</td></tr>
+            <tr><td>Hours &gt; 40?</td><td>—</td><td>N</td><td>N</td><td>Y</td></tr>
+            <tr><th>Actions</th><th></th><th></th><th></th><th></th></tr>
+            <tr><td>Pay Basic Salary</td><td>✔</td><td></td><td></td><td></td></tr>
+            <tr><td>Pay Hourly Wages</td><td></td><td>✔</td><td>✔</td><td>✔</td></tr>
+            <tr><td>Generate Absence Report</td><td></td><td>✔</td><td></td><td></td></tr>
+            <tr><td>Pay Overtime Wages</td><td></td><td></td><td></td><td>✔</td></tr>
+        </table>
+
+        <h4>Decision Tree:</h4>
+<pre>
+Employee Type?
+├── Salaried ──→ Pay Basic Salary
+└── Hourly ──→ Hours Worked?
+                ├── &lt; 40 ──→ Pay Hourly Wages + Generate Absence Report
+                ├── = 40 ──→ Pay Hourly Wages Only
+                └── &gt; 40 ──→ Pay Hourly Wages + Pay Overtime Wages
+</pre>
+
+        <h3>Example: Loan Approval (2024 Exam)</h3>
+        <p><strong>Rules:</strong></p>
+        <ul>
+            <li>Credit &gt; 750 AND Income &gt; $50,000 AND Employed → Approve Loan</li>
+            <li>Credit 600-750 AND Income &gt; $30,000 AND Employed → Review Further</li>
+            <li>Credit &lt; 600 OR Income &lt; $30,000 OR Unemployed → Deny Loan</li>
+        </ul>
+
+        <h4>Decision Table:</h4>
+        <table>
+            <tr><th>Conditions</th><th>Rule 1</th><th>Rule 2</th><th>Rule 3</th></tr>
+            <tr><td>Credit Score &gt; 750?</td><td>Y</td><td>N</td><td>N</td></tr>
+            <tr><td>Credit Score 600-750?</td><td>—</td><td>Y</td><td>N</td></tr>
+            <tr><td>Income &gt; $50,000?</td><td>Y</td><td>—</td><td>—</td></tr>
+            <tr><td>Income &gt; $30,000?</td><td>—</td><td>Y</td><td>N</td></tr>
+            <tr><td>Employment = Employed?</td><td>Y</td><td>Y</td><td>—</td></tr>
+            <tr><th>Actions</th><th></th><th></th><th></th></tr>
+            <tr><td>Approve Loan</td><td>✔</td><td></td><td></td></tr>
+            <tr><td>Review Application</td><td></td><td>✔</td><td></td></tr>
+            <tr><td>Deny Loan</td><td></td><td></td><td>✔</td></tr>
+        </table>
+
+        <h4>Decision Tree:</h4>
+<pre>
+Credit Score?
+├── &gt; 750 ──→ Income &gt; $50,000?
+│              ├── Yes ──→ Employed?
+│              │           ├── Yes ──→ ✅ APPROVE LOAN
+│              │           └── No  ──→ ❌ DENY LOAN
+│              └── No  ──→ ❌ DENY LOAN
+├── 600–750 ──→ Income &gt; $30,000?
+│               ├── Yes ──→ Employed?
+│               │           ├── Yes ──→ 🔍 REVIEW APPLICATION
+│               │           └── No  ──→ ❌ DENY LOAN
+│               └── No  ──→ ❌ DENY LOAN
+└── &lt; 600 ──→ ❌ DENY LOAN
+</pre>
+
+        <div class="tip-box">💡 <strong>Exam Tip:</strong> Draw BOTH formats for full marks. The table is just conditions as rows and rules as columns. The tree flows left-to-right with branches at every decision point.</div>
+    </div>
+
+    <!-- Q6: Forms & Reports -->
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — 5 Marks</span>
+        <h2>6. Formatting Forms &amp; Reports</h2>
+
+        <h3>What's the Difference?</h3>
+        <ul>
+            <li><strong>Form</strong> = used for DATA INPUT (user fills in information). Example: Registration form, order form.</li>
+            <li><strong>Report</strong> = used for DATA OUTPUT (system displays information). Example: Sales report, grade sheet.</li>
+        </ul>
+
+        <h3>General Formatting Guidelines for Forms:</h3>
+        <ol>
+            <li><strong>Meaningful Title:</strong> Every form must have a clear title at the top (e.g., "Student Registration Form")</li>
+            <li><strong>Logical Grouping:</strong> Group related fields together (Personal Info section, Contact Info section, etc.)</li>
+            <li><strong>Left-to-Right, Top-to-Bottom Flow:</strong> Most important fields first, following natural reading order</li>
+            <li><strong>Clear Labels:</strong> Each field must have a descriptive label (not just "Field 1")</li>
+            <li><strong>Consistent Alignment:</strong> All labels should align on one side; all input boxes on the other</li>
+            <li><strong>Use Appropriate Controls:</strong> Dropdowns for fixed choices (Country), checkboxes for multi-select (Hobbies), radio for single select (Gender)</li>
+            <li><strong>Validation Feedback:</strong> Show error messages near the field with the problem</li>
+            <li><strong>Easy Navigation:</strong> Tab order should follow the logical flow</li>
+        </ol>
+
+        <h3>General Formatting Guidelines for Reports:</h3>
+        <ol>
+            <li><strong>Header Section:</strong> Report title, date, page numbers, organization name</li>
+            <li><strong>Column Headers:</strong> Clear, bold column headings in tables</li>
+            <li><strong>Sorting &amp; Grouping:</strong> Data should be sorted logically (by date, alphabetically, etc.)</li>
+            <li><strong>Summary/Totals:</strong> Include subtotals and grand totals where applicable</li>
+            <li><strong>Footer Section:</strong> Page number, "End of Report" marker, prepared by</li>
+            <li><strong>Consistent Fonts:</strong> Use readable font (size 10-12 for body, larger for headings)</li>
+            <li><strong>White Space:</strong> Don't cram everything together — use spacing for readability</li>
+            <li><strong>Highlighting:</strong> Use bold, italics, or color to draw attention to important data</li>
+        </ol>
+    </div>
+
+    <!-- ================================================================ -->
+    <hr class="divider">
+    <h3 class="section-title">🔥 High Priority Answers</h3>
+    <!-- ================================================================ -->
+
+    <!-- Q7: UML Diagrams -->
+    <div class="card">
+        <span class="badge badge-amber">High Priority — 10 Marks</span>
+        <h2>7. UML Diagrams (Use Case, Class, Sequence)</h2>
+
+        <h3>OO vs Structured Analysis (2023 asked this comparison):</h3>
+        <table>
+            <tr><th>Feature</th><th>Structured Analysis</th><th>Object-Oriented Analysis</th></tr>
+            <tr><td>Focus</td><td>Processes / Functions</td><td>Objects (data + behavior together)</td></tr>
+            <tr><td>Diagrams Used</td><td>DFDs, ER Diagrams</td><td>Use Case, Class, Sequence Diagrams</td></tr>
+            <tr><td>Approach</td><td>Top-down decomposition</td><td>Bottom-up with objects</td></tr>
+            <tr><td>Data &amp; Functions</td><td>Separate</td><td>Combined in objects</td></tr>
+            <tr><td>Reusability</td><td>Low</td><td>High (inheritance, polymorphism)</td></tr>
+            <tr><td>Best For</td><td>Simple, process-heavy systems</td><td>Complex, real-world systems</td></tr>
+        </table>
+
+        <h3>Use Case Diagram (Who does What?):</h3>
+        <p>Shows <strong>actors</strong> (stick figures) and <strong>use cases</strong> (ovals) connected by lines. It answers: "What can each type of user do with the system?"</p>
+<pre>
+Library Management System:
+                           ┌──────────────────────────┐
+   [User] ────────────── ( Search for Books           )
+   [User] ────────────── ( Borrow Book                )
+   [User] ────────────── ( Return Book                )
+   [Librarian] ────────── ( Manage Inventory           )
+   [Librarian] ────────── ( Handle Check-in/out        )
+   [Librarian] ────────── ( Manage User Records        )
+                           └──────────────────────────┘
+</pre>
+
+        <h3>Class Diagram (What objects exist and how they relate?):</h3>
+        <p>Shows <strong>classes</strong> (boxes with name, attributes, methods) and their relationships (association, inheritance).</p>
+<pre>
+┌──────────────────┐        ┌──────────────────┐
+│      User        │        │      Book        │
+├──────────────────┤        ├──────────────────┤
+│ - userID: int    │        │ - bookID: int    │
+│ - name: string   │        │ - title: string  │
+│ - email: string  │        │ - author: string │
+├──────────────────┤        │ - ISBN: string   │
+│ + login()        │        ├──────────────────┤
+│ + searchBook()   │        │ + getDetails()   │
+│ + borrowBook()   │───────→│ + checkAvail()   │
+│ + returnBook()   │ borrows│ + updateStatus() │
+└──────────────────┘        └──────────────────┘
+         △ (inherits)
+         │
+┌──────────────────┐
+│   Librarian      │
+├──────────────────┤
+│ - staffID: int   │
+├──────────────────┤
+│ + addBook()      │
+│ + removeBook()   │
+│ + manageUsers()  │
+└──────────────────┘
+</pre>
+
+        <h3>Sequence Diagram (What happens step by step over time?):</h3>
+        <p>Shows the <strong>order of messages</strong> between objects as time flows downward.</p>
+<pre>
+  User         System        Book DB       Librarian
+   │              │             │              │
+   │──Search("X")→│             │              │
+   │              │──Query("X")→│              │
+   │              │←──Results───│              │
+   │←──Show List──│             │              │
+   │              │             │              │
+   │──Borrow(B1)─→│             │              │
+   │              │──Check Avail→│             │
+   │              │←──Available──│             │
+   │              │──Notify─────────────────→ │
+   │              │             │              │──Approve──→
+   │←──Confirmed──│             │              │
+   │              │──Update Status→│           │
+   │              │             │              │
+   ▼              ▼             ▼              ▼ (time)
+</pre>
+    </div>
+
+    <!-- Q8: Cost Benefit Analysis -->
+    <div class="card">
+        <span class="badge badge-amber">High Priority — 5 Marks</span>
+        <h2>8. Cost-Benefit Analysis (CBA)</h2>
+
+        <h3>What is it?</h3>
+        <p>CBA is a method to decide <strong>whether a project is worth doing</strong> by comparing ALL the costs vs ALL the benefits over time.</p>
+
+        <h3>Types of Costs:</h3>
+        <ul>
+            <li><strong>One-time Costs:</strong> Paid only once at the beginning — buying hardware, software licenses, hiring, training</li>
+            <li><strong>Recurring Costs:</strong> Paid every year — salaries, server hosting, maintenance, electricity</li>
+        </ul>
+
+        <h3>Types of Benefits:</h3>
+        <ul>
+            <li><strong>Tangible Benefits:</strong> Can be measured in money — reduced labor cost ($50,000/yr saved), fewer errors</li>
+            <li><strong>Intangible Benefits:</strong> Can't be easily measured in money — improved customer satisfaction, better reputation, faster decision-making</li>
+        </ul>
+
+        <h3>Overall System Cost = One-time Costs + (Recurring Costs × Number of Years)</h3>
+
+        <h3>CBA Techniques:</h3>
+        <table>
+            <tr><th>Technique</th><th>What It Tells You</th><th>Simple Formula</th></tr>
+            <tr><td><strong>NPV</strong></td><td>Total profit in today's money</td><td>Sum of (Net Cash Flow × Discount Factor) for each year</td></tr>
+            <tr><td><strong>ROI</strong></td><td>Percentage return on investment</td><td>(Total Benefits − Total Costs) / Total Costs × 100</td></tr>
+            <tr><td><strong>Break-Even Point</strong></td><td>When you start making profit</td><td>The year when cumulative benefits = cumulative costs</td></tr>
+        </table>
+    </div>
+
+    <!-- ================================================================ -->
+    <hr class="divider">
+    <h3 class="section-title">🟢 Medium Priority Answers</h3>
+    <!-- ================================================================ -->
+
+    <!-- Q9: GANTT & Network -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>9. GANTT Charts &amp; Network Diagrams</h2>
+
+        <h3>GANTT Chart:</h3>
+        <p>A horizontal <strong>bar chart</strong> showing project tasks on the Y-axis and time on the X-axis. Each task is a bar whose length shows how long it takes.</p>
+        <ul>
+            <li><strong>Shows:</strong> When each task starts, how long it takes, and overlapping tasks</li>
+            <li><strong>Great for:</strong> Tracking schedule/progress, showing the timeline to managers</li>
+            <li><strong>Limitation:</strong> Doesn't clearly show task dependencies (which task needs to finish before another starts)</li>
+        </ul>
+<pre>
+Task        | Week 1 | Week 2 | Week 3 | Week 4 | Week 5
+Requirements  ██████
+Design                ████████
+Coding                         ████████████████
+Testing                                          ████████
+</pre>
+
+        <h3>Network Diagram (PERT/CPM):</h3>
+        <p>A diagram showing tasks as <strong>nodes or arrows</strong> connected in a network. It clearly shows which tasks depend on which.</p>
+        <ul>
+            <li><strong>Shows:</strong> Task dependencies, critical path (longest path = minimum project time)</li>
+            <li><strong>Great for:</strong> Identifying which tasks CANNOT be delayed without delaying the whole project</li>
+        </ul>
+<pre>
+(Start)──→[A: 3d]──→[B: 4d]──→[D: 2d]──→(End)
+              └──→[C: 6d]─────────────→(End)
+Critical Path: Start → A → C → End = 9 days
+</pre>
+    </div>
+
+    <!-- Q10: Forward/Reverse/Round-trip -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>10. Forward, Reverse &amp; Round-Trip Engineering</h2>
+
+        <table>
+            <tr><th>Type</th><th>Direction</th><th>Simple Meaning</th><th>Example</th></tr>
+            <tr><td><strong>Forward Engineering</strong></td><td>Design → Code</td><td>Normal! You draw diagrams first, then write code from those designs.</td><td>Drawing a class diagram, then writing Java classes from it</td></tr>
+            <tr><td><strong>Reverse Engineering</strong></td><td>Code → Design</td><td>Opposite! You already have code (maybe old or undocumented) and you extract the design from it.</td><td>Taking existing PHP code and generating a class diagram from it</td></tr>
+            <tr><td><strong>Round-Trip Engineering</strong></td><td>Both ways ↔</td><td>Best of both! Design and code are kept in sync automatically. Change one, the other updates.</td><td>Tools like Rational Rose — edit the diagram, code updates; edit the code, diagram updates</td></tr>
+        </table>
+    </div>
+
+    <!-- Q11: CPM -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>11. CPM (Critical Path Method)</h2>
+
+        <h3>What is it?</h3>
+        <p>CPM is a project scheduling technique that finds the <strong>longest path</strong> through a network of tasks. This longest path = the <em>shortest possible time</em> to finish the entire project. Any delay on this path delays the WHOLE project.</p>
+
+        <h3>Key Terms:</h3>
+        <ul>
+            <li><strong>Critical Path:</strong> The longest sequence of dependent tasks. Zero slack/float.</li>
+            <li><strong>Slack/Float:</strong> How much a non-critical task can be delayed without affecting the project deadline.</li>
+            <li><strong>ES, EF, LS, LF:</strong> Early Start, Early Finish, Late Start, Late Finish — used to calculate the critical path.</li>
+        </ul>
+
+        <h3>Example Scenario:</h3>
+<pre>
+Tasks:  A(3 days) → B(2 days) → D(4 days)    = Path 1: 9 days
+        A(3 days) → C(5 days) → D(4 days)    = Path 2: 12 days ← CRITICAL PATH!
+        
+Minimum project duration = 12 days (the longest path)
+Task B has slack = 12 - 9 = 3 days (can be delayed up to 3 days)
+Tasks A, C, D have zero slack — they're critical!
+</pre>
+
+        <h3>Significance of CPM:</h3>
+        <ul>
+            <li>Identifies tasks that absolutely <em>cannot</em> be delayed</li>
+            <li>Helps managers allocate resources to critical tasks</li>
+            <li>Shows which tasks have flexibility (slack) — useful for resource balancing</li>
+            <li>Helps in "crashing" — if you need to finish faster, you know which tasks to speed up (only critical path tasks matter)</li>
+        </ul>
+    </div>
+
+    <!-- Q12: Feasibility Analysis -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>12. Feasibility Analysis</h2>
+
+        <h3>What is it?</h3>
+        <p>Before starting a project, we check if it's even <strong>possible and practical</strong> to do. Feasibility analysis answers: "Should we even build this?"</p>
+
+        <h3>The 4 Types (Remember: TEOS):</h3>
+        <table>
+            <tr><th>Type</th><th>Question It Answers</th><th>Example</th></tr>
+            <tr><td><strong>Technical</strong></td><td>Can we build it with current technology?</td><td>Do we have the right hardware, software, skills?</td></tr>
+            <tr><td><strong>Economic</strong></td><td>Can we afford it? Will it be profitable?</td><td>Cost-benefit analysis, NPV, ROI</td></tr>
+            <tr><td><strong>Operational</strong></td><td>Will people actually use it?</td><td>Will staff accept the new system? Is training possible?</td></tr>
+            <tr><td><strong>Schedule</strong></td><td>Can we finish it in time?</td><td>Is the deadline realistic given the scope?</td></tr>
+        </table>
+    </div>
+
+    <!-- Q13: ER to Relational -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>13. ER Diagram to Relational Tables</h2>
+
+        <h3>Transformation Rules (Step by Step):</h3>
+        <ol>
+            <li><strong>Each Entity → One Table.</strong> Entity name becomes table name. Attributes become columns. Primary key of entity becomes primary key of table.</li>
+            <li><strong>One-to-Many (1:M) Relationship:</strong> Add the primary key of the "1" side as a foreign key in the "Many" side table.</li>
+            <li><strong>Many-to-Many (M:N) Relationship:</strong> Create a NEW TABLE (junction table) with the primary keys of both entities as foreign keys. Together they form the composite primary key.</li>
+            <li><strong>One-to-One (1:1) Relationship:</strong> Add the primary key of either entity as a foreign key in the other.</li>
+            <li><strong>Multi-valued Attribute:</strong> Create a separate table with the entity's PK and the multi-valued attribute.</li>
+        </ol>
+
+        <h3>Quick Example:</h3>
+        <p>ER: <strong>Student</strong> (StudentID, Name) — enrolls in (M:N) — <strong>Course</strong> (CourseID, Title)</p>
+<pre>
+Student Table:    | StudentID (PK) | Name    |
+Course Table:     | CourseID (PK)  | Title   |
+Enrollment Table: | StudentID (FK) | CourseID (FK) |   ← New junction table!
+                  (Composite PK: StudentID + CourseID)
+</pre>
+    </div>
+
+    <!-- Q14: Test Cases -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>14. Test Cases &amp; Test Data (Shopping Cart)</h2>
+
+        <table>
+            <tr><th>Test Scenario</th><th>Test Case</th><th>Test Data</th><th>Expected Result</th></tr>
+            <tr><td rowspan="2">Add Item to Cart</td><td>Add a valid item</td><td>Item: "Laptop", Qty: 1</td><td>Item appears in cart, total = price × 1</td></tr>
+            <tr><td>Add item with qty 0</td><td>Item: "Phone", Qty: 0</td><td>Error: "Quantity must be at least 1"</td></tr>
+            <tr><td rowspan="2">Remove Item from Cart</td><td>Remove existing item</td><td>Remove "Laptop"</td><td>Item disappears, total updated</td></tr>
+            <tr><td>Remove from empty cart</td><td>No items in cart</td><td>Message: "Cart is empty"</td></tr>
+            <tr><td>Empty Cart</td><td>Clear all items</td><td>Cart has 3 items</td><td>Cart shows 0 items, total = $0</td></tr>
+            <tr><td rowspan="2">Checkout</td><td>Valid checkout</td><td>Cart has items, valid payment info</td><td>Order placed, confirmation shown</td></tr>
+            <tr><td>Checkout empty cart</td><td>Cart has 0 items</td><td>Error: "Cannot checkout with empty cart"</td></tr>
+        </table>
+    </div>
+
+    <!-- Q15: Documentation -->
+    <div class="card">
+        <span class="badge badge-green">Medium — 5 Marks</span>
+        <h2>15. Types of Documentation</h2>
+
+        <table>
+            <tr><th>Type</th><th>Purpose</th><th>Audience</th></tr>
+            <tr><td><strong>System Documentation</strong></td><td>Describes the system's internal design — architecture, data flow, modules</td><td>Developers, Maintainers</td></tr>
+            <tr><td><strong>User Documentation (Manual)</strong></td><td>Step-by-step guide on how to USE the system</td><td>End Users</td></tr>
+            <tr><td><strong>Technical Documentation</strong></td><td>Installation guides, configuration, API references</td><td>System Admins, IT Staff</td></tr>
+            <tr><td><strong>Requirements Documentation</strong></td><td>Records what the system should do (SRS document)</td><td>Analysts, Clients, Developers</td></tr>
+            <tr><td><strong>Training Documentation</strong></td><td>Materials to teach users and staff how to work with the system</td><td>New Users, Trainees</td></tr>
+        </table>
+
+        <h3>Why Documentation is Important:</h3>
+        <ul>
+            <li>Makes maintenance easier (new developers can understand the system)</li>
+            <li>Serves as legal reference if disputes arise</li>
+            <li>Helps in training new team members</li>
+            <li>Required for auditing and compliance</li>
+            <li>Reduces dependency on specific individuals</li>
+        </ul>
+    </div>
+
+</div>
+</body>
+</html>

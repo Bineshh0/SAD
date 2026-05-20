@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Design | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#ff6b6b10;border-left:3px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.0rem;margin:14px 0 6px}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#ff8888}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 4: Design — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>4.1 Designing Databases</h2>
+<ul>
+<li><strong>Database Design:</strong> Translating logical ERDs into physical tables in a DBMS like MySQL or Oracle.</li>
+<li><strong>Relational DB Model:</strong> Data stored in tables (Relations). Uses Primary Keys (unique identifier) and Foreign Keys (links between tables).</li>
+<li><strong>Normalization:</strong> The process of removing data redundancy and update anomalies.
+  <ul>
+  <li><strong>1NF:</strong> No repeating groups; atomic values only.</li>
+  <li><strong>2NF:</strong> No partial dependencies (only applies to composite keys).</li>
+  <li><strong>3NF:</strong> No transitive dependencies (non-key columns depending on other non-key columns).</li>
+  </ul>
+</li>
+<li><strong>Transforming ERDs:</strong> 1:N relationships move the Primary Key from the '1' side to the 'N' side as a Foreign Key. M:N relationships require creating a whole new associative/junction table.</li>
+</ul>
+
+<h2>4.2 Designing Forms and Reports</h2>
+<ul>
+<li><strong>Form:</strong> A screen (input focus) containing blank spaces for entering data (e.g., login screen, checkout).</li>
+<li><strong>Report:</strong> A document (output focus) displaying predefined data for reading only (e.g., quarterly sales summary).</li>
+<li><strong>Formatting Guidelines:</strong>
+  <ul>
+  <li><strong>Titles:</strong> Clear, meaningful, dated.</li>
+  <li><strong>Highlighting:</strong> Use sparingly (bold, colors). Overuse causes visual clutter.</li>
+  <li><strong>Alignment:</strong> Text left-aligned, numbers right-aligned.</li>
+  </ul>
+</li>
+<li><strong>Usability Assessment:</strong> Measuring Speed, Accuracy, and User Satisfaction.</li>
+</ul>
+
+<h2>4.3 Designing Interfaces and Dialogues</h2>
+<ul>
+<li><strong>Interface:</strong> How humans input data and read output (the "look").</li>
+<li><strong>Interaction Methods:</strong> Command-line, Menus, Forms, GUI (Icons/Object-based), Natural Language (Voice).</li>
+<li><strong>Designing Interfaces:</strong> Must provide constant feedback (loaders, confirmation messages) and helpful error messages (preventing mistakes, not scolding).</li>
+<li><strong>Dialogue:</strong> The sequence of interface screens to complete a task (the "flow").</li>
+<li><strong>Designing Dialogues:</strong> Ensure consistency (Next button always bottom right), shortcuts (for expert users), and reversibility (a Back button or Undo option).</li>
+</ul>
+
+<footer>
+Unit 4 Concise Revision — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

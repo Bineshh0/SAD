@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Analysis | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#0a1510,#0e261a);border-radius:16px;margin-bottom:30px;border:1px solid #10b98120}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#34d399,#6ee7b7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#059669,#10b981);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#34d399;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#34d39910,transparent);border-left:4px solid #34d399;border-radius:0 10px 10px 0}
+h3{color:#a7f3d0;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#0a1510,#0e1a15);border:1px solid #05966940;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#6ee7b7}
+.mnemonic .label{color:#34d399;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.rule-box{background:linear-gradient(135deg,#1a0a0a,#1a0a10);border:1px solid #ef444440;border-radius:12px;padding:16px;margin:14px 0}
+.rule-box h4{color:#fca5a5;margin-bottom:10px;font-size:.95rem}
+.rule-box ul{color:#fecaca}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#0a1510;color:#34d399;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#05966930;color:#6ee7b7;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🔍 Unit 3: Analysis</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ DFD RULES • ERD MASTERY • JAD • REQUIREMENTS</span>
+</div>
+
+<h2>3.1 Generating Requirements <span class="marks">5-10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Strategy</span>
+Always distinguish clearly between Traditional, Contemporary, and Radical methods. Confusing them costs marks!
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Traditional Gathering Methods</span>
+<strong>"IQ OD"</strong><br>
+<strong>I</strong>nterviews (One-on-one or groups)<br>
+<strong>Q</strong>uestionnaires (Surveys for large user bases)<br>
+<strong>O</strong>bservation (Watching users work, beware Hawthorne effect)<br>
+<strong>D</strong>ocument Analysis (Reading old rulebooks and forms)
+</div>
+
+<h3>JAD vs Traditional</h3>
+<p>If asked for <em>Contemporary</em> methods, always talk about <strong>JAD (Joint Application Design)</strong>. Explain the setting (a U-shaped boardroom table, away from the office, highly trained session leader, scribe writing everything down). It replaces 2 months of interviews with 3 days of intense meetings.</p>
+
+<h2>3.2 DFD Mastery: The Golden Rules <span class="marks">10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Zero Marks Warning</span>
+If you draw a DFD with any of the fatal errors below, examiners will deduct massive points. Memorize these!
+</div>
+
+<div class="rule-box">
+<h4>🚨 The Absolute "No-No's" of DFD Drawing</h4>
+<ul>
+<li><strong>No "Black Holes":</strong> A process with inputs but no outputs. (A burger shop that takes meat but produces no burgers).</li>
+<li><strong>No "Miracles":</strong> A process with outputs but absolutely no inputs. (A burger shop that produces burgers but receives no meat/orders).</li>
+<li><strong>Entity ➡️ Entity is forbidden.</strong> A customer cannot pass data directly to a bank. It MUST go through a process circle first.</li>
+<li><strong>Entity ➡️ Data Store is forbidden.</strong> You cannot write directly to a database. It MUST go through a process circle.</li>
+<li><strong>Data Store ➡️ Data Store is forbidden.</strong> Databases cannot talk to each other magically. A process must move the data.</li>
+</ul>
+</div>
+
+<h3>Levels of DFDs</h3>
+<p>Remember that the <strong>Context Diagram</strong> is the absolute highest level. It is named <strong>System 0</strong>. It shows the entire company as one box. <em>There are NO data stores allowed in a Context Diagram!</em></p>
+<p>The <strong>Level-0 DFD</strong> explodes that box open, revealing Processes 1.0, 2.0, 3.0, etc., and introduces the internal Data Stores (D1, D2).</p>
+
+<h2>3.3 Conceptual Data Modeling (ERDs) <span class="marks">5 Marks</span></h2>
+
+<p>Process Modeling answers <em>"How does the data move?"</em> (Verbs)<br>
+Data Modeling answers <em>"What data do we permanently keep?"</em> (Nouns)</p>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — The 3 ERD Cardinalities</span>
+<strong>"The 3 Degrees of Connection"</strong><br>
+<ul>
+<li><strong>1:1 (One-to-One):</strong> <em>One Manager manages One Department.</em> Rare but happens.</li>
+<li><strong>1:N (One-to-Many):</strong> <em>One Customer places Many Orders.</em> The staple of ERDs.</li>
+<li><strong>M:N (Many-to-Many):</strong> <em>Many Students enroll in Many Courses.</em> This is a problem! In actual database design, you must resolve M:N relationships into two 1:N relationships using an Associative Entity (e.g., Enrollment).</li>
+</ul>
+</div>
+
+<h3>Drawing Symbols (Chen/Crow's Foot Notation)</h3>
+<ul>
+<li><strong>Entity:</strong> Always a Rectangle. (e.g., <code>[STUDENT]</code>)</li>
+<li><strong>Attribute:</strong> Always an Oval connected to the Rectangle. Primary keys MUST be <u>underlined</u>. (e.g., <code>(<u>Student_ID</u>)</code>)</li>
+<li><strong>Relationship:</strong> Always a Diamond connecting two entities. Labeled with an active verb. (e.g., <code>&lt;Registers&gt;</code>).</li>
+</ul>
+
+<footer>
+Unit 3 Study-Oriented Notes — System Analysis and Design (CSC315)<br>
+Enhanced with custom mnemonics, critical DFD rules & exam strategies
+</footer>
+</div>
+</body>
+</html>

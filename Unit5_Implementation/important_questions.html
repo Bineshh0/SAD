@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Implementation & Maintenance | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#60a5fa,#93c5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#60a5fa;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#60a5fa10;border-left:4px solid #60a5fa;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#60a5fa20;color:#93c5fd;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#93c5fd}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 5: Implementation & Maintenance — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model & Pre-Board Papers</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS (Appeared in TU Model Paper)</span><br>
+<strong>Q1: What is installation? What are the different approaches to installation? (1+4=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Installation (1 mark):</strong><br>
+Installation is the process during which the current information system is replaced by the new one. It includes conversion of existing data, software, documentation, and work procedures to those consistent with the new system.
+
+<strong>Four Approaches to Installation (4 marks):</strong><br>
+<ol>
+<li><strong>Direct Installation:</strong> The old system is turned off and the new system is turned on immediately. This is the fastest method but carries the highest risk because there is no fallback if the new system fails.</li>
+<li><strong>Parallel Installation:</strong> The old and new systems run simultaneously until management decides the old system can be safely turned off. This is the safest approach but doubles the operational cost and workload.</li>
+<li><strong>Single-Location (Pilot) Installation:</strong> The new system is tried at one site first. The experience gained is used to decide if and how the system should be deployed throughout the organization.</li>
+<li><strong>Phased Installation:</strong> The change from old to new happens incrementally, starting with one or a few functional components and gradually extending coverage to the whole new system.</li>
+</ol>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ APPEARED IN BOTH PRE-BOARDS — 10 MARKS</span><br>
+<strong>Q2: What constitutes system maintenance? How can you delineate the various categories of maintenance tasks based on their distinct objectives and methodologies? (10 marks)</strong>
+</div>
+<div class="ans">
+<strong>System Maintenance:</strong><br>
+Maintenance is the ongoing process of updating and improving software after it has been delivered and deployed. It typically consumes 60-80% of an organization's total IS budget, making it one of the most critical aspects of the software lifecycle.
+
+<strong>Four Categories of Maintenance:</strong><br>
+<ol>
+<li><strong>Corrective Maintenance (~20%):</strong> Changes made to repair defects or flaws in the design, coding, or implementation of the system. This is reactive — something is broken and needs to be fixed. Example: A login page crashes on certain browsers.</li>
+<li><strong>Adaptive Maintenance (~25%):</strong> Changes made to evolve the system's functionality to meet changing business needs or to migrate it to a different operating environment. Example: Updating the application to work with Windows 11 or a new database version.</li>
+<li><strong>Perfective Maintenance (~50%):</strong> Enhancements to improve processing performance, interface usability, or to add desired (but not necessarily required) features. This is the LARGEST category of maintenance effort. Example: Users request a dark mode option or a new dashboard.</li>
+<li><strong>Preventive Maintenance (~5%):</strong> Changes made to reduce the chance of future system failure. This is proactive maintenance to future-proof the system. Example: Cleaning up code, restructuring a database before it becomes too slow, adding code documentation.</li>
+</ol>
+
+<strong>Factors Affecting Maintenance Costs:</strong>
+<ul>
+<li>Number of latent (unknown) defects in the system</li>
+<li>Number of customers (more customers = more support needed)</li>
+<li>Quality of system documentation</li>
+<li>Skill of maintenance personnel</li>
+<li>Availability of automated tools</li>
+<li>How well-structured the programs are</li>
+</ul>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q3: Explain the different types of software testing. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Software testing is performed at various levels to ensure system quality:
+
+<ol>
+<li><strong>Inspection:</strong> A testing technique where participants examine program code for predictable, language-specific errors. The code is not executed.</li>
+<li><strong>Walkthrough:</strong> The programmer presents and walks through the code with reviewers, focusing on logic rather than specific test cases.</li>
+<li><strong>Unit Testing (Component Testing):</strong> Tests that verify the functionality of a specific section of code at the function level. Written by developers using a white-box style approach.</li>
+<li><strong>Integration Testing:</strong> Verifies the interfaces between components. It exposes defects in the interaction between integrated modules. Components are progressively tested together until the software works as a system.</li>
+<li><strong>System Testing:</strong> Tests a completely integrated system to verify that it meets all its requirements. All programs are brought together for testing in a top-down incremental fashion.</li>
+<li><strong>Acceptance Testing:</strong> Actual users test the completed system. Includes Alpha testing (at developer's site) and Beta testing (in real environment with real data).</li>
+</ol>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q4: Discuss the purpose and importance of each type of documentation in ensuring successful system development and maintenance. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Documentation receives formal attention during implementation because the end of implementation largely marks the end of the development team's involvement. Two main types exist:
+
+<ol>
+<li><strong>System Documentation:</strong> Records detailed information about a system's design specifications, internal workings, and functionality. It is intended primarily for maintenance programmers who must understand and modify the code later. Without quality system documentation, maintenance efforts increase exponentially.</li>
+<li><strong>User Documentation:</strong> Provides information on how to use the new system. Intended primarily for end users. For modern IS, this includes any online help, tooltips, and tutorials designed as part of the system interface.</li>
+</ol>
+
+<strong>Importance:</strong>
+<ul>
+<li>Makes future maintenance easier — new developers can understand the system</li>
+<li>Reduces dependency on specific individuals who built the system</li>
+<li>Serves as a legal/audit reference</li>
+<li>Helps in training new team members and users</li>
+<li>Good documentation can save exponential future costs</li>
+</ul>
+</div>
+
+<!-- Q5 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q5: What is forward, reverse, and round-trip engineering? Discuss. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<ol>
+<li><strong>Forward Engineering:</strong> The normal process of moving from high-level design documents (UML diagrams, ERDs) to the implementation (source code). You design first, then code.</li>
+<li><strong>Reverse Engineering:</strong> Automated tools that read program source code as input and create graphical and textual representations of design-level information such as program control structures, data structures, logical flow, and data flow. It is the opposite of forward engineering — you go from code back to design. Useful for maintaining older systems with incomplete documentation.</li>
+<li><strong>Reengineering:</strong> Automated tools that read source code, perform analysis of the program's data and logic, and then automatically or interactively alter the existing system to improve its quality or performance.</li>
+<li><strong>Round-Trip Engineering:</strong> The best of both — design and code are kept synchronized automatically. When you change the design, the code updates; when you change the code, the design documents update. This keeps both artifacts consistent at all times.</li>
+</ol>
+</div>
+
+<footer>
+Unit 5 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

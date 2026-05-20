@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Analysis | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#ff6b6b10;border-left:3px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#ff8888}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 3: Analysis — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>3.1 Determining System Requirements</h2>
+<ul>
+<li><strong>Requirements Determination:</strong> The core of Analysis phase. Finding out exactly <em>what</em> the system must do.</li>
+<li><strong>Traditional Methods:</strong> 
+  <ul>
+  <li><em>Interviews:</em> Deep understanding, but time-consuming. Open-ended vs. Closed-ended.</li>
+  <li><em>Questionnaires:</em> Wide reach, statistically viable, but lacks follow-up.</li>
+  <li><em>Observation:</em> Accurate view of reality, but suffers from the Hawthorne Effect.</li>
+  <li><em>Document Analysis:</em> Studying existing forms and procedures.</li>
+  </ul>
+</li>
+<li><strong>Contemporary Methods:</strong> 
+  <ul>
+  <li><em>JAD (Joint Application Design):</em> Intensive, structured, multi-day off-site meeting with stakeholders to hammer out requirements quickly.</li>
+  <li><em>Prototyping:</em> Building visual mockups for immediate feedback.</li>
+  </ul>
+</li>
+<li><strong>Radical Methods:</strong>
+  <ul>
+  <li><em>Business Process Reengineering (BPR):</em> Completely blowing up existing processes and redesigning them from scratch for massive efficiency gains.</li>
+  </ul>
+</li>
+</ul>
+
+<h2>3.2 Structuring Process Requirements (DFDs)</h2>
+<ul>
+<li><strong>Process Modeling:</strong> Graphically representing the flow of data.</li>
+<li><strong>Data Flow Diagrams (DFDs):</strong> Use 4 symbols: Process (Circle/Rounded box), Data Store (Open box), Source/Sink (Square), Data Flow (Arrow).</li>
+<li><strong>Context Diagram:</strong> Highest level. ONE process (System 0), no data stores, only external entities.</li>
+<li><strong>Level-0 DFD:</strong> Expanding that one process into major sub-processes and data stores.</li>
+<li><strong>Modeling Logic:</strong> DFDs don't show internal logic. Use <strong>Decision Tables</strong> (matrix), <strong>Decision Trees</strong> (graphical branches), or <strong>Pseudocode</strong> (structured English).</li>
+</ul>
+
+<h2>3.3 Structuring Data Requirements (ERDs)</h2>
+<ul>
+<li><strong>Conceptual Data Modeling:</strong> Independent of database software. Shows what data is stored and how it relates.</li>
+<li><strong>Entity-Relationship Diagrams (ERDs):</strong> The primary tool.</li>
+<li><strong>3 Components:</strong>
+  <ul>
+  <li><em>Entity (Rectangle):</em> A thing (e.g., CUSTOMER).</li>
+  <li><em>Attribute (Oval):</em> A property (e.g., Name). Primary Key is underlined.</li>
+  <li><em>Relationship (Diamond/Line):</em> Association (e.g., <em>places</em>). Includes Cardinalities (1:1, 1:N, M:N).</li>
+  </ul>
+</li>
+</ul>
+
+<footer>
+Unit 3 Concise Revision — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

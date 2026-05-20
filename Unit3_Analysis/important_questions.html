@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Analysis | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+.diagram-box{background:#1a202c;border:1px solid #4a5568;border-radius:8px;padding:16px;margin:12px 0;font-family:monospace;white-space:pre;color:#a0aec0;font-size:.85rem;overflow-x:auto}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 3: Analysis — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model Questions</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 10 MARKS</span><br>
+<strong>Q1: What is process modeling? Draw context diagram and DFD for a burger restaurant... The restaurant uses an IS that takes customer orders, sends orders to kitchen, monitors goods sold and inventory, and generates reports for management. (2+8=10 marks)</strong>
+</div>
+<div class="ans">
+<strong>Process Modeling (2 marks):</strong><br>
+Process modeling is the graphical representation of the processes that capture, manipulate, store, and distribute data between a system and its environment and among system components. It is used during the Analysis phase of the SDLC to visually document <em>what</em> an information system must do. The primary tool used is the Data Flow Diagram (DFD).
+
+<strong>Context Diagram & DFD for Burger Restaurant (8 marks):</strong><br>
+
+<em>1. Context Diagram (Level-0 DFDs parent):</em><br>
+A Context Diagram shows the entire system as a single process interacting with external entities.
+
+<div class="diagram-box">
+[External Entities]         [System]              [External Entities]
+
+   [CUSTOMER]  ---(Order)-->  (( 0 ))  ---(Receipt)---> [CUSTOMER]
+                             (( Burger))
+                            (( Point of))
+[MANAGEMENT] <--(Reports)-- (( Sale Syt)) --(Food Order)-> [KITCHEN]
+</div>
+
+<em>2. Level-0 DFD:</em><br>
+A Level-0 DFD breaks down Process 0 into its major sub-processes and includes data stores.
+
+<div class="diagram-box">
+              [CUSTOMER]
+                  |
+             (Customer Order)
+                  |
+                  v
+            (( 1.0 ))
+        (( Receive )) -----------(Receipt)-------------> [CUSTOMER]
+        (( Order   ))
+                  |
+             (Valid Order Details)
+                  |
+   +--------------+---------------+
+   |                              |
+   v                              v
+(( 2.0 ))                      (( 3.0 ))
+(( Send to )) --(Food Order)-> (( Update   ))
+(( Kitchen ))     [KITCHEN]    (( Inventory))
+                                  |
+                           (Goods Sold Data)
+                                  |
+                                  v
+                            [ D1 | INVENTORY DB ]
+                                  |
+                           (Inventory Data)
+                                  |
+                                  v
+                               (( 4.0 ))
+                               (( Generate )) --(Management Reports)--> [MANAGEMENT]
+                               (( Reports  ))
+</div>
+<em>Description of Level-0 DFD:</em>
+<ul>
+<li><strong>Process 1.0 (Receive Order):</strong> Takes the order from the Customer, validates it, yields a receipt to the customer, and passes valid order details downstream.</li>
+<li><strong>Process 2.0 (Send to Kitchen):</strong> Takes valid order details and formats them as a 'Food Order' data flow sent to the Kitchen entity.</li>
+<li><strong>Process 3.0 (Update Inventory):</strong> Records the raw materials used for the burger, sending 'Goods Sold Data' to the 'Inventory DB' data store.</li>
+<li><strong>Process 4.0 (Generate Reports):</strong> Pulls data from the Inventory DB to generate summary 'Management Reports' for the Management entity.</li>
+</ul>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q2: Explain JAD method for determining requirements? What are the benefits of using JAD? (3+2=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>JAD Method (3 marks):</strong><br>
+Joint Application Design (JAD) is a contemporary requirement determination method that originated at IBM. It is a highly structured process in which key stakeholders—including users, managers, and systems analysts—work together for several days in a series of intensive, organized meetings. These meetings take place in a dedicated room (often off-site to prevent workplace distractions) and are facilitated by a trained "JAD Session Leader." A "Scribe" documents the proceedings. The goal is to quickly hammer out the system requirements and UI prototypes collectively rather than dragging out individual interviews over months.
+
+<strong>Benefits of using JAD (2 marks):</strong><br>
+<ul>
+<li><strong>Speed:</strong> It drastically reduces the time required to gather requirements compared to traditional one-on-one interviews.</li>
+<li><strong>Consensus Building:</strong> Because all stakeholders are in the room together, conflicting requirements and conflicting political opinions can be resolved immediately.</li>
+<li><strong>Ownership:</strong> Users feel a greater sense of ownership over the final system because they were intensely involved in its design.</li>
+</ul>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q3: What is data modeling? How is it different from process modeling? How do you use entity relationship model for data modeling? (1+2+2=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Data Modeling (1 mark):</strong><br>
+Data modeling is the process of creating a visual representation of how data is structured, organized, and related within an information system, completely independent of how the data is processed or what database software will eventually store it.
+
+<strong>Difference from Process Modeling (2 marks):</strong><br>
+<ul>
+<li><strong>Process Modeling (DFDs):</strong> Focuses on data <em>in motion</em>. It shows <em>how</em> data is captured, manipulated, and routed through the system (the verbs/actions).</li>
+<li><strong>Data Modeling (ERDs):</strong> Focuses on data <em>at rest</em>. It shows <em>what</em> data is permanently stored and the logical rules connecting different pieces of data (the nouns).</li>
+</ul>
+
+<strong>Using the Entity Relationship (E-R) Model (2 marks):</strong><br>
+The E-R model uses Entity-Relationship Diagrams (ERDs) as its primary tool. We use it by defining three things:
+<ul>
+<li><strong>Entities (Rectangles):</strong> Identifying the crucial "nouns" the business needs to track (e.g., CUSTOMER, PRODUCT).</li>
+<li><strong>Attributes (Ovals):</strong> Identifying the properties of each entity (e.g., Customer_Name, Product_Price). An identifier (Primary Key) is underlined to ensure each record is unique.</li>
+<li><strong>Relationships (Diamonds/Lines):</strong> Drawing associations between entities to enforce business rules, using cardinalities (e.g., One CUSTOMER can place Many ORDERs – a 1:N relationship).</li>
+</ul>
+</div>
+
+<footer>
+Unit 3 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 — Planning | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff;font-family:monospace}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>📅 Unit 2: Planning</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 5 Teaching Hours</p>
+
+<!-- 2.1 IDENTIFYING AND SELECTING -->
+<h2>2.1 Identifying and Selecting Systems Development Projects</h2>
+
+<div class="def">
+<strong>Project Identification and Selection</strong> is the first phase of the SDLC. Organizations typically have more ideas for new systems than they have resources to build them. Therefore, a careful process must be followed to identify and prioritize projects that align with the organization's strategic goals.
+</div>
+
+<h3>2.1.1 Sources of Project Requests</h3>
+<p>Projects usually originate from two primary sources:</p>
+<ol>
+<li><strong>Top-down source:</strong> Projects requested by top management, the steering committee, or senior executives. These are usually highly aligned with strategic business goals (e.g., launching an enterprise-wide ERP system).</li>
+<li><strong>Bottom-up source:</strong> Projects requested by business unit managers, IS managers, or end users. These usually focus on solving specific operational inefficiencies (e.g., automating a manual data entry process).</li>
+</ol>
+
+<h3>2.1.2 The Process of Identifying and Selecting IS Projects</h3>
+<p>The process involves three main steps:</p>
+<ol>
+<li><strong>Identifying potential development projects:</strong> Generating ideas across the organization through top-down or bottom-up channels.</li>
+<li><strong>Classifying and ranking IS development projects:</strong> Evaluating the projects based on strategic alignment, value chain analysis, resource availability, and potential ROI. Often done by a Steering Committee.</li>
+<li><strong>Selecting IS development projects:</strong> The final decision-making process where resources are formally committed to a specific project. A schedule is established for the approved projects.</li>
+</ol>
+
+<h3>2.1.3 Corporate and Information Systems Planning</h3>
+<p>To successfully select projects, IS planning must be linked to overall corporate planning.</p>
+<ul>
+<li><strong>Corporate Strategic Planning:</strong> The process of defining the mission, objectives, and strategies of the organization. (What does the business want to achieve?)</li>
+<li><strong>Information Systems Planning (ISP):</strong> An orderly means of assessing the information needs of an organization and defining the IS, databases, and technologies that will best satisfy those needs. (How will technology support the business goals?)</li>
+</ul>
+<p>Top-down planning ensures systems align exactly with business strategy, whereas bottom-up planning ensures operational problems are solved quickly.</p>
+
+<!-- 2.2 INITIATING AND PLANNING -->
+<h2>2.2 Initiating and Planning Systems Development Projects</h2>
+
+<div class="def">
+Once a project is selected, the <strong>Project Initiation and Planning (PIP)</strong> phase formally begins. The objective is to transform a vague system request into a tangible project description and schedule.
+</div>
+
+<h3>2.2.1 Process of Initiating and Planning IS Projects</h3>
+<p><strong>Initiation</strong> focuses on activities designed to assist in organizing a team to conduct project planning. Outputs include:</p>
+<ul>
+<li>Establishing an initial project team and building project relationships.</li>
+<li>Creating the <strong>Project Charter</strong>, a short document formally authorizing the project.</li>
+</ul>
+
+<p><strong>Planning</strong> focuses on defining detailed activities. Outputs include:</p>
+<ul>
+<li>Describing the project scope, alternatives, and feasibility.</li>
+<li>Dividing the project into manageable tasks (WBS).</li>
+<li>Creating the <strong>Baseline Project Plan (BPP)</strong>.</li>
+</ul>
+
+<h3>2.2.2 Assessing Project Feasibility</h3>
+<p>Feasibility analysis involves determining whether a project makes sense regarding economic, technical, operational, and scheduling factors before spending large amounts of money.</p>
+
+<ul>
+<li><strong>Economic Feasibility (Cost-Benefit Analysis):</strong> Identifying the financial benefits and costs associated with a project.
+  <ul>
+  <li><em>Tangible Benefits:</em> Can be easily measured in dollars (e.g., $10,000 saved in labor).</li>
+  <li><em>Intangible Benefits:</em> Hard to measure (e.g., improved employee morale).</li>
+  <li><em>One-Time Costs:</em> Hardware purchases, training.</li>
+  <li><em>Recurring Costs:</em> Software subscriptions, maintenance, web hosting.</li>
+  </ul>
+</li>
+<li><strong>Technical Feasibility:</strong> Assessing the organization's ability to construct the proposed system. Returns to questions like: Do we have the right programming skills? Can the current hardware support this?</li>
+<li><strong>Operational Feasibility:</strong> The degree to which the proposed system solves business problems or takes advantage of opportunities. Will the users actually use the system?</li>
+<li><strong>Schedule Feasibility:</strong> The likelihood that all potential project timeframes and completion date schedules can be met.</li>
+<li><strong>Legal and Contractual Feasibility:</strong> Checking for copyright infringements, non-disclosure violations, or data privacy laws (e.g., GDPR).</li>
+</ul>
+
+<h3>2.2.3 Analyzing Economic Feasibility (Key Financial Metrics)</h3>
+<p>Three main financial analyses are required for Economic Feasibility:</p>
+<ol>
+<li><strong>Net Present Value (NPV):</strong> Calculates the present value of future cash flows divided by the discount rate. It accounts for the time-value of money (a dollar today is worth more than a dollar tomorrow).</li>
+<li><strong>Return on Investment (ROI):</strong> Evaluates the overall profitability of the project. Formula: <code>(Total Benefits - Total Costs) / Total Costs</code>.</li>
+<li><strong>Break-Even Analysis:</strong> Determines the point in time at which total costs equal total benefits. (e.g., The project pays for itself in Year 3).</li>
+</ol>
+
+<h3>2.2.4 Building and Reviewing the Baseline Project Plan (BPP)</h3>
+<div class="def">
+The <strong>Baseline Project Plan (BPP)</strong> contains all information collected and analyzed during project initiation and planning. It serves as the master blueprint for the rest of the project.
+</div>
+<p>A typical BPP contains four main sections:</p>
+<ol>
+<li><strong>Introduction:</strong> Project overview, recommendation, and brief description.</li>
+<li><strong>System Description:</strong> Alternatives considered and the detailed definition of the proposed system.</li>
+<li><strong>Feasibility Assessment:</strong> The complete economic, technical, and operational analysis (including NPV/ROI tables).</li>
+<li><strong>Management Issues:</strong> Project staffing, communication plan, and the project schedule (Gantt charts).</li>
+</ol>
+
+<p><strong>Reviewing the BPP:</strong> The BPP is usually presented to a steering committee in a formal walkthrough meeting. If approved, the project moves out of Planning and officially enters the <strong>Analysis</strong> phase.</p>
+
+<footer>
+Unit 2 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

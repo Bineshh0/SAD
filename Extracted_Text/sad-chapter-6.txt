@@ -1,0 +1,657 @@
+Unit 6: 
+Object-Oriented
+Analysis and Design
+✔
+Basic Characteristics of Object-Oriented Systems;
+✔
+Object-Oriented System Analysis and Design (OOSAD); 
+✔
+Introduction to Uniﬁed Modeling Language, 
+✔
+Structural (Class, Object, Deployment, and Component Diagram)
+✔
+ Behavioral (UseCase, Activity, Sequence, and State) Diagrams
+Er. Rajan Karmacharya
+St. Xavier’s College Maitighar
+Object-Oriented Analysis and Design
+●
+OOAD stands for Object-Oriented Analysis and Design.
+●
+It is a software engineering approach that focuses on modeling real-world objects and 
+their interactions.
+●
+OOAD is based on the principles of object-oriented programming, which include 
+encapsulation, inheritance, and polymorphism.
+●
+OOAD is iterative and incremental.
+●
+It is based on the use of models to represent the system being developed.
+●
+OOAD is focused on the identiﬁcation of objects and their relationships.
+●
+It is based on the use of abstraction to simplify the complexity of the system being 
+developed.
+Basic Characteristics of Object-Oriented Systems
+Modularity
+Break down complex systems into smaller, 
+manageable components.
+Encapsulation
+Hide internal details and expose only 
+necessary information to other components.
+Inheritance
+Reusability of code and characteristics 
+through the hierarchy of classes.
+Polymorphism
+Ability to use a single interface to represent 
+different forms and behaviors.
+Abstraction
+Represent real-world entities ignoring unnecessary 
+details. 
+Identity
+Each object in has a unique identity that 
+distinguishes it from other objects which is often 
+assigned through a reference or a memory 
+address.
+OOAD vs Structured Design
+1
+Modular vs Procedural
+OOAD emphasizes modular design 
+compared to the procedural approach of 
+Structured Design.
+2
+Reusability and Extensibility
+OOAD enables code reuse and extensibility 
+through inheritance and polymorphism.
+3
+Flexibility and Scalability
+OOAD provides ﬂexibility and scalability in 
+handling changing requirements.
+4
+Complexity Management
+OOAD allows complex systems to be 
+managed more effectively through 
+encapsulation and abstraction.
+Introduction to Uniﬁed Modeling Language (UML)
+UML is a standardized visual language that facilitates communication and understanding across the 
+software development lifecycle. It provides a set of notations and diagrams to model software systems, 
+making them easier to design, implement, and maintain.
+Class Diagram
+Model the structure of a system, its 
+classes, attributes, and relationships.
+Use Case Diagram
+Visualize system functionality through 
+actors and their interactions.
+Sequence Diagram
+Illustrate the dynamic behavior of a 
+system, showing the order of 
+interactions between objects.
+Introduction to Uniﬁed Modeling Language (UML)
+●
+UML is a standardized visual language that facilitates communication and understanding across 
+the software development lifecycle. It provides a set of notations and diagrams to model software 
+systems, making them easier to design, implement, and maintain.
+●
+UML is a standardized modeling language consisting of an integrated set of diagrams.
+●
+It was developed to help system and software developers for specifying, visualizing, constructing, 
+and documenting the artifacts of software systems.
+●
+UML is a very important part of developing object-oriented software and the software 
+development process.
+Why Uniﬁed Modeling Language (UML)?
+●
+Provide users with a ready-to-use, expressive visual modeling language so they can develop and 
+exchange meaningful models.
+●
+Provide extensibility and specialization mechanisms to extend the core concepts.
+●
+Be independent of particular programming languages and development processes.
+●
+Provide a formal basis for understanding the modeling language.
+●
+Encourage the growth of the OO tools market.
+●
+Support higher-level development concepts such as collaborations, frameworks, patterns and 
+components.
+●
+Integrate best practices.
+Beneﬁts of Uniﬁed Modeling Language (UML)
+1
+Clarity and Understanding
+UML provides a common language and 
+visual representation, enhancing 
+communication and comprehension.
+2
+Design Visualization
+UML diagrams aid in visualizing and 
+conceptualizing complex systems, making 
+design decisions more informed.
+3
+Documentation and Maintenance
+UML diagrams serve as a comprehensive 
+documentation resource, facilitating 
+system maintenance and updates.
+4
+Team Collaboration
+UML fosters collaboration by enabling 
+stakeholders to share and reﬁne their ideas 
+and requirements more effectively.
+Structural vs Behavioral Diagrams
+1
+Structural
+●
+Structure diagrams show the static structure of the system and its parts on different abstraction and 
+implementation levels and how they are related to each other. The elements in a structure diagram 
+represent the meaningful concepts of a system, and may include abstract, real world and 
+implementation concepts.
+●
+View the system in terms of objects and their relationships. 
+●
+Includes class diagrams, object diagrams, deployment, and component diagrams.
+2
+Behavioral
+●
+Behavior diagrams show the dynamic behavior of the objects in a system, which can be described as a 
+series of changes to the system over time.
+●
+View the interactions between system objects. Includes use case diagrams, activity diagrams, 
+sequence diagrams, and state diagrams.
+Structural Diagrams for Object-Oriented Systems
+Class Diagram
+Illustrates the static 
+structure of a 
+system, its classes, 
+relationships, and 
+attributes.
+Object Diagram
+Displays instances of 
+classes and their 
+relationships at a 
+speciﬁc point in time.
+Deployment 
+Diagram
+Shows the physical 
+deployment of 
+software 
+components on 
+hardware nodes.
+Component 
+Diagram
+Represents the 
+high-level 
+organization of 
+software 
+components and 
+their dependencies.
+The Class Diagram
+What is it?
+●
+A diagram that shows the classes in a system, their attributes, and their relationships.
+●
+The class diagram is a central modeling technique that runs through nearly all object-oriented 
+methods. This diagram describes the types of objects in the system and various kinds of static 
+relationships which exist between them.
+●
+Class diagrams provide a clear and concise way to visualize the structure of a software system, 
+helping developers, designers, and stakeholders understand how different classes in the system 
+relate to each other. They serve as a valuable tool for designing, documenting, and communicating 
+the architecture of object-oriented software systems.
+Why use it?
+Class diagrams help understand the structure of an object-oriented system and its design patterns.
+The Class Diagram
+A Class Notation consists of three parts
+1.
+Class Name
+●
+The name of the class appears in the ﬁrst partition.
+2.
+Class Attributes
+●
+Attributes are shown in the second partition.
+●
+The attribute type is shown after the colon.
+●
+Attributes map onto member variables (data members) in code.
+3.
+Class Operations (Methods)
+●
+Operations are shown in the third partition. They are services the class provides.
+●
+The return type of a method is shown after the colon at the end of the method signature.
+●
+The return type of method parameters is shown after the colon following the parameter name.
+●
+Operations map onto class methods in code
+The graphical representation of the class - BankAccount:
+●
+BankAccount has 2 attributes and 2 operations
+The Class Diagram
+Visibility of Class Members
+Class members (attributes and methods) have a speciﬁc visibility assigned to them.
+See table below for how to represent them in UML.
+We made the `owner` and balance private as well 
+as the withdraw method. 
+But we kept the deposit method public. (Anyone 
+can put money in, but not everyone can take 
+money out.)
+The Class Diagram
+Relationships
+The Class Diagram
+The Class Diagram
+The Class Diagram
+Library Management System
+The Object Diagram
+What is it?
+●
+An object diagram represents a speciﬁc instance of a class diagram at a certain moment in time. 
+●
+An object diagram is a graph of instances, including objects and data values. A static object 
+diagram is an instance of a class diagram; it shows a snapshot of the detailed state of a system at a 
+point in time. 
+●
+The difference is that a class diagram represents an abstract model consisting of classes and their 
+relationships. However, an object diagram represents an instance at a particular moment, which is 
+concrete in nature.
+Why use it?
+Object diagrams are useful when you need to understand the interactions between objects in a 
+particular system.
+The Object Diagram
+The Component Diagram
+What is it?
+●
+A component diagram depicts how components are wired together to form larger components or 
+software systems. 
+●
+It illustrates the architectures of the software components and the dependencies between them. 
+Those software components including run-time components, executable components also the 
+source code components.
+●
+It provides a high-level view of the components that make up the system and how they interact 
+with each other. 
+●
+Component diagrams are particularly valuable for designing, documenting, and communicating 
+the architecture of complex software systems.
+Why use it?
+Component diagrams are used to model the software architecture, to visualize dependencies, and to 
+aid in software maintenance.
+The Component Diagram
+The Deployment Diagram
+What is it?
+●
+The Deployment Diagram helps to model the physical aspect of an Object-Oriented software 
+system. 
+●
+It is used to illustrate the physical deployment of software components within a hardware 
+environment.
+●
+It shows architecture of the system as deployment (distribution) of software artifacts to 
+deployment targets. Artifacts represent concrete elements in the physical world that are the result 
+of a development process. It models the run-time conﬁguration in a static view and visualizes the 
+distribution of artifacts in an application. In most cases, it involves modeling the hardware 
+conﬁgurations together with the software components that lived on.
+Why use it?
+They are useful when you need to model the hardware and software infrastructure used by a system.
+The Deployment Diagram
+The Deployment Diagram
+The Deployment Diagram
+Behavioral Diagrams for Object-Oriented Systems
+1
+Use Case Diagram
+Capture the requirements of a system through 
+interactions between actors and use cases.
+2
+Activity Diagram
+Presents the workﬂow and logic behind a 
+particular use case or process.
+3
+Sequence Diagram
+Illustrate the interaction between objects over a 
+time sequence.
+Show how objects interact with each other, arranged in a 
+sequence. Emphasizes the timeline of events and the 
+object interactions.
+4
+State Diagram
+Visualize the states and transitions of an object or 
+system throughout its lifecycle
+Show how objects change state in response to events. 
+Used to model complex systems where modes of 
+operation require different courses of action.
+USE CASE Diagram
+What is it?
+●
+It is a diagram in UML that is used to visually represent the interactions and relationships between 
+different actors (users or external systems) and the various use cases (functional requirements) of a 
+system or software application.
+●
+Use case diagrams provide a high-level view of how the system is expected to behave from a user 
+or external system perspective.
+●
+Use cases represent only the functional requirements of a system. Other requirements such as 
+business rules, quality of service requirements, and implementation constraints must be 
+represented separately, again, with other UML diagrams.
+●
+A use case diagram is usually simple. It does not show the detail of the use cases:
+○
+It only summarizes some of the relationships between use cases, actors, and systems.
+○
+It does not show the order in which steps are performed to achieve the goals of each use case.
+USE CASE Diagram
+Purpose
+1.
+Requirements analysis: They help in gathering and documenting system requirements from a 
+user's perspective.
+2.
+Communication: They provide a clear and concise way to communicate and discuss system 
+functionality with stakeholders.
+3.
+Testing: Use cases serve as a basis for deﬁning test cases and ensuring that the system meets its 
+functional requirements.
+4.
+Design: Use cases can help drive the design of the system, as they represent the high-level 
+functionalities that need to be implemented.
+USE CASE Diagram
+Notation >> Actor
+●
+Actors are external entities that interact with the system. They can be people, 
+other software systems, or even hardware devices. Actors are represented as 
+stick ﬁgures or simple icons, and their names are displayed next to them.
+●
+Someone interacts with use case (system function).
+●
+Named by noun.
+●
+Actor plays a role in the business
+●
+Similar to the concept of user, but a user can play different roles
+●
+For example:
+○
+A prof. can be instructor and also researcher
+○
+plays 2 roles with two systems
+●
+Actor triggers use case(s).
+●
+Actor has a responsibility toward the system (inputs), and Actor has 
+expectations from the system (outputs).
+USE CASE Diagram
+How to Identify Actor ?
+●
+Who uses the system?
+●
+Who installs the system?
+●
+Who starts up the system?
+●
+Who maintains the system?
+●
+Who shuts down the system?
+●
+What other systems use this system?
+●
+Who gets information from this system?
+●
+Who provides information to the system?
+●
+Does anything happen automatically at a present time?
+USE CASE Diagram
+Notation >> Use Case
+●
+Use cases represent speciﬁc functionalities or tasks that the 
+system can perform. Each use case describes a speciﬁc 
+interaction between an actor and the system. Use cases are 
+represented as ovals, and their names are typically placed inside 
+the ovals.
+●
+System function (process - automated or manual)
+●
+Named by verb + Noun (or Noun Phrase).
+●
+i.e. Do something
+●
+Each Actor must be linked to a use case, while some use cases 
+may not be linked to actors.
+USE CASE Diagram
+How to identify Use Case ?
+●
+What functions will the actor want from the system?
+●
+Does the system store information? What actors will create, read, update or 
+delete this information?
+●
+Does the system need to notify an actor about changes in the internal state?
+●
+Are there any external events the system must know about? What actor informs 
+the system of those events?
+USE CASE Diagram
+Notation >> Association ( Communication Link )
+●
+Lines or arrows connecting actors to use cases represent 
+associations. These lines show that an actor is involved in the 
+execution of a particular use case. The association lines indicate 
+which actors have access to which use cases.
+●
+The participation of an actor in a use case is shown by 
+connecting an actor to a use case by a solid link.
+●
+Actors may be connected to use cases by associations, 
+indicating that the actor and the use case communicate with 
+one another using messages.
+USE CASE Diagram
+Notation >> System Boundary
+●
+A rectangle or boundary box may enclose all the use cases to 
+represent the scope of the system. This boundary helps to 
+distinguish the system from its external actors.
+●
+The system boundary is potentially the entire system as deﬁned 
+in the requirements document.
+●
+For large and complex systems, each module may be the system 
+boundary.
+●
+For example, for an ERP system for an organization, each of the 
+modules such as personnel, payroll, accounting, etc. can form a 
+system boundary for use cases speciﬁc to each of these business 
+functions.
+●
+The entire system can span all of these modules depicting the 
+overall system boundary
+USE CASE Diagram
+Structuring Use Case Diagram with Relationship
+●
+Use cases share different kinds of relationships. Deﬁning the relationship between two use cases is 
+the decision of the software analysts of the use case diagram.
+●
+ A relationship between two use cases is basically modeling the dependency between the two use 
+cases. 
+●
+The reuse of an existing use case by using different types of relationships reduces the overall effort 
+required in developing a system. 
+●
+Use case relationships are listed as:
+○
+Extends >> The use case is optional and comes after the base use case. It is represented by a 
+dashed arrow in the direction of the base use case with the notation <<extend>>.
+○
+Includes >> The use case is mandatory and part of the base use case. It is represented by a 
+dashed arrow in the direction of the included use case with the notation <<include>>.
+USE CASE Diagram
+Extends
+●
+Indicates that an "Invalid Password" use 
+case may include (subject to speciﬁed in 
+the extension) the behavior speciﬁed by 
+base use case "Login Account".
+●
+Depict with a directed arrow having a 
+dotted line. The tip of arrowhead points to 
+the base use case and the child use case 
+is connected at the base of the arrow.
+●
+The stereotype "<<extends>>" identiﬁes as 
+an extend relationship
+USE CASE Diagram
+Includes
+●
+When a use case is depicted as using the functionality 
+of another use case, the relationship between the use 
+cases is named as include or uses relationship.
+●
+A use case includes the functionality described in 
+another use case as a part of its business process ﬂow.
+●
+A uses relationship from base use case to child use 
+case indicates that an instance of the base use case 
+will include the behavior as speciﬁed in the child use 
+case.
+●
+An include relationship is depicted with a directed 
+arrow having a dotted line. The tip of arrowhead points 
+to the child use case and the parent use case 
+connected at the base of the arrow.
+●
+The stereotype "<<include>>" identiﬁes the relationship 
+as an include relationship. 
+USE CASE Diagram
+Generalization
+●
+A generalization relationship is a parent-child 
+relationship between use cases.
+●
+The child use case is an enhancement of the 
+parent use case.
+●
+Generalization is shown as a directed arrow 
+with a triangle arrowhead.
+●
+The child use case is connected at the base of 
+the arrow. The tip of the arrow is connected to 
+the parent use case.
+USE CASE Diagram
+●
+In the given use case diagram, the 
+use case “Read book” includes the 
+use case “Open book”. If a reader 
+reads the book, he must open it too, 
+as it is mandatory for the base use 
+case (read book). 
+●
+The use case “read book” extends to 
+the use case “turn page”, which 
+means that turning the page while 
+reading the book is optional.
+●
+ The base use case in this scenario 
+(read book) is complete without the 
+extended use case.
+USE CASE Diagram
+Include = reuse of functionality
+Extends = new and/or optional functionality
+●
+Include = reuse of functionality (i.e. the 
+included functionality is used or could 
+be used elsewhere in the system). 
+Include therefore denotes a 
+dependency on another use case.
+●
+An including use case calls or invokes 
+the included one. Inclusion is used to 
+show how a use case breaks into 
+smaller steps. The included use case is 
+at the arrowhead end.
+●
+Extends = adding (not reusing) functionality 
+and also any optional functionality. Extends 
+therefore can denote one of two things:
+1. adding new features/capabilities to a use 
+case (optional or not)
+2. any optional use cases (existing or not).
+●
+Meanwhile, an extending use case adds goals 
+and steps to the extended use case. The 
+extensions operate only under certain 
+conditions. The extended use case is at the 
+arrowhead end.
+USE CASE Diagram
+USE CASE Diagram
+USE CASE Diagram
+Activity  Diagram
+●
+Activity diagrams are graphical representations of workﬂows of stepwise activities and actions with support 
+for choice, iteration and concurrency. It describes the ﬂow of control of the target system, such as the 
+exploring complex business rules and operations, describing the use case also the business process. In the 
+Uniﬁed Modeling Language, activity diagrams are intended to model both computational and 
+organizational processes (i.e. workﬂows).
+Sequence  Diagram
+●
+Sequence Diagram
+○
+A depiction of the interaction among objects during certain periods of time
+●
+Activation
+○
+The time period during which an object performs an operation
+●
+Messages
+○
+Means by which objects communicate with each other
+Sequence  Diagram
+●
+Synchronous Message
+○
+A type of message in which the caller has to wait for the receiving object to ﬁnish 
+executing the called operation before it can resume execution itself
+●
+Asynchronous Message
+○
+A type of message in which the caller does not have to wait for the recipient to handle the 
+message
+●
+Simple Message
+○
+A message that transfers control from the sender to the recipient without describing the 
+details of the communication
+Sequence  Diagram
+State  Diagram
+●
+State
+○
+A condition during the life of an object during which it satisﬁes some conditions, performs some 
+actions or waits for some events
+○
+Shown as a rectangle with rounded corners
+●
+State Transition
+○
+The changes in the attribute of an object or in the links an object has with other objects
+○
+Shown as a solid arrow
+○
+Diagrammed with a guard condition and action
+●
+Event
+○
+Something that takes place at a certain point in time
+●
+State Diagram
+○
+A state diagram depicts the various state transitions or changes an object can experience during 
+its lifetime, along with the events that cause those transitions.
+State  Diagram
+Success Factors for OOAD Projects
+Domain Expertise
+Strong understanding of the problem domain 
+and user requirements.
+Clear Communication
+Effective collaboration and communication 
+among all stakeholders.
+Iterative Development
+Iteratively reﬁne and improve the system 
+based on user feedback.
+Adaptability
+Ability to adapt to evolving business needs 
+and technological advancements.
+Done!!
+Thank you…

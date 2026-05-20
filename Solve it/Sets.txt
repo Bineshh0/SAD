@@ -1,0 +1,244 @@
+Tribhuvan University
+Institute of Science and Technology
+2081
+
+Bachelor Level / fifth-semester / Science
+Computer Science and Information Technology (CSC315)
+System Analysis and Design
+
+Full Marks: 60 + 20 + 20
+Pass Marks: 24 + 8 + 8
+Time: 3 Hours
+
+Candidates are required to give their answers in their own words as far as practicable.
+The figures in the margin indicate full marks.
+
+SECTION A
+
+Attempt any TWO question.
+
+1. Explain prototyping model with a neat diagram. List out its advantages and dis-advantages.
+
+2. Draw a reduced decision table for the following scenario:
+   An applicant has to fill up the form to participate in a music competition. The applicant’s age should be greater than 18 years and nationality has to be Nepalese for being selected for the competition. The applicant will be provided a registration number after paying Rs. 5000 as an entry fee. The applicant has to play an instrument for three minutes else will be disqualified. Experts will provide points on the basis of some criteria. The applicant having the highest point will be declared winner and will get a cash prize of Rs. 1,00,000 and all the qualified applicants will get a gift hamper.
+
+3. Differentiate between black box and white box testing. Explain the testing process.
+
+SECTION B
+
+Attempt any EIGHT question.
+
+4. Briefly explain different phases of project management.
+
+5. How can CASE tool help in developing product? Explain with respect to different phases of SDLC.
+
+6. Draw use case diagram and class diagram for the following scenario:
+   The admin and user has to log in to the patient record system. The user can see details of its records but will not be able to make changes. The changes will be controlled by admin. The admin has authority to generate reports and send it to doctors and users.
+
+7. How do you think effective interfaces can be designed? Explain
+
+8. List the advantages of Normalization. Explain 2NF with an example.
+
+9. Explain how disruptive technologies can be used in determining requirement.
+
+10. Difference between process modeling and data modeling. How do you think data modeling play an important role?
+
+11. An initial investment of Rs. 1,00,000 is required to start a company. The cash flow-in is Rs. 40,000 per year. Assuming interest rate as 10%, calculate the discounted payback period. (use Net Present Value)
+
+12. Write short notes on:
+    a. PERT
+    b. Deliverables
+------------------------------------------------------------------
+Tribhuvan University
+Institute of Science and Technology
+2080
+
+Bachelor Level / fifth-semester / Science
+Computer Science and Information Technology (CSC315)
+System Analysis and Design
+
+Full Marks: 60 + 20 + 20
+Pass Marks: 24 + 8 + 8
+Time: 3 Hours
+
+Candidates are required to give their answers in their own words as far as practicable.
+The figures in the margin indicate full marks.
+
+Section A
+
+Attempt any two questions.
+
+1. What activities are at the heart of systems development process? List and explain some of the problems with the traditional waterfall SDLC. Explain Agile development in brief.
+
+2. What do you mean by balancing DFDs? Draw context diagram and data flow diagrams for online movie rental system that allows its users to watch movies online.
+
+3. Explain physical database design. Why is physical database design important? Differentiate logical database design with physical database design.
+
+Section B
+
+Attempt any eight questions.
+
+4. Describe different activities performed by the project manager during project planning.
+
+5. Describe the steps involved in corporate strategic planning.
+
+6. Define feasibility study. Explain economic and schedule feasibility in brief.
+
+7. List traditional methods for determining system requirements. Explain advantages and pitfalls of observing workers to determine system requirements.
+
+8. Draw ER diagram to store data about students, programs, and courses at your college.
+
+9. Describe several methods for interacting with the system.
+
+10. What are the major activities of system maintenance? Explain.
+
+11. Explain class diagram with suitable example.
+
+12. Write short notes on:
+    a. Network Diagram
+    b. Structural and Behavioral Diagrams
+------------------------------------------------------------------
+Tribhuvan University
+Institute of Science and Technology
+2079
+
+Bachelor Level / fifth-semester / Science
+Computer Science and Information Technology (CSC315)
+System Analysis and Design
+
+Full Marks: 60 + 20 + 20
+Pass Marks: 24 + 8 + 8
+Time: 3 Hours
+
+Candidates are required to give their answers in their own words as far as practicable.
+The figures in the margin indicate full marks.
+
+Section A
+
+Attempt any TWO questions.
+
+1. Differentiate between black box and white box testing. Explain different stages of testing.
+
+2. Why do we use DFD? Draw context diagram and data flow diagrams of a retail clothing store in a mall that sells different cloths to its customers.
+
+3. Compare structured development with object-oriented development. Explain use case diagram and class diagram with suitable example.
+
+Section B
+
+Attempt any EIGHT questions.
+
+4. Explain common skills of a project manager. Which skill do you think is most important?
+
+5. Describe the project identification and selection process.
+
+6. List and describe the steps in the project initiation and planning process.
+
+7. Explain Joint Application Design in brief. How is it better than traditional information gathering techniques?
+
+8. What is conceptual data modeling? Explain conceptual data modeling process.
+
+9. Compare form with report. Explain the process of designing forms and reports.
+
+10. Define system maintenance. Explain the process of maintaining information systems in brief.
+
+11. Write short notes on:
+    a. CASE tools
+    b. Baseline project plan
+------------------------------------------------------------------
+Tribhuvan University
+Institute of Science and Technology
+2078
+
+Bachelor Level / fifth-semester / Science
+Computer Science and Information Technology (CSC315)
+System Analysis and Design
+
+Full Marks: 60 + 20 + 20
+Pass Marks: 24 + 8 + 8
+Time: 3 Hours
+
+Candidates are required to give their answers in their own words as far as practicable.
+The figures in the margin indicate full marks.
+
+Section A
+
+Attempt Any Two Question.
+
+1. What is system development life cycle (SDLC)? Explain each phase of SDLC in detail.
+
+2. Assume monetary benefits of an information system of $70,000 the first year and increasing benefits of $10,000 a year for the next four years, one-time development costs of $90,000, and recurring costs of $40,000 per year over the duration of the systems life. The discount rate for the company was 1 percent. Using a five-year time horizon, calculate the net present value of these costs and benefits. Also, calculate the overall return on investment and then present a breakeven analysis. At what point does breakeven occur?
+
+3. What is conceptual data model? How do you gather information for conceptual data modeling? Draw an ER diagram for a retail store in a mall which sells different items to its customers.
+
+Section B
+
+Attempt Eight Question.
+
+4. What is system analysis and design? Why is it important for developing information systems?
+
+5. Why do we need CASE tool during system development? What are different components of CASE tool?
+
+6. What is project management? Explain some activities and skills of a project manager.
+
+7. Explain the process initiating and planning information system development project in brief.
+
+8. How can you use prototyping for determining system prototyping requirements? Compare throwaway with evolutionary prototyping.
+
+9. What is the purpose of database design? Compare logical design with physical design.
+
+10. What is testing? Explain any four different testing techniques.
+
+11. What is class diagram? Explain class diagram with suitable example.
+
+12. Write short notes on:
+    a. Agile development
+    b. Decision tree
+------------------------------------------------------------------
+Tribhuvan University
+Institute of Science and Technology
+2076
+
+Bachelor Level / fifth-semester / Science
+Computer Science and Information Technology (CSC315)
+System Analysis and Design
+
+Full Marks: 60 + 20 + 20
+Pass Marks: 24 + 8 + 8
+Time: 3 Hours
+
+Candidates are required to give their answers in their own words as far as practicable.
+The figures in the margin indicate full marks.
+
+Section A
+
+Attempt any TWO Questions
+
+1. What is the waterfall model? Explain the prototyping model for developing information systems along with merits and demerits.
+
+2. Define feasibility. Explain different categories of feasibility. How do you measure economic feasibility?
+
+3. Assuming a retail clothing store in a mall, draw a context diagram and a level-0 diagram that represent the selling system at the store.
+
+Section B
+
+Attempt any EIGHT questions
+
+4. Explain the modern approach to system analysis and design.
+
+5. What is rapid application development? Explain.
+
+6. What is project initiation? Explain different activities you will perform during project initiation phase.
+
+7. What is the process of identifying and selecting information system development project in brief.
+
+8. What is a group interview? What are the benefits and drawbacks of group interviews?
+
+9. How do you format forms and reports? Explain general guidelines for formatting forms and reports.
+
+10. List major activities of maintenance. Explain different types of maintenance activities.
+
+11. What is object-oriented development? How is it different from structured development?
+
+12. Write short notes on
+    a. Spiral model
+    b. Decision table

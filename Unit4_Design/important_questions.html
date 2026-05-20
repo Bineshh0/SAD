@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Design | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 4: Design — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model Questions</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q1: How do you format forms and reports? Explain general guidelines for formatting forms and reports? (2+3=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Formatting Forms and Reports (2 marks):</strong><br>
+Formatting involves the intentional arrangement of data, text, highlights, and white space on a form (input interface) or report (output document). Proper formatting is critical to usability; it ensures that the user can navigate the document intuitively, enter data without errors, and read the output quickly without becoming visually overwhelmed.
+
+<strong>General Guidelines for Formatting (3 marks):</strong><br>
+<ol>
+<li><strong>Meaningful Titles:</strong> Every screen or page must have a clear, highly visible title describing the content (e.g., "Quarterly Sales Summary"). Include revision dates or timestamps to prevent users from acting on outdated data.</li>
+<li><strong>Highlighting Information:</strong> Use bolding, italicizing, underlining, or color highlighting to draw attention to critical data (like error fields or warnings). However, highlighting must be used <em>sparingly</em>. If too many items are highlighted, the user becomes confused (visual clutter).</li>
+<li><strong>Displaying Text:</strong> Display standard text using mixed upper and lowercase letters. Do not type entire paragraphs in all capitals, as it slows reading comprehension. Use standard abbreviations if space is tight.</li>
+<li><strong>Designing Tables and Lists:</strong> 
+  <ul>
+  <li>Labels and data should be separated by spaces.</li>
+  <li>Sorting should be logical (alphabetical or chronological).</li>
+  <li>Left-justify text data (like names) and right-justify numeric data (like prices) so decimal points align properly for easy scanning.</li>
+  </ul>
+</li>
+</ol>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q2: Define Database Normalization. Explain 1NF, 2NF, and 3NF in brief. (2+3=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Database Normalization (2 marks):</strong><br>
+Normalization is the process of organizing data within a relational database to minimize data redundancy and eliminate update, insertion, and deletion anomalies. It involves breaking down a large, complex table into smaller, simpler, and more stable tables based on relationship rules.
+
+<strong>1NF, 2NF, and 3NF (3 marks):</strong><br>
+<ol>
+<li><strong>First Normal Form (1NF):</strong> A table is in 1NF if it contains no repeating groups or arrays. Every column must contain atomic (indivisible) values, and every row must have a unique identifier (Primary Key).</li>
+<li><strong>Second Normal Form (2NF):</strong> A table is in 2NF if it is already in 1NF AND every non-key column is fully functionally dependent on the <em>entire</em> primary key. (This rule only applies if the table has a composite primary key made of two or more columns. There can be no partial dependencies).</li>
+<li><strong>Third Normal Form (3NF):</strong> A table is in 3NF if it is already in 2NF AND there are no transitive dependencies. This means a non-primary key column cannot depend on another non-primary key column. Any such column must be moved to a separate table.</li>
+</ol>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q3: How do you transform an Entity-Relationship Diagram (ERD) into Relational Tables? Discuss the rules for 1:N and M:N relationships. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Transforming an ERD into a physical database schema requires following specific mapping rules:
+
+<ol>
+<li><strong>Regular Entities:</strong> Every standard entity in the ERD corresponds directly to a physical database table. The attributes become the columns, and the unique identifier of the entity becomes the Primary Key of the table.</li>
+<li><strong>1:N (One-to-Many) Relationships:</strong> To map a 1:N relationship, you take the Primary Key from the entity on the "One" side and place it as a <strong>Foreign Key</strong> into the table representing the entity on the "Many" side. (e.g., A CUSTOMER (One) places many ORDERS (Many). The <code>CustomerID</code> is added as a column in the <code>ORDERS</code> table).</li>
+<li><strong>M:N (Many-to-Many) Relationships:</strong> Relational databases cannot natively handle Many-to-Many relationships. You must create a brand new, third table (called an Associative Entity or Junction Table). The primary keys from the two original entities are placed into this new table, forming a composite primary key. (e.g., STUDENTS and COURSES. Create an <code>ENROLLMENT</code> table containing <code>StudentID</code> and <code>CourseID</code>).</li>
+</ol>
+</div>
+
+<footer>
+Unit 4 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

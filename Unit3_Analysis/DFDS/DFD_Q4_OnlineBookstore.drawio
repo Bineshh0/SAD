@@ -1,0 +1,493 @@
+<mxfile host="app.diagrams.net" agent="Antigravity" version="24.0.0">
+
+  <!-- ============================================================ -->
+  <!-- LEVEL 0: CONTEXT DIAGRAM                                      -->
+  <!-- ============================================================ -->
+  <diagram name="Level 0 - Context Diagram" id="level0-context-q4">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t0" value="Level 0: Context Diagram – Online Bookstore System" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20" width="580" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Process 0 -->
+        <mxCell id="p0" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="390" y="270" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_id" value="0" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="272" width="220" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="298" width="220" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p0_nm" value="Online&lt;br&gt;Bookstore&lt;br&gt;System" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="390" y="310" width="220" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- External Entities -->
+        <mxCell id="e_cust" value="Customer" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin" value="Admin" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="530" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pay" value="Payment&lt;br&gt;Gateway" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="80" width="130" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ship" value="Shipping&lt;br&gt;Company" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="530" width="130" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="f01" value="Order, Payment Info" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e_cust" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f02" value="Order Confirmation, Books" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p0" target="e_cust">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="335" />
+              <mxPoint x="280" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f03" value="Payment Request" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p0" target="e_pay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f04" value="Payment Status" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e_pay" target="p0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="150" />
+              <mxPoint x="720" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f05" value="Shipping Details" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p0" target="e_ship">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f06" value="Delivery Status" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e_ship" target="p0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="510" />
+              <mxPoint x="720" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f07" value="Book / Inventory Updates" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e_admin" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f08" value="Sales Reports" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p0" target="e_admin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="370" />
+              <mxPoint x="280" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ============================================================ -->
+  <!-- LEVEL 1: SYSTEM DECOMPOSITION                                 -->
+  <!-- ============================================================ -->
+  <diagram name="Level 1 - System DFD" id="level1-q4">
+    <mxGraphModel dx="1500" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="Level 1 DFD – Online Bookstore System" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="550" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- External Entities -->
+        <mxCell id="e1_cust" value="Customer" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="50" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="e1_pay" value="Payment&lt;br&gt;Gateway" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="50" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="e1_ship" value="Shipping&lt;br&gt;Company" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="720" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="e1_admin" value="Admin" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="720" width="120" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Process 1.0: Browse and Search Books -->
+        <mxCell id="p1" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="260" y="100" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_id" value="1.0" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="100" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="123" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_nm" value="Browse and&lt;br&gt;Search Books" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="133" width="170" height="67" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.0: Process Order -->
+        <mxCell id="p2" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="550" y="100" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_id" value="2.0" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="100" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="123" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_nm" value="Process&lt;br&gt;Order" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="550" y="133" width="170" height="67" as="geometry" />
+        </mxCell>
+
+        <!-- Process 3.0: Process Payment -->
+        <mxCell id="p3" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="830" y="100" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_id" value="3.0" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="100" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="123" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_nm" value="Process&lt;br&gt;Payment" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="830" y="133" width="170" height="67" as="geometry" />
+        </mxCell>
+
+        <!-- Process 4.0: Ship Order -->
+        <mxCell id="p4" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="830" y="570" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_id" value="4.0" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="570" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="593" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_nm" value="Ship&lt;br&gt;Order" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="830" y="603" width="170" height="67" as="geometry" />
+        </mxCell>
+
+        <!-- Process 5.0: Manage Inventory -->
+        <mxCell id="p5" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="260" y="570" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_id" value="5.0" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="570" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="593" width="170" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_nm" value="Manage&lt;br&gt;Inventory" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="603" width="170" height="67" as="geometry" />
+        </mxCell>
+
+        <!-- Data Stores -->
+        <mxCell id="d1" value="D1    Book Catalog" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="460" y="330" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="D2    Customer Database" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="100" y="330" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="D3    Order Database" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="460" y="400" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="D4    Payment Records" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="460" y="470" width="200" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="fl1" value="Search Query" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e1_cust" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2" value="Book List" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p1" target="e1_cust">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="150" y="120" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl3" value="Selected Books" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl4" value="D1 Read" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="d1" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl5" value="D2 Update" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p2" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl6" value="Order Record" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p2" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl7" value="Payment Info" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl8" value="Payment Request" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p3" target="e1_pay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl9" value="Payment Status" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e1_pay" target="p3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1100" y="145" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl10" value="Payment Record" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p3" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl11" value="Confirmed Order" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1000" y="350" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl12" value="Confirmation" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p3" target="e1_cust">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="550" y="60" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl13" value="Shipping Info" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p4" target="e1_ship">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl14" value="Delivery Status" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e1_ship" target="p4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1100" y="650" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl15" value="Add/Update Books" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e1_admin" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl16" value="Update Catalog" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p5" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl17" value="Sales Reports" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p5" target="e1_admin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="150" y="630" /></Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ============================================================ -->
+  <!-- LEVEL 2: DECOMPOSITION OF PROCESS 2.0 (Process Order)         -->
+  <!-- ============================================================ -->
+  <diagram name="Level 2 - Process 2.0 Expanded" id="level2-q4">
+    <mxGraphModel dx="1422" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t2" value="Level 2 DFD – Process 2.0: Process Order" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="10" width="600" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- External Entity: Customer (boundary) -->
+        <mxCell id="e2_cust" value="Customer" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="120" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.1: Add to Cart -->
+        <mxCell id="p21" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="250" y="60" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p21_id" value="2.1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="60" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p21_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="80" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p21_nm" value="Add to&lt;br&gt;Cart" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="90" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.2: Verify Customer -->
+        <mxCell id="p22" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="600" y="60" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p22_id" value="2.2" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="60" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p22_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p22_nm" value="Verify&lt;br&gt;Customer" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="90" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.3: Calculate Total -->
+        <mxCell id="p23" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="250" y="360" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p23_id" value="2.3" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="360" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p23_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="380" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p23_nm" value="Calculate&lt;br&gt;Total" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="390" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.4: Create Order -->
+        <mxCell id="p24" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="360" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p24_id" value="2.4" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="360" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p24_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="380" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p24_nm" value="Create&lt;br&gt;Order" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="390" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Data Stores -->
+        <mxCell id="d2_1" value="D1    Book Catalog" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="900" y="180" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d2_2" value="D2    Customer Database" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="900" y="240" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d2_3" value="D3    Order Database" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="520" y="560" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d2_cart" value="D5    Shopping Cart" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="250" y="230" width="200" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="fl2_1" value="Selected Books" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e2_cust" target="p21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_2" value="Cart Items" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p21" target="d2_cart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_3" value="Book Info" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="d2_1" target="p21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_4" value="Cart + Customer" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p21" target="p22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_5" value="Customer Lookup" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p22" target="d2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_6" value="Verified Cart" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p22" target="p23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="500" y="280" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl2_7" value="Cart Items" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="d2_cart" target="p23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_8" value="Total Amount" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p23" target="p24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl2_9" value="Order Record" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p24" target="d2_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ============================================================ -->
+  <!-- LEVEL 3: DECOMPOSITION OF PROCESS 2.1 (Add to Cart)          -->
+  <!-- ============================================================ -->
+  <diagram name="Level 3 - Process 2.1 Expanded" id="level3-q4">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t3" value="Level 3 DFD – Process 2.1: Add to Cart" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="10" width="550" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- External Entity: Customer -->
+        <mxCell id="e3_cust" value="Customer" style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="100" width="120" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.1.1: Select Book -->
+        <mxCell id="p211" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="250" y="70" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p211_id" value="2.1.1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="70" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p211_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="90" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p211_nm" value="Select&lt;br&gt;Book" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.1.2: Check Availability -->
+        <mxCell id="p212" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="570" y="70" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p212_id" value="2.1.2" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="70" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p212_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="90" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p212_nm" value="Check&lt;br&gt;Availability" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="570" y="100" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Process 2.1.3: Update Cart -->
+        <mxCell id="p213" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="400" y="310" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p213_id" value="2.1.3" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="310" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p213_ln" value="" style="line;strokeWidth=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="330" width="160" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p213_nm" value="Update&lt;br&gt;Cart" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="400" y="340" width="160" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Data Stores -->
+        <mxCell id="d3_1" value="D1    Book Catalog" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="780" y="200" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="d3_2" value="D5    Shopping Cart" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="500" width="200" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="fl3_1" value="Book Selection" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="e3_cust" target="p211">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl3_2" value="Book ID, Qty" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p211" target="p212">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl3_3" value="Stock Check" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p212" target="d3_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl3_4" value="Stock Status" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="d3_1" target="p212">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="850" y="130" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fl3_5" value="Available Book + Qty" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p212" target="p213">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl3_6" value="Cart Entry" style="endArrow=block;endFill=1;html=1;fontSize=10;strokeWidth=1.2;" edge="1" parent="1" source="p213" target="d3_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fl3_7" value="Cart Confirmation" style="endArrow=block;endFill=1;html=1;fontSize=11;strokeWidth=1.5;" edge="1" parent="1" source="p213" target="e3_cust">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

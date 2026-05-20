@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1.3 - Managing the Information Systems Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+        }
+
+        .slide {
+            min-height: 100vh;
+            padding: 40px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-bottom: 3px solid #16213e;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            overflow: hidden;
+            max-width: 100vw;
+        }
+
+        .slide-title {
+            background: linear-gradient(135deg, #0f3460 0%, #533483 100%);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #e94560;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #00fff5;
+            margin-bottom: 30px;
+            border-left: 5px solid #e94560;
+            padding-left: 20px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #ffd700;
+            margin: 20px 0 15px;
+        }
+
+        p,
+        li {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #ddd;
+        }
+
+        ul {
+            margin-left: 40px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        li::marker {
+            color: #e94560;
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #00fff5;
+            margin-top: 10px;
+        }
+
+        .meta {
+            font-size: 1.2rem;
+            color: #888;
+            margin-top: 30px;
+        }
+
+        .highlight {
+            background: linear-gradient(90deg, #e94560, #533483);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 15px 0;
+            border-left: 4px solid #00fff5;
+        }
+
+        .formula {
+            background: #0f3460;
+            padding: 20px 30px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 1.5rem;
+            color: #ffd700;
+            display: inline-block;
+            margin: 15px 0;
+        }
+
+        table {
+            width: 100%;
+            max-width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            table-layout: fixed;
+        }
+
+        th,
+        td {
+            padding: 10px 12px;
+            text-align: left;
+            border: 1px solid #333;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        th {
+            background: #0f3460;
+            color: #00fff5;
+            font-size: 1.1rem;
+        }
+
+        td {
+            background: rgba(255, 255, 255, 0.03);
+            font-size: 1rem;
+        }
+
+        .citation {
+            font-size: 1rem;
+            color: #888;
+            font-style: italic;
+        }
+
+        .ref-num {
+            color: #e94560;
+            font-weight: bold;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .diagram {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            color: #333;
+            text-align: center;
+        }
+
+        .gantt-bar {
+            height: 30px;
+            background: linear-gradient(90deg, #e94560, #533483);
+            border-radius: 5px;
+            margin: 5px 0;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        .slide-num {
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            color: #555;
+            font-size: 1rem;
+        }
+
+        @media print {
+            @page {
+                size: 11in 8.5in;
+                margin: 0;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            html,
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #1a1a2e !important;
+            }
+
+            .slide {
+                break-after: page;
+                break-inside: avoid;
+                page-break-after: always;
+                page-break-inside: avoid;
+                width: 11in !important;
+                height: 8.5in !important;
+                min-height: 8.5in !important;
+                max-height: 8.5in !important;
+                padding: 30px 40px;
+                box-sizing: border-box;
+                background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important;
+                border-bottom: none !important;
+                overflow: hidden;
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: flex-start !important;
+                position: relative;
+            }
+
+            .slide-title {
+                background: linear-gradient(135deg, #0f3460 0%, #533483 100%) !important;
+                justify-content: center !important;
+            }
+
+            .slide:last-child {
+                break-after: auto;
+                page-break-after: auto;
+            }
+
+            .highlight {
+                background: none !important;
+                -webkit-background-clip: unset !important;
+                background-clip: unset !important;
+                -webkit-text-fill-color: #e94560 !important;
+                color: #e94560 !important;
+                font-weight: bold;
+            }
+
+            .box {
+                background: rgba(255, 255, 255, 0.08) !important;
+            }
+
+            th {
+                background: #0f3460 !important;
+            }
+
+            td {
+                background: rgba(255, 255, 255, 0.05) !important;
+            }
+
+            h1 {
+                font-size: 2.8rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.4rem;
+            }
+
+            p,
+            li {
+                font-size: 1.1rem;
+                line-height: 1.6;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Slide 1: Title -->
+    <div class="slide slide-title" style="text-align: center; justify-content: center;">
+        <h1>Managing the Information Systems Project</h1>
+        <p class="subtitle">Unit 1.3: Representing & Scheduling Project Plans</p>
+        <p class="subtitle" style="margin-top: 15px;">Using Project Management Software</p>
+        <p class="meta" style="margin-top: 50px;">System Analysis and Design (CSC315)<br>5th Semester</p>
+    </div>
+
+    <!-- Slide 2: Outline -->
+    <div class="slide">
+        <h2>Presentation Outline</h2>
+        <div class="two-col">
+            <div class="box">
+                <h3>Part C: Representing & Scheduling Project Plans</h3>
+                <ul>
+                    <li>Gantt Charts</li>
+                    <li>Network Diagrams</li>
+                    <li>Representing Project Plans</li>
+                    <li>PERT Analysis & Time Estimation</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Part D: Project Management Software</h3>
+                <ul>
+                    <li>Overview of PM Tools</li>
+                    <li>Popular Software Solutions</li>
+                    <li>Features & Benefits</li>
+                    <li>Selection Criteria</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Representing Project Plans -->
+    <div class="slide">
+        <h2>Representing Project Plans</h2>
+        <p style="margin-bottom: 25px;">Project plans are documented representations that outline the scope, schedule,
+            and resources required to complete a project successfully <span class="ref-num">[1]</span>.</p>
+
+        <div class="box">
+            <h3>Key Components of Project Plans</h3>
+            <ul>
+                <li><span class="highlight">Work Breakdown Structure (WBS)</span> – Hierarchical decomposition of
+                    project work</li>
+                <li><span class="highlight">Task Dependencies</span> – Relationships between tasks (FS, FF, SS, SF)</li>
+                <li><span class="highlight">Resource Allocation</span> – Assignment of people, equipment, and materials
+                </li>
+                <li><span class="highlight">Timeline & Milestones</span> – Key dates and deliverables</li>
+                <li><span class="highlight">Budget Estimates</span> – Cost projections for project completion</li>
+            </ul>
+        </div>
+        <p class="citation">Project plans serve as the roadmap for project execution and control <span
+                class="ref-num">[2]</span>.</p>
+    </div>
+
+    <!-- Slide 4: Gantt Charts Introduction -->
+    <div class="slide">
+        <h2>Gantt Charts</h2>
+        <p style="margin-bottom: 20px;">A <span class="highlight">Gantt Chart</span> is a horizontal bar chart used to
+            represent a project schedule, developed by Henry Gantt in the 1910s <span class="ref-num">[3]</span>.</p>
+
+        <div class="diagram">
+            <h3 style="color: #333; margin-bottom: 15px;">Sample Gantt Chart</h3>
+            <table style="background: #f5f5f5; color: #333;">
+                <tr>
+                    <th style="width: 150px; background: #0f3460;">Task</th>
+                    <th colspan="8" style="background: #0f3460;">Week 1 | Week 2 | Week 3 | Week 4</th>
+                </tr>
+                <tr>
+                    <td>Requirements</td>
+                    <td colspan="2">
+                        <div class="gantt-bar">4 days</div>
+                    </td>
+                    <td colspan="6"></td>
+                </tr>
+                <tr>
+                    <td>Design</td>
+                    <td colspan="1"></td>
+                    <td colspan="3">
+                        <div class="gantt-bar">6 days</div>
+                    </td>
+                    <td colspan="4"></td>
+                </tr>
+                <tr>
+                    <td>Development</td>
+                    <td colspan="3"></td>
+                    <td colspan="4">
+                        <div class="gantt-bar">8 days</div>
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Testing</td>
+                    <td colspan="6"></td>
+                    <td colspan="2">
+                        <div class="gantt-bar">4 days</div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- Slide 5: Gantt Chart Features -->
+    <div class="slide">
+        <h2>Gantt Chart Features & Benefits</h2>
+        <div class="two-col">
+            <div class="box">
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Horizontal time axis</li>
+                    <li>Task bars showing duration</li>
+                    <li>Dependency links between tasks</li>
+                    <li>Milestone markers (diamonds)</li>
+                    <li>Progress indicators</li>
+                    <li>Resource assignments</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Benefits</h3>
+                <ul>
+                    <li>Easy to understand and interpret</li>
+                    <li>Visual representation of schedule</li>
+                    <li>Helps identify overlapping tasks</li>
+                    <li>Facilitates progress tracking</li>
+                    <li>Supports resource planning</li>
+                    <li>Widely used in industry <span class="ref-num">[4]</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="box" style="border-left-color: #e94560; margin-top: 20px;">
+            <p><strong>Limitation:</strong> Gantt charts don't clearly show task dependencies and critical path in
+                complex projects <span class="ref-num">[1]</span>.</p>
+        </div>
+    </div>
+
+    <!-- Slide 6: Network Diagrams Introduction -->
+    <div class="slide">
+        <h2>Network Diagrams</h2>
+        <p style="margin-bottom: 20px;">Network diagrams graphically display project activities and their dependencies,
+            showing the logical sequence of work <span class="ref-num">[2]</span>.</p>
+
+        <div class="two-col">
+            <div class="box">
+                <h3>Activity-on-Node (AON)</h3>
+                <ul>
+                    <li>Activities represented as <strong>nodes (boxes)</strong></li>
+                    <li>Arrows show dependencies</li>
+                    <li>Most commonly used method</li>
+                    <li>Used in PERT and CPM</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Activity-on-Arrow (AOA)</h3>
+                <ul>
+                    <li>Activities represented as <strong>arrows</strong></li>
+                    <li>Nodes represent events</li>
+                    <li>May require dummy activities</li>
+                    <li>Less common today</li>
+                </ul>
+            </div>
+        </div>
+        <p class="citation" style="margin-top: 20px;">Network diagrams are essential for critical path analysis and
+            project scheduling <span class="ref-num">[5]</span>.</p>
+    </div>
+
+    <!-- Slide 7: Network Diagram Example -->
+    <div class="slide">
+        <h2>Network Diagram Components</h2>
+
+        <div class="diagram" style="padding: 30px;">
+            <h3 style="color: #333; margin-bottom: 20px;">Activity-on-Node (AON) Diagram Example</h3>
+            <svg width="700" height="200" style="display: block; margin: auto;">
+                <!-- Nodes -->
+                <rect x="10" y="80" width="80" height="50" fill="#0f3460" rx="5" />
+                <text x="50" y="110" fill="#fff" text-anchor="middle" font-size="14">START</text>
+
+                <rect x="150" y="30" width="80" height="50" fill="#e94560" rx="5" />
+                <text x="190" y="55" fill="#fff" text-anchor="middle" font-size="12">Task A</text>
+                <text x="190" y="70" fill="#ffd700" text-anchor="middle" font-size="10">5 days</text>
+
+                <rect x="150" y="130" width="80" height="50" fill="#e94560" rx="5" />
+                <text x="190" y="155" fill="#fff" text-anchor="middle" font-size="12">Task B</text>
+                <text x="190" y="170" fill="#ffd700" text-anchor="middle" font-size="10">3 days</text>
+
+                <rect x="300" y="80" width="80" height="50" fill="#533483" rx="5" />
+                <text x="340" y="105" fill="#fff" text-anchor="middle" font-size="12">Task C</text>
+                <text x="340" y="120" fill="#ffd700" text-anchor="middle" font-size="10">4 days</text>
+
+                <rect x="450" y="80" width="80" height="50" fill="#e94560" rx="5" />
+                <text x="490" y="105" fill="#fff" text-anchor="middle" font-size="12">Task D</text>
+                <text x="490" y="120" fill="#ffd700" text-anchor="middle" font-size="10">6 days</text>
+
+                <rect x="600" y="80" width="80" height="50" fill="#0f3460" rx="5" />
+                <text x="640" y="110" fill="#fff" text-anchor="middle" font-size="14">END</text>
+
+                <!-- Arrows -->
+                <line x1="90" y1="105" x2="150" y2="55" stroke="#00fff5" stroke-width="2" marker-end="url(#arrow)" />
+                <line x1="90" y1="105" x2="150" y2="155" stroke="#00fff5" stroke-width="2" />
+                <line x1="230" y1="55" x2="300" y2="105" stroke="#00fff5" stroke-width="2" />
+                <line x1="230" y1="155" x2="300" y2="105" stroke="#00fff5" stroke-width="2" />
+                <line x1="380" y1="105" x2="450" y2="105" stroke="#00fff5" stroke-width="2" />
+                <line x1="530" y1="105" x2="600" y2="105" stroke="#00fff5" stroke-width="2" />
+
+                <defs>
+                    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"
+                        markerUnits="strokeWidth">
+                        <path d="M0,0 L0,6 L9,3 z" fill="#00fff5" />
+                    </marker>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="box">
+            <h3>Key Concepts</h3>
+            <ul>
+                <li><span class="highlight">Critical Path</span> – Longest path through the network; determines minimum
+                    project duration</li>
+                <li><span class="highlight">Slack/Float</span> – Amount of time a task can be delayed without affecting
+                    the project end date</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 8: PERT Introduction -->
+    <div class="slide">
+        <h2>PERT - Program Evaluation and Review Technique</h2>
+        <p style="margin-bottom: 20px;">PERT is a statistical tool used to analyze and represent tasks involved in
+            completing a project, developed by the U.S. Navy in 1958 for the Polaris missile project <span
+                class="ref-num">[5]</span>.</p>
+
+        <div class="box">
+            <h3>Three Time Estimates in PERT</h3>
+            <ul>
+                <li><span class="highlight">Optimistic Time (O)</span> – Best-case scenario; minimum time if everything
+                    goes well</li>
+                <li><span class="highlight">Most Likely Time (M)</span> – Expected time under normal conditions</li>
+                <li><span class="highlight">Pessimistic Time (P)</span> – Worst-case scenario; maximum time if
+                    everything goes wrong</li>
+            </ul>
+        </div>
+
+        <p style="margin-top: 20px;">PERT uses probability theory to calculate the expected time for task completion
+            <span class="ref-num">[6]</span>.
+        </p>
+    </div>
+
+    <!-- Slide 9: PERT Formula -->
+    <div class="slide">
+        <h2>Calculating Expected Time Duration using PERT</h2>
+
+        <div class="box" style="text-align: center;">
+            <h3>PERT Expected Time Formula</h3>
+            <div class="formula">
+                T<sub>E</sub> = (O + 4M + P) / 6
+            </div>
+            <p style="margin-top: 15px; font-size: 1.1rem;">
+                Where: T<sub>E</sub> = Expected Time, O = Optimistic, M = Most Likely, P = Pessimistic
+            </p>
+        </div>
+
+        <div class="box" style="margin-top: 25px;">
+            <h3>Standard Deviation (σ)</h3>
+            <div class="formula">
+                σ = (P - O) / 6
+            </div>
+            <p style="margin-top: 15px; font-size: 1.1rem;">
+                Standard deviation measures the uncertainty in the time estimate <span class="ref-num">[6]</span>.
+            </p>
+        </div>
+
+        <p class="citation" style="margin-top: 20px;">The formula is based on beta distribution, giving more weight to
+            the most likely estimate <span class="ref-num">[5]</span>.</p>
+    </div>
+
+    <!-- Slide 10: PERT Example -->
+    <div class="slide">
+        <h2>PERT Calculation Example</h2>
+
+        <table>
+            <tr>
+                <th>Task</th>
+                <th>Optimistic (O)</th>
+                <th>Most Likely (M)</th>
+                <th>Pessimistic (P)</th>
+                <th>Expected Time (T<sub>E</sub>)</th>
+                <th>Std Dev (σ)</th>
+            </tr>
+            <tr>
+                <td>Requirements Analysis</td>
+                <td>3 days</td>
+                <td>5 days</td>
+                <td>10 days</td>
+                <td style="color: #00fff5; font-weight: bold;">(3+4×5+10)/6 = 5.5 days</td>
+                <td>1.17</td>
+            </tr>
+            <tr>
+                <td>System Design</td>
+                <td>5 days</td>
+                <td>8 days</td>
+                <td>14 days</td>
+                <td style="color: #00fff5; font-weight: bold;">(5+4×8+14)/6 = 8.5 days</td>
+                <td>1.50</td>
+            </tr>
+            <tr>
+                <td>Implementation</td>
+                <td>10 days</td>
+                <td>15 days</td>
+                <td>25 days</td>
+                <td style="color: #00fff5; font-weight: bold;">(10+4×15+25)/6 = 15.8 days</td>
+                <td>2.50</td>
+            </tr>
+            <tr>
+                <td>Testing</td>
+                <td>4 days</td>
+                <td>6 days</td>
+                <td>12 days</td>
+                <td style="color: #00fff5; font-weight: bold;">(4+4×6+12)/6 = 6.7 days</td>
+                <td>1.33</td>
+            </tr>
+        </table>
+
+        <div class="box" style="margin-top: 20px; border-left-color: #ffd700;">
+            <p><strong>Project Variance</strong> = Sum of variances on critical path = Σσ² <span
+                    class="ref-num">[6]</span></p>
+        </div>
+    </div>
+
+    <!-- Slide 11: PERT vs CPM -->
+    <div class="slide">
+        <h2>PERT vs CPM Comparison</h2>
+
+        <table>
+            <tr>
+                <th>Aspect</th>
+                <th>PERT</th>
+                <th>CPM (Critical Path Method)</th>
+            </tr>
+            <tr>
+                <td>Time Estimates</td>
+                <td>Three estimates (O, M, P)</td>
+                <td>Single deterministic estimate</td>
+            </tr>
+            <tr>
+                <td>Nature</td>
+                <td>Probabilistic</td>
+                <td>Deterministic</td>
+            </tr>
+            <tr>
+                <td>Focus</td>
+                <td>Time uncertainty</td>
+                <td>Time-cost trade-off</td>
+            </tr>
+            <tr>
+                <td>Best For</td>
+                <td>R&D, new projects</td>
+                <td>Well-defined, routine projects</td>
+            </tr>
+            <tr>
+                <td>Developed</td>
+                <td>1958 (U.S. Navy)</td>
+                <td>1957 (DuPont)</td>
+            </tr>
+        </table>
+        <p class="citation" style="margin-top: 20px;">Both techniques help identify the critical path and manage project
+            schedules <span class="ref-num">[3]</span>.</p>
+    </div>
+
+    <!-- Slide 12: Project Management Software -->
+    <div class="slide">
+        <h2>Using Project Management Software</h2>
+        <p style="margin-bottom: 20px;">Project Management Software automates and simplifies the planning, scheduling,
+            tracking, and reporting of project activities <span class="ref-num">[4]</span>.</p>
+
+        <div class="box">
+            <h3>Core Capabilities</h3>
+            <ul>
+                <li><span class="highlight">Task Management</span> – Create, assign, and track tasks</li>
+                <li><span class="highlight">Scheduling</span> – Automated Gantt charts and calendars</li>
+                <li><span class="highlight">Resource Management</span> – Allocate and balance workloads</li>
+                <li><span class="highlight">Collaboration</span> – Team communication and file sharing</li>
+                <li><span class="highlight">Reporting</span> – Progress dashboards and status reports</li>
+                <li><span class="highlight">Budget Tracking</span> – Cost management and forecasting</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 13: Popular PM Tools -->
+    <div class="slide">
+        <h2>Popular Project Management Software</h2>
+
+        <table>
+            <tr>
+                <th>Software</th>
+                <th>Type</th>
+                <th>Best For</th>
+                <th>Key Features</th>
+            </tr>
+            <tr>
+                <td style="color: #00fff5; font-weight: bold;">Microsoft Project</td>
+                <td>Desktop/Cloud</td>
+                <td>Large enterprises</td>
+                <td>Advanced scheduling, resource leveling</td>
+            </tr>
+            <tr>
+                <td style="color: #00fff5; font-weight: bold;">Jira</td>
+                <td>Cloud</td>
+                <td>Agile/Software teams</td>
+                <td>Scrum boards, sprint planning</td>
+            </tr>
+            <tr>
+                <td style="color: #00fff5; font-weight: bold;">Asana</td>
+                <td>Cloud</td>
+                <td>Cross-functional teams</td>
+                <td>Workflow automation, portfolios</td>
+            </tr>
+            <tr>
+                <td style="color: #00fff5; font-weight: bold;">Trello</td>
+                <td>Cloud</td>
+                <td>Small teams, personal</td>
+                <td>Kanban boards, simplicity</td>
+            </tr>
+            <tr>
+                <td style="color: #00fff5; font-weight: bold;">Monday.com</td>
+                <td>Cloud</td>
+                <td>Various industries</td>
+                <td>Visual dashboards, integrations</td>
+            </tr>
+        </table>
+        <p class="citation" style="margin-top: 15px;">Selection depends on project complexity, team size, and
+            organizational needs <span class="ref-num">[7]</span>.</p>
+    </div>
+
+    <!-- Slide 14: Benefits of PM Software -->
+    <div class="slide">
+        <h2>Benefits of Project Management Software</h2>
+
+        <div class="two-col">
+            <div class="box">
+                <h3>Efficiency Gains</h3>
+                <ul>
+                    <li>Automated scheduling & reminders</li>
+                    <li>Reduced manual data entry</li>
+                    <li>Quick report generation</li>
+                    <li>Template reusability</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Better Decision Making</h3>
+                <ul>
+                    <li>Real-time visibility</li>
+                    <li>Data-driven insights</li>
+                    <li>Risk identification</li>
+                    <li>Performance metrics</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="two-col" style="margin-top: 20px;">
+            <div class="box">
+                <h3>Improved Collaboration</h3>
+                <ul>
+                    <li>Centralized communication</li>
+                    <li>Document sharing</li>
+                    <li>Remote team coordination</li>
+                    <li>Stakeholder updates</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>Project Control</h3>
+                <ul>
+                    <li>Scope management</li>
+                    <li>Budget tracking</li>
+                    <li>Timeline monitoring</li>
+                    <li>Change management <span class="ref-num">[4]</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 15: Selecting PM Software -->
+    <div class="slide">
+        <h2>Criteria for Selecting PM Software</h2>
+
+        <div class="box">
+            <h3>Key Evaluation Factors</h3>
+            <ul>
+                <li><span class="highlight">Project Complexity</span> – Does it support the required features (Gantt,
+                    PERT, critical path)?</li>
+                <li><span class="highlight">Team Size</span> – Scalability and user licensing costs</li>
+                <li><span class="highlight">Integration</span> – Compatibility with existing tools (email, calendar,
+                    accounting)</li>
+                <li><span class="highlight">Usability</span> – Learning curve and user adoption</li>
+                <li><span class="highlight">Cost</span> – Licensing, implementation, and maintenance expenses</li>
+                <li><span class="highlight">Security</span> – Data protection and access controls</li>
+                <li><span class="highlight">Support</span> – Vendor reliability and customer service <span
+                        class="ref-num">[7]</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Slide 16: Summary -->
+    <div class="slide">
+        <h2>Summary</h2>
+
+        <div class="box">
+            <h3>Key Takeaways</h3>
+            <ul>
+                <li><span class="highlight">Gantt Charts</span> provide visual timeline representation of project
+                    schedules</li>
+                <li><span class="highlight">Network Diagrams</span> show task dependencies and enable critical path
+                    analysis</li>
+                <li><span class="highlight">PERT</span> uses three time estimates to calculate expected duration:
+                    T<sub>E</sub> = (O + 4M + P) / 6</li>
+                <li><span class="highlight">Project Management Software</span> integrates planning, scheduling, and
+                    tracking capabilities</li>
+                <li>Selecting the right PM tool depends on project needs, team size, and organizational requirements
+                </li>
+            </ul>
+        </div>
+
+        <p style="margin-top: 30px; font-size: 1.3rem;">These techniques and tools are essential for successful
+            information systems project management <span class="ref-num">[1]</span>.</p>
+    </div>
+
+    <!-- Slide 17: References -->
+    <div class="slide">
+        <h2>References (IEEE Format)</h2>
+
+        <div class="box" style="font-size: 1.1rem; line-height: 2;">
+            <p><span class="ref-num">[1]</span> J. A. Hoffer, J. F. George, and J. S. Valacich, <em>Modern Systems
+                    Analysis and Design</em>, 8th ed. Boston, MA, USA: Pearson, 2019.</p>
+
+            <p><span class="ref-num">[2]</span> G. B. Shelly and H. J. Rosenblatt, <em>Systems Analysis and Design</em>,
+                10th ed. Boston, MA, USA: Cengage Learning, 2014.</p>
+
+            <p><span class="ref-num">[3]</span> H. Kerzner, <em>Project Management: A Systems Approach to Planning,
+                    Scheduling, and Controlling</em>, 12th ed. Hoboken, NJ, USA: Wiley, 2017.</p>
+
+            <p><span class="ref-num">[4]</span> Project Management Institute, <em>A Guide to the Project Management Body
+                    of Knowledge (PMBOK Guide)</em>, 7th ed. Newtown Square, PA, USA: PMI, 2021.</p>
+
+            <p><span class="ref-num">[5]</span> K. E. Kendall and J. E. Kendall, <em>Systems Analysis and Design</em>,
+                10th ed. Boston, MA, USA: Pearson, 2019.</p>
+
+            <p><span class="ref-num">[6]</span> D. G. Malcolm, J. H. Roseboom, C. E. Clark, and W. Fazar, "Application
+                of a Technique for Research and Development Program Evaluation," <em>Operations Research</em>, vol. 7,
+                no. 5, pp. 646–669, 1959.</p>
+
+            <p><span class="ref-num">[7]</span> J. Westland, <em>The Project Management Life Cycle</em>. London, UK:
+                Kogan Page, 2006.</p>
+        </div>
+    </div>
+
+    <!-- Slide 18: Thank You -->
+    <div class="slide slide-title" style="text-align: center;">
+        <h1>Thank You!</h1>
+        <p class="subtitle">Questions & Discussion</p>
+        <p class="meta" style="margin-top: 50px;">
+            System Analysis and Design (CSC315)<br>
+            Unit 1.3: Managing the Information Systems Project
+        </p>
+    </div>
+
+</body>
+
+</html>

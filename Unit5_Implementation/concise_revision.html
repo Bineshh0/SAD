@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Implementation & Maintenance | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#60a5fa,#93c5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#60a5fa;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#60a5fa10;border-left:3px solid #60a5fa;border-radius:0 8px 8px 0}
+h3{color:#93c5fd;font-size:1.0rem;margin:14px 0 6px}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#93c5fd}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 5: Implementation & Maintenance — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>5.1 System Implementation</h2>
+<ul>
+<li><strong>System Implementation:</strong> Converting physical design specs into working software/hardware. Most expensive phase after maintenance.</li>
+<li><strong>6 Activities:</strong> Coding → Testing → Installation → Documentation → Training → Support.</li>
+<li><strong>Coding:</strong> Turning design specs into working code.</li>
+<li><strong>Testing:</strong> Can begin in parallel with coding. Planned during analysis and design, executed during implementation.</li>
+</ul>
+
+<h2>5.1.1 Types of Testing</h2>
+<ul>
+<li><strong>Inspection:</strong> Examining code for predictable errors. Code NOT executed.</li>
+<li><strong>Walkthrough:</strong> Programmer presents code to reviewers, focusing on logic.</li>
+<li><strong>Desk Checking:</strong> Manually executing code sequentially.</li>
+<li><strong>Syntax Testing:</strong> Done by compiler. Errors found but code NOT executed.</li>
+<li><strong>Unit Testing:</strong> Tests individual functions/methods. White-box style. Also called Component Testing.</li>
+<li><strong>Integration Testing:</strong> Tests interfaces between combined modules.</li>
+<li><strong>System Testing:</strong> Tests the fully integrated system against requirements.</li>
+<li><strong>Stub Testing:</strong> Substitute code for untested subordinate modules in top-down testing.</li>
+<li><strong>Alpha:</strong> Testing at developer's site by potential users.</li>
+<li><strong>Beta:</strong> Testing in real environment with real data by external users.</li>
+</ul>
+
+<h2>5.1.2 Installation Approaches</h2>
+<ul>
+<li><strong>Direct:</strong> Old system OFF, new system ON. Fastest but highest risk.</li>
+<li><strong>Parallel:</strong> Both systems run simultaneously. Safest but most expensive.</li>
+<li><strong>Pilot (Single-Location):</strong> Try at one site first, then roll out.</li>
+<li><strong>Phased:</strong> Replace old system incrementally, component by component.</li>
+</ul>
+
+<h2>5.1.3 Documentation</h2>
+<ul>
+<li><strong>System Documentation:</strong> Design specs, internal workings, functionality → for maintenance programmers.</li>
+<li><strong>User Documentation:</strong> How to use the system → for end users. Includes online help.</li>
+</ul>
+
+<h2>5.1.4 Training & Support</h2>
+<ul>
+<li><strong>Training Topics:</strong> System use, computer concepts, IS concepts, organizational concepts, system management.</li>
+<li><strong>Support Mechanisms:</strong> Automated support (forums, FAQs), Help Desk (IS staff as first point of contact).</li>
+</ul>
+
+<h2>5.2 Maintaining Information Systems</h2>
+<ul>
+<li><strong>Maintenance = 60-80%</strong> of total IS budget!</li>
+<li><strong>4 Types:</strong>
+  <ul>
+  <li><strong>Corrective (~20%):</strong> Fix bugs and defects.</li>
+  <li><strong>Adaptive (~25%):</strong> Adapt to new environment/business needs.</li>
+  <li><strong>Perfective (~50%):</strong> Improve performance, add desired features. LARGEST share!</li>
+  <li><strong>Preventive (~5%):</strong> Prevent future failures.</li>
+  </ul>
+</li>
+<li><strong>Cost Factors:</strong> Latent defects, number of customers, documentation quality, maintenance personnel skill, tools, program structure.</li>
+<li><strong>MTBF (Mean Time Between Failures):</strong> Must increase rapidly over time → if not, signals major problems.</li>
+<li><strong>Configuration Management:</strong> Only authorized changes to baseline modules. System librarian controls check-in/check-out.</li>
+<li><strong>Reverse Engineering:</strong> Code → Design diagrams (automated tools).</li>
+<li><strong>Reengineering:</strong> Reading code + auto-improving its quality/performance.</li>
+</ul>
+
+<footer>
+Unit 5 Concise Revision — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

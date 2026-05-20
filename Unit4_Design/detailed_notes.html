@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Design | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🏗️ Unit 4: Design</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 7 Teaching Hours</p>
+
+<!-- 4.1 DESIGNING DATABASES -->
+<h2>4.1 Designing Databases</h2>
+
+<div class="def">
+<strong>Database Design</strong> is the process of translating the conceptual data models (ERDs) created during analysis into a physical, logical database structure that can be implemented using a Database Management System (DBMS).
+</div>
+
+<h3>4.1.1 Relational Database Model</h3>
+<p>The most common approach for structuring data. Data is represented as a set of related tables (relations).</p>
+<ul>
+<li><strong>Relation:</strong> A named, two-dimensional table of data. Each row (record) corresponds to a unique instance, and each column (field) corresponds to an attribute.</li>
+<li><strong>Primary Key:</strong> An attribute whose value is unique across all occurrences of a relation.</li>
+<li><strong>Foreign Key:</strong> An attribute that appears as a non-primary key attribute in one relation and as a primary key attribute in another relation. Used to link tables.</li>
+</ul>
+
+<h3>4.1.2 Normalization</h3>
+<div class="def">
+<strong>Normalization</strong> is the process of converting complex data structures into simple, stable data structures. It prevents data duplication and update anomalies.
+</div>
+<ul>
+<li><strong>First Normal Form (1NF):</strong> No repeating groups. Each cell contains only one atomic value. Data has a primary key.</li>
+<li><strong>Second Normal Form (2NF):</strong> Must be in 1NF. Every non-primary key attribute must be fully functionally dependent on the entire primary key (no partial dependencies). Only applies if the primary key is composite.</li>
+<li><strong>Third Normal Form (3NF):</strong> Must be in 2NF. No transitive dependencies exist (non-key attributes cannot depend on other non-key attributes).</li>
+</ul>
+
+<h3>4.1.3 Transforming E-R Diagrams into Relations</h3>
+<p>There are standard rules to convert ERDs into physical tables:</p>
+<ol>
+<li><strong>Regular Entities:</strong> Become base tables. The identifier becomes the Primary Key.</li>
+<li><strong>1:N Relationships:</strong> The Primary Key of the "One" side becomes a Foreign Key in the table on the "Many" side.</li>
+<li><strong>M:N Relationships:</strong> Create a new associative table (junction table/relation) consisting of the Primary Keys from the two connecting tables.</li>
+</ol>
+
+<h3>4.1.4 Designing Physical Files and Databases</h3>
+<p>This involves determining how data will be stored physically on storage media to achieve fast retrieval, compact storage, and high data integrity.</p>
+<ul>
+<li><strong>Designing Fields:</strong> Choosing the smallest unit of application data recognized by software (e.g., separating Name into First_Name and Last_Name). Choosing correct Data Types (VARCHAR, INT, DATE) to save space and ensure validity.</li>
+<li><strong>Designing Physical Tables:</strong> Deciding on physical database structures, utilizing indexing for fast searches, setting up file organization (sequential, indexed, or hashed).</li>
+</ul>
+
+<!-- 4.2 DESIGNING FORMS AND REPORTS -->
+<h2>4.2 Designing Forms and Reports</h2>
+
+<div class="def">
+<strong>Forms</strong> are business documents that contain predefined data and may include areas where additional data are to be filled in (input focus, e.g., login screen, checkout page).<br>
+<strong>Reports</strong> are business documents that contain only predefined data; they are a passive document used solely for reading or viewing (output focus, e.g., monthly sales summary).
+</div>
+
+<h3>4.2.1 Formatting Forms and Reports</h3>
+<p>Proper formatting ensures that the output is easily digestible by the user. Badly formatted reports cause confusion and errors.</p>
+<ul>
+<li><strong>Meaningful Titles:</strong> Clear, specific titles describing the content and use of the form/report. Give revision dates/versions.</li>
+<li><strong>Highlighting Information:</strong> Use selectively (bolding, italics, color) to notify users of errors, provide warnings, or draw attention to key data. Overusing highlights causes visual clutter.</li>
+<li><strong>Displaying Text:</strong> Display text in mixed upper/lower case. Use readable fonts and appropriate spacing. Left-justify text, right-justify numbers.</li>
+<li><strong>Designing Tables and Lists:</strong> Align columns properly, apply logical sorting, group related data, use appropriate spacing between rows and columns.</li>
+</ul>
+
+<h3>4.2.2 Assessing Usability</h3>
+<p>Usability is an overall evaluation of how a system performs in supporting a particular user for a particular task.</p>
+<ul>
+<li><strong>Speed:</strong> Can users complete their tasks efficiently?</li>
+<li><strong>Accuracy:</strong> Does the design prevent users from making mistakes?</li>
+<li><strong>Satisfaction:</strong> Do users like using the system?</li>
+</ul>
+
+<!-- 4.3 DESIGNING INTERFACES AND DIALOGUES -->
+<h2>4.3 Designing Interfaces and Dialogues</h2>
+
+<div class="def">
+<strong>Interface Design</strong> focuses on how information is provided to and captured from users. <br>
+<strong>Dialogue Design</strong> focuses on the sequencing of interface displays; how the system "converses" with the user over time.
+</div>
+
+<h3>4.3.1 Interaction Methods and Devices</h3>
+<p>Systems use varied interaction methods. The chosen method depends on the user's skill level and the task.</p>
+<ul>
+<li><strong>Command Line:</strong> Users enter explicit statements. High learning curve, but fast for experts (e.g., MS-DOS, Linux Bash).</li>
+<li><strong>Menu:</strong> A list of system options is provided. Very easy for beginners (e.g., dropdowns in Word).</li>
+<li><strong>Form Interaction:</strong> Highly structured data entry fields (e.g., online application).</li>
+<li><strong>Object-Based (GUI):</strong> Using icons/symbols to represent commands (e.g., clicking a trash can to delete). The most common today.</li>
+<li><strong>Natural Language:</strong> Voice interaction (e.g., Siri, Alexa).</li>
+</ul>
+
+<h3>4.3.2 Designing Interfaces</h3>
+<p>When designing graphical interfaces (GUIs), analysts must focus on giving users control, providing feedback, and preventing errors.</p>
+<ul>
+<li><strong>Feedback:</strong> The system must always acknowledge a user's action (e.g., "File saved successfully", or a loading spinner).</li>
+<li><strong>Error Messages:</strong> Must be helpful, not scolding. Instead of "ERROR 404", use "We couldn't find that page. Click here to return to the homepage."</li>
+<li><strong>Providing Help:</strong> Context-sensitive help, tooltips when hovering over buttons.</li>
+</ul>
+
+<h3>4.3.3 Designing Dialogues</h3>
+<p>A dialogue is the sequence of screens a user sees when completing a task.</p>
+<ul>
+<li><strong>Consistency:</strong> Dialogues should be consistent in sequence, terminology, and layout (e.g., the 'Next' button should always be in the bottom right corner).</li>
+<li><strong>Shortcuts:</strong> For frequent users, provide keyboard shortcuts to skip long dialogue sequences.</li>
+<li><strong>Reversibility:</strong> Users should be able to go back to the previous screen or undo an action easily if they make a mistake in a multi-step process (like a checkout wizard).</li>
+</ul>
+
+<footer>
+Unit 4 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

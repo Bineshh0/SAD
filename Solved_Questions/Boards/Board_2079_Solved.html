@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Board Question 2079 - Solved</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0a0a1a; color: #d1d5db; line-height: 1.8; padding: 30px; }
+        .wrap { max-width: 900px; margin: auto; }
+        h1 { text-align: center; font-size: 1.8em; padding: 24px; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; border-radius: 16px; margin-bottom: 10px; letter-spacing: -0.5px; }
+        .subtitle { text-align: center; color: #888; margin-bottom: 20px; font-style: italic; }
+        .group-hdr { text-align: center; font-size: 1.4em; color: #f59e0b; margin: 30px 0 10px; padding: 12px; border: 2px solid #f59e0b; border-radius: 12px; background: rgba(245, 158, 11, 0.05); }
+        .q-card { background: #18182f; border: 1px solid #2d2d4a; border-radius: 14px; padding: 22px 26px; margin: 22px 0; transition: border-color .3s; }
+        .q-card:hover { border-color: #ec4899; }
+        .q-num { display: inline-block; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; font-weight: 700; padding: 4px 14px; border-radius: 20px; font-size: .85em; margin-bottom: 4px; }
+        .marks { display: inline-block; background: #8b5cf6; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: .8em; margin-left: 8px; }
+        .q-title { color: #f59e0b; font-size: 1.1em; font-weight: 700; margin: 8px 0 14px; }
+        h4 { color: #ec4899; margin: 16px 0 8px; font-size: 1em; }
+        p { margin: 8px 0; text-align: justify; }
+        b { color: #fbbf24; }
+        em { color: #34d399; font-style: normal; }
+        ul, ol { margin: 8px 0 8px 22px; }
+        li { margin: 4px 0; }
+        .def { background: linear-gradient(135deg, #451a03, #4c1d95); padding: 14px 18px; border-radius: 10px; margin: 10px 0; border-left: 4px solid #ec4899; }
+        .solve { background: #1a1a3e; border: 1px solid #3b3b5e; padding: 14px; border-radius: 10px; margin: 10px 0; overflow-x: auto;}
+        table { width: 100%; border-collapse: collapse; margin: 14px 0; border-radius: 10px; overflow: hidden; }
+        th { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; padding: 10px; font-size: .9em; }
+        td { padding: 8px 10px; border: 1px solid #2d2d4a; background: #1a1a30; font-size: .9em; text-align: center; }
+        tr:nth-child(even) td { background: #1f1f3a; }
+        .diagram { border: 2px dashed #4b5563; padding: 20px; text-align: center; margin: 15px 0; border-radius: 10px; background: #111827; font-family: monospace; color: #6ee7b7; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>🚀 SAD Board Question 2079 — Solved</h1>
+    <p class="subtitle">System Analysis and Design (CSC315)</p>
+
+    <div class="group-hdr">📋 SECTION A — 10 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q1</span><span class="marks">10 marks</span>
+        <div class="q-title">Black Box vs White Box Testing & Stages of Testing</div>
+        
+        <h4>A. Black Box vs White Box Testing</h4>
+        <p><b>Black Box Testing:</b> The tester evaluates the software's functionality without any knowledge of its internal code structure or logic. The focus is entirely on providing valid/invalid inputs and verifying the outputs against system requirements.</p>
+        <p><b>White Box Testing:</b> The tester (usually a developer) examines the internal workings, structures, and algorithms of the code. The focus is on statement coverage, branch coverage, and ensuring all logical paths function correctly.</p>
+
+        <h4>B. Stages of Testing</h4>
+        <ol>
+            <li><b>Unit Testing:</b> Testing individual modules or functions in isolation (usually done by developers).</li>
+            <li><b>Integration Testing:</b> Testing the interfaces and data flow between multiple integrated modules.</li>
+            <li><b>System Testing:</b> Testing the completely integrated application as a whole to ensure it meets the SRS (System Requirement Specifications).</li>
+            <li><b>Acceptance Testing:</b> Beta testing performed by the end-users or clients to confirm the system meets their actual business needs before final deployment.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q2</span><span class="marks">10 marks</span>
+        <div class="q-title">Why DFD? Context Diagram & DFD of a Retail Clothing Store</div>
+
+        <h4>A. Why do we use DFD?</h4>
+        <p>A Data Flow Diagram (DFD) is used because it provides a visual, easy-to-understand representation of how data moves through an information system. It highlights the sources of data, the processes that transform the data, where data is stored, and where data is sent, without getting bogged down in complex hardware or software implementation details.</p>
+
+        <h4>B. Context Diagram (Level-0) for Retail Clothing Store</h4>
+        <div class="diagram">
+[Customer] ---(Payment / Item Request)---> (0: Retail Store System)
+(0: Retail Store System) ---(Receipt / Items)---> [Customer]
+
+[Supplier] <---(Purchase Orders)--- (0: Retail Store System)
+(0: Retail Store System) <---(Stock / Invoices)--- [Supplier]
+
+[Manager] <---(Sales Reports)--- (0: Retail Store System)
+        </div>
+
+        <h4>C. Level-1 DFD for Retail Clothing Store</h4>
+        <div class="diagram">
+[Customer] --(Item Request)--> (1.0 Process Sale)
+(1.0 Process Sale) <--(Price/Details)-- [D1: Inventory]
+(1.0 Process Sale) --(Total Amt)--> [Customer]
+
+[Customer] --(Payment)--> (2.0 Process Payment)
+(2.0 Process Payment) --(Receipt)--> [Customer]
+(2.0 Process Payment) --(Transaction Record)--> [D2: Sales History]
+
+(1.0 Process Sale) --(Item Deduct)--> (3.0 Update Inventory)
+(3.0 Update Inventory) --(Update)--> [D1: Inventory]
+
+[D1: Inventory] --(Low Stock Alert)--> (4.0 Manage Stock)
+(4.0 Manage Stock) --(Purchase Order)--> [Supplier]
+        </div>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q3</span><span class="marks">10 marks</span>
+        <div class="q-title">Structured vs Object-Oriented Development & UML Diagrams</div>
+
+        <h4>A. Structured vs Object-Oriented Development</h4>
+        <table>
+            <tr><th>Structured Development</th><th>Object-Oriented Development (OOD)</th></tr>
+            <tr><td>Focuses on processes and functions (actions).</td><td>Focuses on Objects (entities that contain both data and behavior).</td></tr>
+            <tr><td>Uses DFDs, ERDs, and Structure Charts.</td><td>Uses UML (Use Case, Class, Sequence diagrams).</td></tr>
+            <tr><td>Separates data and processes completely.</td><td>Encapsulates data and processes together within objects.</td></tr>
+            <tr><td>Best for linear, data-processing systems.</td><td>Best for complex, interactive, and modular systems.</td></tr>
+        </table>
+
+        <h4>B. Use Case Diagram Example (Library System)</h4>
+        <div class="diagram">
+Actors: Member, Librarian
+
+(Member) ----> [Borrow Book]
+(Member) ----> [Return Book]
+(Librarian) -> [Add New Book]
+(Librarian) -> [Issue Fine]
+[Borrow Book] --(includes)--> [Check Member Status]
+        </div>
+
+        <h4>C. Class Diagram Example (Library System)</h4>
+        <div class="diagram">
++-------------------------+
+|          Book           |
++-------------------------+
+| - bookID: int           |
+| - title: string         |
+| - status: string        |
++-------------------------+
+| + updateStatus()        |
++-------------------------+
+        </div>
+    </div>
+
+    <div class="group-hdr">📋 SECTION B — 5 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q4</span><span class="marks">5 marks</span>
+        <div class="q-title">Common Skills of a Project Manager</div>
+        <ul>
+            <li><b>Management Skills:</b> Resource allocation, risk management, and scheduling.</li>
+            <li><b>Leadership Skills:</b> Motivating the team and resolving conflicts.</li>
+            <li><b>Technical Skills:</b> Understanding the SDLC and software architectures.</li>
+            <li><b>Communication Skills:</b> Liaising between the technical team and business stakeholders.</li>
+        </ul>
+        <div class="def"><b>Most Important Skill:</b> <b>Communication/Leadership.</b> A project manager doesn't code the system; their primary job is to ensure everyone else understands the goal, stays motivated, and has the resources they need. Poor communication causes 90% of project failures.</div>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q5</span><span class="marks">5 marks</span>
+        <div class="q-title">Project Identification and Selection Process</div>
+        <p>This is the first phase of project planning where organizations decide which projects to pursue.</p>
+        <ol>
+            <li><b>Identify Potential Projects:</b> Projects are requested by top management, steering committees, user departments, or IT groups.</li>
+            <li><b>Classify and Rank:</b> Projects are evaluated based on value chain analysis, strategic alignment, and potential ROI.</li>
+            <li><b>Select Project:</b> A decision is made to accept, reject, or delay the project based on available resources and priority.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q6</span><span class="marks">5 marks</span>
+        <div class="q-title">Project Initiation and Planning Process</div>
+        <p><b>Initiation:</b> Establish the project team, establish relationships with the customer, build the Project Initiation Plan, and establish management procedures.</p>
+        <p><b>Planning:</b> Determine project scope and feasibility, divide the project into manageable tasks (WBS), estimate resources and create a schedule (Gantt chart), develop a Communication Plan, and finalize the <b>Baseline Project Plan (BPP)</b>.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q7</span><span class="marks">5 marks</span>
+        <div class="q-title">Joint Application Design (JAD)</div>
+        <p><b>JAD</b> is a highly structured group process where users, managers, and system analysts meet together for several days in a dedicated off-site room to specify system requirements rapidly.</p>
+        <p><b>Why it is better:</b> Traditional methods (like interviewing 20 people individually) take weeks and often result in conflicting requirements. JAD brings all key stakeholders into one room, resolving conflicts instantly, fostering consensus, and slashing the requirements-gathering timeline dramatically.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q8</span><span class="marks">5 marks</span>
+        <div class="q-title">Conceptual Data Modeling</div>
+        <p><b>Conceptual Data Modeling</b> is the process of creating a high-level, implementation-independent representation of organizational data. Its main deliverable is an <b>Entity-Relationship Diagram (ERD)</b>.</p>
+        <p><b>Process:</b></p>
+        <ol>
+            <li>Gather information from DFDs, interviews, and JAD sessions.</li>
+            <li>Identify the core Entities (e.g., Customer, Order).</li>
+            <li>Identify Attributes for each entity and designate Primary Keys.</li>
+            <li>Identify the Relationships between entities and determine their Cardinality (1:1, 1:M, M:N).</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q9</span><span class="marks">5 marks</span>
+        <div class="q-title">Forms vs Reports & Design Process</div>
+        <table>
+            <tr><th>Forms</th><th>Reports</th></tr>
+            <tr><td>Primarily used for data <b>input</b> and interaction.</td><td>Primarily used for data <b>output</b> and reading.</td></tr>
+            <tr><td>Contains interactive elements (text boxes, buttons).</td><td>Static, read-only formatted data (charts, tables).</td></tr>
+        </table>
+        <p><b>Design Process:</b> Collect requirements → Create initial paper/wireframe prototypes → Get user feedback → Refine the layout ensuring consistency, clear navigation, and easy-to-read typography → Build the final digital version.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q10</span><span class="marks">5 marks</span>
+        <div class="q-title">System Maintenance</div>
+        <p><b>System Maintenance</b> is the process of altering a system after it has been delivered to the user to correct faults, improve performance, or adapt to a changing environment.</p>
+        <p><b>Process:</b></p>
+        <ol>
+            <li><b>Obtain Request:</b> Receive a maintenance request from users.</li>
+            <li><b>Transform Request:</b> Analyze the request and determine its feasibility and impact.</li>
+            <li><b>Design Change:</b> Update DFDs/ERDs and design the code changes.</li>
+            <li><b>Implement Change:</b> Code, test (regression testing is crucial here), and deploy the update.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q11</span><span class="marks">5 marks</span>
+        <div class="q-title">Short Notes</div>
+        <h4>a. CASE tools (Computer-Aided Software Engineering)</h4>
+        <p>Software applications that automate the SDLC. Upper-CASE tools help in planning and diagramming (e.g., drawing DFDs), while Lower-CASE tools help in code generation and testing. They enforce consistency and speed up development.</p>
+
+        <h4>b. Baseline Project Plan (BPP)</h4>
+        <p>A crucial document generated at the end of the Project Planning phase. It contains all estimates of scope, benefits, costs, risks, and schedules. It acts as the "contract" against which project execution is measured. If the scope changes, the BPP must be officially updated.</p>
+    </div>
+
+</div>
+</body>
+</html>

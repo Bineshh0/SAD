@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 4 — Design | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#0a1a15,#102a20);border-radius:16px;margin-bottom:30px;border:1px solid #14b8a620}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#2dd4bf,#5eead4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#0d9488,#14b8a6);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#2dd4bf;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#2dd4bf10,transparent);border-left:4px solid #2dd4bf;border-radius:0 10px 10px 0}
+h3{color:#99f6e4;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#0a1515,#0f1a1a);border:1px solid #0d948840;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#5eead4}
+.mnemonic .label{color:#2dd4bf;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.rule-box{background:linear-gradient(135deg,#1a0a0a,#1a0a10);border:1px solid #ef444440;border-radius:12px;padding:16px;margin:14px 0}
+.rule-box h4{color:#fca5a5;margin-bottom:10px;font-size:.95rem}
+.rule-box ul{color:#fecaca}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#0f1a1a;color:#2dd4bf;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#0d948830;color:#5eead4;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🏗️ Unit 4: Design</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ NORMALIZATION RULES • 1:N & M:N MAPPING • FORMS & REPORTS</span>
+</div>
+
+<h2>4.1 Mastering Database Normalization <span class="marks">10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Strategy</span>
+Normalization questions test your logic. State the definitions precisely. If they ask "Why normalize?", say: "To prevent Insertion, Deletion, and Update Anomalies."
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — The 3 Normalization Rules</span>
+<strong>"The KEY, The Whole KEY, and Nothing But The KEY"</strong><br>
+<ul>
+<li><strong>1NF:</strong> atomic values only (Every row has a <strong>KEY</strong>).</li>
+<li><strong>2NF:</strong> No partial dependencies. Columns must depend on <strong>The Whole KEY</strong> (applies only if there are two primary keys).</li>
+<li><strong>3NF:</strong> No transitive dependencies. Columns must depend on <strong>Nothing But The KEY</strong> (a column cannot depend on a non-key column).</li>
+</ul>
+</div>
+
+<div class="rule-box">
+<h4>🚨 ERD to Tables Rules (Memorize exactly)</h4>
+<ul>
+<li><strong>Rule 1 (1:N):</strong> The foreign key ALWAYS goes to the "Many" side table. (If 1 Customer has Many Orders, put Customer_ID in the Orders table).</li>
+<li><strong>Rule 2 (M:N):</strong> Creating a 3rd table (Associative Entity). You MUST define a composite primary key consisting of both foreign keys (e.g., <code>[StudentID, CourseID]</code>) in this table.</li>
+</ul>
+</div>
+
+<h2>4.2 Forms vs Reports formatting <span class="marks">5 Marks</span></h2>
+
+<p>A classic difference you must establish immediately in your answer:</p>
+<ul>
+<li><strong>Form:</strong> You <em>input</em> data into it. (Active)</li>
+<li><strong>Report:</strong> You <em>read</em> data from it. (Passive)</li>
+</ul>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Assessing UI Usability</span>
+<strong>"SAS"</strong><br>
+<strong>S</strong>peed (How fast can I do the task?)<br>
+<strong>A</strong>ccuracy (Did the UI stop me from making a mistake?)<br>
+<strong>S</strong>atisfaction (Do I like looking at the screen?)
+</div>
+
+<h3>3 Key Formatting Rules to write in the exam:</h3>
+<ol>
+<li><strong>Text vs Number Alignment:</strong> Always state that words (names, cities) should be Left-Justified, and Numbers (prices, quantities) should be Right-Justified.</li>
+<li><strong>Highlighting:</strong> Highlight selectively (using bold or colors) for primary errors/warnings. Overusing highlights creates confusion ("visual clutter").</li>
+<li><strong>Titles:</strong> Meaningful titles with timestamps so users know if the report data is fresh or outdated.</li>
+</ol>
+
+<h2>4.3 Interfaces & Dialogues <span class="marks">5 Marks</span></h2>
+
+<p><strong>Interfaces</strong> give us control (mouse clicks, typing, voice matching). <strong>Dialogues</strong> give us sequences (screen 1 to screen 2 to screen 3).</p>
+
+<div class="exam-tip">
+<span class="label">Writing Strategy</span>
+If asked about good interface design, write about <strong>Feedback</strong> and <strong>Error Handling</strong>.
+</div>
+
+<ul>
+<li><strong>Feedback:</strong> The system must always tell the user it is "working" or "saving". A blank screen makes users panic and press the button twice, causing database errors.</li>
+<li><strong>Error Messages:</strong> Never use jargon or scolding language ("FATAL ERROR 0x82: USER INPUT WRONG"). Use constructive language ("Please enter your phone number using only numbers").</li>
+<li><strong>Dialogue Reversibility:</strong> Provide a way back. A checkout wizard must have an "Undo" or "Previous Step" button.</li>
+</ul>
+
+<footer>
+Unit 4 Study-Oriented Notes — System Analysis and Design (CSC315)<br>
+Enhanced with 'SAS' and 'The KEY' mnemonics & exam strategies
+</footer>
+</div>
+</body>
+</html>

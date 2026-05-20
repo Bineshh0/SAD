@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Unit 1: Foundations</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #16a085;
+            margin-top: 20px;
+        }
+
+        blockquote {
+            background: #f9f9f9;
+            border-left: 5px solid #ccc;
+            margin: 1.5em 10px;
+            padding: 0.5em 10px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        code {
+            background-color: #f1f1f1;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: Consolas, monospace;
+        }
+
+        .formula {
+            background-color: #e8f6f3;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #1abc9c;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>SAD Unit 1: Foundations for Systems Development</h1>
+
+    <blockquote>
+        <strong>Exam Focus:</strong> This unit often has long questions on SDLC phases, Agile vs. Traditional models,
+        and Project Management calculations (CPM/PERT).
+    </blockquote>
+
+    <h2>1.1 The Systems Development Environment</h2>
+
+    <h3>1.1.1 Introduction to Information Systems (IS)</h3>
+    <p>An <strong>Information System (IS)</strong> is an interrelated set of components (hardware, software, data,
+        people, processes) that collect, process, store, and distribute information to support decision-making.</p>
+
+    <p><strong>Key Components:</strong></p>
+    <ul>
+        <li><strong>Input:</strong> Raw data capture.</li>
+        <li><strong>Processing:</strong> Converting data into meaningful information.</li>
+        <li><strong>Output:</strong> Transferring processed info to users.</li>
+        <li><strong>Storage:</strong> Saving data for future use.</li>
+        <li><strong>Control:</strong> Ensuring system operates according to procedures.</li>
+    </ul>
+
+    <h3>1.1.2 Types of Information Systems</h3>
+    <table>
+        <tr>
+            <th>System Type</th>
+            <th>Level</th>
+            <th>Purpose</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><strong>TPS</strong> (Transaction Processing System)</td>
+            <td>Operational</td>
+            <td>Records daily routine transactions. Essential for business survival.</td>
+            <td>Payroll, Order Processing, ATM.</td>
+        </tr>
+        <tr>
+            <td><strong>MIS</strong> (Management Information System)</td>
+            <td>Management</td>
+            <td>Provides reports on current performance based on TPS data.</td>
+            <td>Sales analysis, Inventory report.</td>
+        </tr>
+        <tr>
+            <td><strong>DSS</strong> (Decision Support System)</td>
+            <td>Management</td>
+            <td>Supports semi-structured decisions using data models and "what-if" analysis.</td>
+            <td>Financial planning, Loan approval.</td>
+        </tr>
+        <tr>
+            <td><strong>EIS</strong> (Executive Information System)</td>
+            <td>Strategic</td>
+            <td>Supports long-term strategic decisions. Highly visual (dashboards).</td>
+            <td>Market trend analysis, 5-year forecasting.</td>
+        </tr>
+    </table>
+
+    <h3>1.1.3 Systems Development Life Cycle (SDLC) - <em>High Exam Probability</em></h3>
+    <p>The traditional methodology used to develop, maintain, and replace information systems.</p>
+
+    <p><strong>Phases:</strong></p>
+    <ol>
+        <li>
+            <strong>Planning:</strong>
+            <ul>
+                <li>Identify the problem/need.</li>
+                <li>Feasibility Study (Can we build it?).</li>
+                <li>Project Plan creation.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Analysis:</strong>
+            <ul>
+                <li>Understand <em>what</em> the system should do.</li>
+                <li>Gather requirements (Interviews, JAD).</li>
+                <li>Process Modeling (DFD) and Logic Modeling.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Design:</strong>
+            <ul>
+                <li><strong>Logical Design:</strong> Business aspects (Forms, Reports, Databases) independent of
+                    technology.</li>
+                <li><strong>Physical Design:</strong> Technical specifications (Hardware, Programming language, OS).
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Implementation:</strong>
+            <ul>
+                <li>Coding and Testing (Unit, System, Acceptance).</li>
+                <li>Installation (Direct, Parallel, Phased, Pilot).</li>
+                <li>Training users.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Maintenance:</strong>
+            <ul>
+                <li>Fixing bugs (Corrective).</li>
+                <li>Adapting to new environments (Adaptive).</li>
+                <li>Adding new features (Perfective).</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h3>1.1.4 CASE Tools (Computer-Aided Software Engineering)</h3>
+    <p>Software tools that provide automated support for some portion of the systems development process.</p>
+    <ul>
+        <li><strong>Upper CASE:</strong> Supports Planning, Analysis, and Design.</li>
+        <li><strong>Lower CASE:</strong> Supports Implementation (Code generation) and Maintenance.</li>
+        <li><strong>Benefits:</strong> Improves quality, speed, and consistency of development.</li>
+    </ul>
+
+    <hr>
+
+    <h2>1.2 Other Approaches to Systems Development</h2>
+
+    <h3>1.2.1 Prototyping</h3>
+    <p>Building a scaled-down working version of the system to demonstrate features and get user feedback.</p>
+    <ul>
+        <li><strong>Pros:</strong> Users see functionality early; requirements are clarified.</li>
+        <li><strong>Cons:</strong> Solution may be "quick and dirty"; rigorous testing might be skipped.</li>
+    </ul>
+
+    <h3>1.2.2 Joint Application Design (JAD) - <em>Short Note Topic</em></h3>
+    <p>Structured meetings where users, managers, and analysts work together for several days to define requirements.
+    </p>
+    <ul>
+        <li><strong>Key Roles:</strong> Facilitator (runs meeting), Scribe (notes), Users (experts), Sponsor (funds
+            project).</li>
+        <li><strong>Benefit:</strong> Reduces conflict and time spent on requirements gathering.</li>
+    </ul>
+
+    <h3>1.2.3 Rapid Application Development (RAD)</h3>
+    <p>Methodology to decrease design/implementation time by using prototyping, JAD, and CASE tools. Focus is on
+        <em>speed</em>.</p>
+
+    <h3>1.2.4 Agile Methodologies</h3>
+    <p>Focuses on iterative development, quick delivery, and adaptability over rigid processes (like Waterfall).</p>
+    <ul>
+        <li><strong>Manifesto Principles:</strong>
+            <ul>
+                <li>Individuals and interactions > Processes and tools.</li>
+                <li>Working software > Comprehensive documentation.</li>
+                <li>Customer collaboration > Contract negotiation.</li>
+                <li>Responding to change > Following a plan.</li>
+            </ul>
+        </li>
+        <li><strong>eXtreme Programming (XP):</strong> Short cycles, pair programming, code reviews, simple design.</li>
+        <li><strong>Scrum:</strong> Sprints (2-4 weeks), Daily Standups, Product Backlog.</li>
+    </ul>
+
+    <hr>
+
+    <h2>1.3 Managing the Information Systems Project</h2>
+
+    <h3>1.3.1 Project Fundamentals</h3>
+    <ul>
+        <li><strong>Project:</strong> A temporary endeavor with a start and end date to create a unique product.</li>
+        <li><strong>Project Manager:</strong> Responsible for initiation, planning, execution, and closing.</li>
+        <li><strong>Deliverable:</strong> A tangible output (e.g., Report, Code, Plan).</li>
+    </ul>
+
+    <h3>1.3.2 Gantt Charts vs. Network Diagrams</h3>
+    <ul>
+        <li><strong>Gantt Chart:</strong> Bar chart showing <strong>start/end dates</strong> and task durations. Good
+            for tracking "when".</li>
+        <li><strong>Network Diagram (PERT/CPM):</strong> Shows task <strong>dependencies</strong> and critical paths.
+            Good for tracking "logic" and "order".</li>
+    </ul>
+
+    <h3>1.3.3 Estimating Time (PERT) - <em>Important Formula</em></h3>
+    <p>When task durations are uncertain, use this formula to find <strong>Expected Time (ET)</strong>:</p>
+
+    <div class="formula">
+        ET = (o + 4r + p) / 6
+    </div>
+
+    <p>Where:</p>
+    <ul>
+        <li><em>o</em> = Optimistic time (best case)</li>
+        <li><em>r</em> = Realistic time (most likely)</li>
+        <li><em>p</em> = Pessimistic time (worst case)</li>
+    </ul>
+
+    <p><strong>Example:</strong></p>
+    <ul>
+        <li>Best case: 2 days, Likely: 5 days, Worst: 14 days.</li>
+        <li>ET = (2 + 4(5) + 14) / 6 = (2 + 20 + 14) / 6 = 36 / 6 = 6 days.</li>
+    </ul>
+
+    <h3>1.3.4 Critical Path Method (CPM)</h3>
+    <p>The <strong>Critical Path</strong> is the sequence of tasks with <strong>zero slack</strong> time. It determines
+        the <strong>shortest possible time</strong> to complete the project.</p>
+    <ul>
+        <li>If a critical task is delayed, the <em>entire project</em> is delayed.</li>
+    </ul>
+
+</body>
+
+</html>

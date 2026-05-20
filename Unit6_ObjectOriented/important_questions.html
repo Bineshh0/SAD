@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — Object-Oriented Development | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#a78bfa,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#a78bfa;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#a78bfa10;border-left:4px solid #a78bfa;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#a78bfa20;color:#c4b5fd;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#c4b5fd}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+pre{background:#0e0e18;padding:12px;border-radius:8px;font-size:.8rem;overflow-x:auto;border:1px solid #1e1e30;color:#d4d4d4;font-family:'Courier New',monospace;margin:8px 0}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 6: Object-Oriented Development — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model & Pre-Board Papers</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS (Appeared in TU Model Paper)</span><br>
+<strong>Q1: What is class diagram? Explain class diagram with suitable example. (2+3=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Class Diagram (2 marks):</strong><br>
+A Class Diagram is a UML structural diagram that illustrates the static structure of a system by showing its classes, their attributes (data), methods (operations), and the relationships between them. It is the central modeling technique in object-oriented design.
+
+<strong>Explanation with Example (3 marks):</strong><br>
+A class notation consists of three parts: Class Name (top), Attributes (middle), and Methods (bottom). For example, a Library Management System:
+
+<pre>
+┌──────────────────────┐        ┌──────────────────────┐
+│        Book          │        │        User          │
+├──────────────────────┤        ├──────────────────────┤
+│ - bookID: int        │        │ - userID: int        │
+│ - title: String      │        │ - name: String       │
+│ - author: String     │        │ - email: String      │
+├──────────────────────┤        ├──────────────────────┤
+│ + getDetails()       │        │ + login()            │
+│ + checkAvailability()│←borrows│ + searchBook()       │
+└──────────────────────┘        │ + borrowBook()       │
+         △ (inheritance)        └──────────────────────┘
+         │
+┌──────────────────────┐
+│     Librarian        │
+├──────────────────────┤
+│ - staffID: int       │
+├──────────────────────┤
+│ + addBook()          │
+│ + removeBook()       │
+└──────────────────────┘
+</pre>
+
+Key relationships shown: <strong>Association</strong> (User borrows Book — solid line), <strong>Inheritance</strong> (Librarian IS-A User — arrow with hollow triangle). Visibility markers: <code>+</code> for public, <code>-</code> for private.
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ APPEARED IN BOTH PRE-BOARDS — 10 MARKS</span><br>
+<strong>Q2: Compare object-oriented analysis and design with structured analysis and design. Discuss use case diagram, class diagram, and sequence diagram with example. (10 marks)</strong>
+</div>
+<div class="ans">
+<strong>OO vs Structured Analysis (4 marks):</strong><br>
+<table style="width:100%;border-collapse:collapse;font-size:.85rem;margin:8px 0">
+<tr><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Aspect</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Structured</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Object-Oriented</th></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Focus</td><td style="padding:8px;border:1px solid #1e1e30">Processes / Functions</td><td style="padding:8px;border:1px solid #1e1e30">Objects (data + behavior)</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Approach</td><td style="padding:8px;border:1px solid #1e1e30">Top-down decomposition</td><td style="padding:8px;border:1px solid #1e1e30">Bottom-up with objects</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Diagrams</td><td style="padding:8px;border:1px solid #1e1e30">DFDs, ER Diagrams</td><td style="padding:8px;border:1px solid #1e1e30">UML: Use Case, Class, Sequence</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Reusability</td><td style="padding:8px;border:1px solid #1e1e30">Low</td><td style="padding:8px;border:1px solid #1e1e30">High (inheritance, polymorphism)</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Best For</td><td style="padding:8px;border:1px solid #1e1e30">Simple, process-heavy systems</td><td style="padding:8px;border:1px solid #1e1e30">Complex, real-world systems</td></tr>
+</table>
+
+<strong>Use Case Diagram (2 marks):</strong><br>
+Shows actors (stick figures) and use cases (ovals) connected by lines. Actors represent external users; use cases represent system functionalities. Relationships include «include» (mandatory) and «extend» (optional).
+<pre>
+  [User] ──── ( Search Books )
+  [User] ──── ( Borrow Book ) ---«include»--→ ( Login )
+  [Librarian] ── ( Manage Inventory )
+</pre>
+
+<strong>Class Diagram (2 marks):</strong><br>
+Shows classes with their Name, Attributes, and Methods. Relationships: Association (line), Aggregation (◇), Composition (◆), Inheritance (△).
+<pre>
+┌──────────┐         ┌──────────┐
+│   User   │ borrows │   Book   │
+│ -userID  │────────→│ -bookID  │
+│ +login() │         │ +getInfo()│
+└──────────┘         └──────────┘
+</pre>
+
+<strong>Sequence Diagram (2 marks):</strong><br>
+Shows the order of messages between objects as time flows downward. Objects have lifelines (dashed vertical lines) and activation boxes (thin rectangles showing when active).
+<pre>
+  User       System      BookDB
+   │            │           │
+   │─Search──→ │           │
+   │            │──Query──→│
+   │            │←Results──│
+   │←Show List─│           │
+</pre>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q3: Differentiate between include and extend relationships in use case diagrams with examples. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+<table style="width:100%;border-collapse:collapse;font-size:.85rem;margin:8px 0">
+<tr><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Aspect</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Include («include»)</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Extend («extend»)</th></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Nature</td><td style="padding:8px;border:1px solid #1e1e30">Mandatory</td><td style="padding:8px;border:1px solid #1e1e30">Optional</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Purpose</td><td style="padding:8px;border:1px solid #1e1e30">Reuse of functionality</td><td style="padding:8px;border:1px solid #1e1e30">Add new / optional functionality</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Direction</td><td style="padding:8px;border:1px solid #1e1e30">Arrow points TO the included use case</td><td style="padding:8px;border:1px solid #1e1e30">Arrow points TO the base use case</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Base UC complete?</td><td style="padding:8px;border:1px solid #1e1e30">No — base is incomplete without it</td><td style="padding:8px;border:1px solid #1e1e30">Yes — base is complete without it</td></tr>
+</table>
+
+<strong>Example:</strong><br>
+In a Library System:<br>
+<ul>
+<li><strong>Include:</strong> "Read Book" «include» → "Open Book" — You MUST open a book to read it (mandatory).</li>
+<li><strong>Extend:</strong> "Read Book" ←«extend» "Turn Page" — Turning the page is optional while reading.</li>
+</ul>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q4: Explain the basic characteristics of Object-Oriented Systems. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+The six fundamental characteristics of OO systems are:
+<ol>
+<li><strong>Modularity:</strong> Breaking down complex systems into smaller, manageable components (objects). Each module can be developed, tested, and maintained independently.</li>
+<li><strong>Encapsulation:</strong> Hiding the internal details (data) of an object and exposing only the necessary interface (methods) to other components. This protects data integrity and reduces unintended interference.</li>
+<li><strong>Inheritance:</strong> A mechanism that allows a new class (child) to reuse code and characteristics from an existing class (parent) through a hierarchy. This promotes code reusability. E.g., a "Dog" class inherits from an "Animal" class.</li>
+<li><strong>Polymorphism:</strong> The ability to use a single interface to represent different forms and behaviors. The same method name can behave differently in different classes. E.g., a "draw()" method works differently for a Circle and a Square.</li>
+<li><strong>Abstraction:</strong> Representing real-world entities while ignoring unnecessary details. Focus only on what is essential for the current context.</li>
+<li><strong>Identity:</strong> Each object has a unique identity that distinguishes it from other objects, often assigned through a reference or memory address.</li>
+</ol>
+</div>
+
+<!-- Q5 -->
+<div class="q">
+<span class="tag">⭐ PREDICTED BOARD QUESTION — 5 MARKS</span><br>
+<strong>Q5: What is UML? Differentiate between structural and behavioral diagrams. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>UML (2 marks):</strong><br>
+UML (Unified Modeling Language) is a standardized visual language for specifying, visualizing, constructing, and documenting the artifacts of software systems. It provides common notations and diagrams to model systems, facilitating communication among all stakeholders.
+
+<strong>Structural vs Behavioral Diagrams (3 marks):</strong><br>
+<table style="width:100%;border-collapse:collapse;font-size:.85rem;margin:8px 0">
+<tr><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Aspect</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Structural Diagrams</th><th style="padding:8px;border:1px solid #1e1e30;background:#1a1a2e;color:#c4b5fd">Behavioral Diagrams</th></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Focus</td><td style="padding:8px;border:1px solid #1e1e30">Static structure of the system</td><td style="padding:8px;border:1px solid #1e1e30">Dynamic behavior over time</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Shows</td><td style="padding:8px;border:1px solid #1e1e30">What objects ARE and how they RELATE</td><td style="padding:8px;border:1px solid #1e1e30">How objects INTERACT and CHANGE</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Types</td><td style="padding:8px;border:1px solid #1e1e30">Class, Object, Component, Deployment</td><td style="padding:8px;border:1px solid #1e1e30">Use Case, Activity, Sequence, State</td></tr>
+<tr><td style="padding:8px;border:1px solid #1e1e30">Analogy</td><td style="padding:8px;border:1px solid #1e1e30">Like a building blueprint</td><td style="padding:8px;border:1px solid #1e1e30">Like a video of people using the building</td></tr>
+</table>
+</div>
+
+<footer>
+Unit 6 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

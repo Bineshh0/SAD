@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3 — Analysis | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff;font-family:monospace;white-space:pre}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🔍 Unit 3: Analysis</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 13 Teaching Hours</p>
+
+<!-- 3.1 DETERMINING REQUIREMENTS -->
+<h2>3.1 Determining System Requirements</h2>
+
+<div class="def">
+<strong>Requirements Determination:</strong> The stage in the Analysis phase where the systems analyst gathers information on what the system should do from as many sources as possible: from users, reports, forms, and procedures.
+</div>
+
+<h3>3.1.1 Traditional Methods</h3>
+<p>Traditional methods have been used for decades to gather basic requirements:</p>
+<ol>
+<li><strong>Interviewing and Listening:</strong> Asking stakeholders direct questions. Can be open-ended (free-form answers) or closed-ended (multiple choice).</li>
+<li><strong>Questionnaires:</strong> Distributing structured forms to a large number of people quickly. Good for statistical analysis but lacks depth.</li>
+<li><strong>Interviewing Groups:</strong> Focus groups where multiple stakeholders are interviewed together, allowing them to build on each other's ideas.</li>
+<li><strong>Directly Observing Users:</strong> Watching workers do their jobs. Reduces the "Hawthorne Effect" where people change behavior when being watched or lie on questionnaires.</li>
+<li><strong>Analyzing Procedures and Documents:</strong> Studying existing forms, reports, and procedure manuals to see how data currently flows.</li>
+</ol>
+
+<h3>3.1.2 Contemporary Methods</h3>
+<p>Modern approaches to bridge the communication gap between IT analysts and business users:</p>
+<ul>
+<li><strong>Joint Application Design (JAD):</strong> A structured process in which users, managers, and analysts work together for several days in a series of intensive meetings (often off-site) to specify or review system requirements. A highly trained JAD Session Leader facilitates it.</li>
+<li><strong>Prototyping during requirements:</strong> Building a quick mock-up of the screen or report to let the user "see" the requested features immediately.</li>
+</ul>
+
+<h3>3.1.3 Radical Methods</h3>
+<p>Methods used when an organization wants to completely redesign its business processes entirely.</p>
+<ul>
+<li><strong>Business Process Reengineering (BPR):</strong> The search for, and implementation of, radical change in business processes to achieve breakthrough improvements in products and services. (Not just fixing a broken process, but blowing it up and starting from scratch).</li>
+<li><strong>Disruptive Technologies:</strong> Applying technologies that enable the breaking of long-held business rules (e.g., using AI for data entry instead of hiring humans).</li>
+</ul>
+
+<!-- 3.2 STRUCTURING PROCESS REQUIREMENTS -->
+<h2>3.2 Structuring System Process Requirements</h2>
+
+<h3>3.2.1 Process Modeling</h3>
+<div class="def">
+<strong>Process Modeling</strong> involves graphically representing the processes that capture, manipulate, store, and distribute data between a system and its environment, and among system components. The primary tool is the DFD.
+</div>
+
+<h3>3.2.2 Data Flow Diagrams (DFDs)</h3>
+<p>DFDs graphically illustrate the movement of data between external entities and the processes and data stores within a system. DFDs use four main symbols (Gane & Sarson or Yourdon notation):</p>
+<ol>
+<li><strong>Process:</strong> The work or actions performed on data. (Rounded rectangle or Action circle)</li>
+<li><strong>Data Store:</strong> Data at rest; a file or database. (Rectangle with missing right edge)</li>
+<li><strong>Source/Sink (External Entity):</strong> The origin or destination of data outside the system (e.g., Customer, Bank). (Square)</li>
+<li><strong>Data Flow:</strong> Data in motion. (Arrow)</li>
+</ol>
+
+<p><strong>DFD Hierarchy:</strong></p>
+<ul>
+<li><strong>Context Diagram:</strong> The highest-level view of an IS. Shows the system as one single process (Process 0) interacting with external entities. Contains no data stores.</li>
+<li><strong>Level-0 DFD:</strong> Represents the system's major processes, data flows, and data stores at a high level. Explodes the Context Diagram.</li>
+<li><strong>Level-n DFDs:</strong> Further decomposes processes from the level above.</li>
+</ul>
+
+<h3>3.2.3 Modeling Logic</h3>
+<p>DFDs show <em>what</em> happens, but not <em>how</em> the logic works inside the process box. Logic is modeled using:</p>
+<ul>
+<li><strong>Decision Tables:</strong> A matrix representation of the logic of a decision, specifying the possible conditions and the resulting actions.</li>
+<li><strong>Decision Trees:</strong> A graphical representation of a decision situation in which decision points are connected together by arcs and terminate in ovals (actions).</li>
+<li><strong>Pseudocode:</strong> Structured English that uses programming-like control structures (IF-THEN-ELSE) but is written in plain language.</li>
+</ul>
+
+<!-- 3.3 STRUCTURING DATA REQUIREMENTS -->
+<h2>3.3 Structuring System Data Requirements</h2>
+
+<h3>3.3.1 Conceptual Data Modeling</h3>
+<div class="def">
+<strong>Conceptual Data Modeling</strong> is a detailed model that captures the overall structure of data in an organization while being independent of any database management system (DBMS). It shows the rules about the meaning and interrelationships among valid data.
+</div>
+
+<p>The process of conceptual data modeling begins alongside requirements determination. The analyst asks questions like: "What entities does the business track?", "What attributes do these entities possess?", and "How are these entities linked?"</p>
+
+<h3>3.3.2 Entity-Relationship (E-R) Modeling</h3>
+<p>The standard tool for conceptual data modeling. An E-R model is built using E-R Diagrams (ERDs).</p>
+<ul>
+<li><strong>Entity (Rectangle):</strong> A person, place, object, event, or concept about which data is to be maintained. (e.g., CUSTOMER, PRODUCT).</li>
+<li><strong>Attribute (Ellipse/Oval):</strong> A named property or characteristic of an entity. (e.g., Customer_Name, Product_ID).
+  <ul>
+  <li><em>Identifier/Primary Key:</em> An attribute that uniquely identifies an instance of an entity (underlined).</li>
+  </ul>
+</li>
+<li><strong>Relationship (Diamond/Line):</strong> An association between the instances of one or more entity types.
+  <ul>
+  <li><em>Cardinality:</em> The number of instances of one entity that can (or must) be associated with each instance of another entity. (1:1, 1:N, M:N).</li>
+  </ul>
+</li>
+</ul>
+
+<p><em>Example:</em> A CUSTOMER (Entity) <em>places</em> (1:N Relationship) an ORDER (Entity). An ORDER <em>contains</em> (M:N Relationship) multiple PRODUCTs (Entity).</p>
+
+<footer>
+Unit 3 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

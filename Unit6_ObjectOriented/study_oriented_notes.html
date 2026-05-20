@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — Object-Oriented Development | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#15102a,#1a1030);border-radius:16px;margin-bottom:30px;border:1px solid #a78bfa20}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#a78bfa,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#7c3aed,#8b5cf6);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#a78bfa;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#a78bfa10,transparent);border-left:4px solid #a78bfa;border-radius:0 10px 10px 0}
+h3{color:#c4b5fd;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#15102a,#1a1030);border:1px solid #7c3aed40;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#c4b5fd}
+.mnemonic .label{color:#a78bfa;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.rule-box{background:linear-gradient(135deg,#1a0a0a,#1a0a10);border:1px solid #ef444440;border-radius:12px;padding:16px;margin:14px 0}
+.rule-box h4{color:#fca5a5;margin-bottom:10px;font-size:.95rem}
+.rule-box ul{color:#fecaca}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#15102a;color:#a78bfa;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+pre{background:#0e0e18;padding:12px;border-radius:8px;font-size:.8rem;overflow-x:auto;border:1px solid #1e1e30;color:#d4d4d4;font-family:'Courier New',monospace;margin:8px 0}
+.marks{display:inline-block;background:#7c3aed30;color:#c4b5fd;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>🔮 Unit 6: Object-Oriented Development</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ CLASS DIAGRAM • USE CASE • SEQUENCE • INCLUDE vs EXTEND</span>
+</div>
+
+<h2>6.1 OO Characteristics — The 6 Pillars <span class="marks">5 Marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 6 OO Characteristics</span>
+<strong>"ME-I-PAI" → Modularity, Encapsulation, Inheritance, Polymorphism, Abstraction, Identity</strong><br>
+<ul>
+<li><strong>M</strong>odularity: Break big into small manageable pieces.</li>
+<li><strong>E</strong>ncapsulation: Hide internals, show only what's needed ("data hiding").</li>
+<li><strong>I</strong>nheritance: Child gets parent's properties for free.</li>
+<li><strong>P</strong>olymorphism: Same name, different behavior (e.g., draw() for Circle vs Square).</li>
+<li><strong>A</strong>bstraction: Show essential, hide complex details.</li>
+<li><strong>I</strong>dentity: Every object is unique (like your Aadhaar/ID number).</li>
+</ul>
+</div>
+
+<h2>6.2 Class Diagram Mastery <span class="marks">5-10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Strategy</span>
+Class diagrams appeared in TU Model Paper AND both Pre-Boards. When drawing: always show 3 sections (Name | Attributes | Methods), use correct visibility symbols (+, -, #), and label ALL relationships.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Class Diagram Relationships</span>
+<strong>"AAC-ID" → Association, Aggregation, Composition, Inheritance, Dependency</strong><br>
+<ul>
+<li><strong>A</strong>ssociation: Simple line — "knows about" (Student enrolls in Course).</li>
+<li><strong>A</strong>ggregation: Hollow diamond ◇ — "has-a" weak (Department has Professors — professors survive without department).</li>
+<li><strong>C</strong>omposition: Filled diamond ◆ — "has-a" strong (House has Rooms — destroy house = destroy rooms).</li>
+<li><strong>I</strong>nheritance: Hollow triangle △ — "is-a" (Dog IS-A Animal).</li>
+<li><strong>D</strong>ependency: Dashed arrow — "uses temporarily" (Order depends on PaymentGateway).</li>
+</ul>
+</div>
+
+<div class="rule-box">
+<h4>🚨 Visibility Symbols — Always Use These!</h4>
+<ul>
+<li><strong>+</strong> Public (anyone can access)</li>
+<li><strong>-</strong> Private (only the class itself)</li>
+<li><strong>#</strong> Protected (class + its children)</li>
+<li><strong>~</strong> Package (same package only)</li>
+</ul>
+</div>
+
+<h2>6.3 Use Case Diagram — Include vs Extend <span class="marks">5-10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Most Confusing Topic</span>
+Students always mix up Include and Extend. Use this simple rule: <strong>Include = "I MUST do this" (mandatory)</strong>. <strong>Extend = "I CAN do this" (optional)</strong>.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Include vs Extend</span>
+<strong>"Include = Inseparable. Extend = Extra."</strong><br>
+<ul>
+<li><strong>Include:</strong> The base UC is INCOMPLETE without the included UC. Arrow points TO the included UC.</li>
+<li><strong>Extend:</strong> The base UC is COMPLETE on its own. The extending UC adds optional behavior. Arrow points TO the base UC.</li>
+</ul>
+<strong>Book Example:</strong> "Read Book" INCLUDES "Open Book" (you MUST open to read). "Read Book" is EXTENDED BY "Turn Page" (you CAN turn pages, but the act of reading is complete without counting page turns).
+</div>
+
+<h3>Key Use Case Notations:</h3>
+<ul>
+<li><strong>Actor</strong> = Stick figure. Named by NOUN (Customer, Admin). External entity.</li>
+<li><strong>Use Case</strong> = Oval. Named by VERB + NOUN (Place Order, Register Course).</li>
+<li><strong>System Boundary</strong> = Rectangle around all use cases.</li>
+<li><strong>Generalization</strong> = Solid arrow with hollow triangle (parent-child between actors or UCs).</li>
+</ul>
+
+<h2>6.4 Sequence Diagram Mastery <span class="marks">5-10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Writing Strategy</span>
+When asked to draw a sequence diagram: (1) List all objects as boxes at the top. (2) Draw dashed lifelines going down. (3) Add numbered arrows (messages) between lifelines in order. (4) Add activation boxes where objects are "working". Time flows TOP to BOTTOM.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — Message Types</span>
+<strong>"SAW" → Synchronous, Asynchronous, Simple (the ways objects talk)</strong><br>
+<ul>
+<li><strong>S</strong>ynchronous: Caller STOPS and WAITS (solid arrowhead ▶). Like a phone call.</li>
+<li><strong>A</strong>synchronous: Caller CONTINUES without waiting (open arrowhead ▷). Like sending an email.</li>
+<li><strong>Simple (return):</strong> Dashed arrow back (response from receiver).</li>
+</ul>
+</div>
+
+<h2>6.5 State Diagram Essentials <span class="marks">5 Marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — State Diagram Components</span>
+<strong>"SET" → State, Event, Transition</strong><br>
+<ul>
+<li><strong>S</strong>tate: Rounded rectangle. The condition an object is in (e.g., "Available", "Borrowed").</li>
+<li><strong>E</strong>vent: Something that happens (e.g., "user clicks borrow").</li>
+<li><strong>T</strong>ransition: Arrow from one state to another, triggered by an event.</li>
+</ul>
+Remember: Start with a filled circle ● (initial state) and end with a filled circle inside a ring ⊙ (final state).
+</div>
+
+<h2>6.6 The 4 Structural Diagrams <span class="marks">Quick Reference</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 4 Structural Diagrams</span>
+<strong>"COCD" → Class, Object, Component, Deployment</strong><br>
+<ul>
+<li><strong>C</strong>lass: Blueprint of objects (attributes + methods + relationships).</li>
+<li><strong>O</strong>bject: Snapshot of a class diagram at a specific moment (concrete instances).</li>
+<li><strong>C</strong>omponent: High-level view of software modules and their dependencies.</li>
+<li><strong>D</strong>eployment: Which software runs on which hardware (physical layout).</li>
+</ul>
+</div>
+
+<h2>6.7 The 4 Behavioral Diagrams <span class="marks">Quick Reference</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 4 Behavioral Diagrams</span>
+<strong>"UASS" → Use Case, Activity, Sequence, State</strong><br>
+<ul>
+<li><strong>U</strong>se Case: WHO does WHAT with the system (actors + functionalities).</li>
+<li><strong>A</strong>ctivity: WORKFLOW — step-by-step actions with decisions and parallel paths.</li>
+<li><strong>S</strong>equence: TIMELINE — object interactions ordered by time (top → bottom).</li>
+<li><strong>S</strong>tate: LIFECYCLE — how an object changes states over its lifetime.</li>
+</ul>
+</div>
+
+<footer>
+Unit 6 Study-Oriented Notes — System Analysis and Design (CSC315)<br>
+Enhanced with 'ME-I-PAI', 'AAC-ID', 'Include=Inseparable' mnemonics & exam strategies
+</footer>
+</div>
+</body>
+</html>

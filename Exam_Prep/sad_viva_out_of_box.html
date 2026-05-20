@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Viva: Out of the Box Questions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#7c3aed;--secondary:#06b6d4;--dark:#0f172a;--light:#f8fafc;--text-dark:#1e293b;--text-light:#475569;--bg-color:#f1f5f9}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background-color:var(--bg-color);color:var(--text-dark);line-height:1.7}
+        header{background:linear-gradient(135deg,var(--dark),var(--primary));color:white;padding:3.5rem 2rem;text-align:center;position:relative;overflow:hidden}
+        header::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,0.08) 10%,transparent 10%),radial-gradient(circle,rgba(255,255,255,0.08) 10%,transparent 10%);background-size:30px 30px;background-position:0 0,15px 15px;opacity:.3;animation:moveBg 30s linear infinite}
+        @keyframes moveBg{0%{transform:translate(0,0)}100%{transform:translate(30px,30px)}}
+        h1{font-family:'Outfit',sans-serif;font-size:2.8rem;margin-bottom:.8rem;position:relative;z-index:1}
+        .subtitle{font-size:1.1rem;font-weight:300;opacity:.9;position:relative;z-index:1;max-width:620px;margin:0 auto}
+        .container{max-width:900px;margin:-2.5rem auto 3rem;padding:0 1.5rem;position:relative;z-index:2}
+        .nav-links{display:flex;justify-content:center;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap}
+        .nav-link{padding:.7rem 1.4rem;background:white;color:var(--dark);text-decoration:none;border-radius:8px;font-weight:600;box-shadow:0 4px 6px -1px rgba(0,0,0,.1);transition:all .2s;border:2px solid transparent}
+        .nav-link:hover{border-color:var(--primary);color:var(--primary)}
+        .nav-link.active{background:var(--primary);color:white;border-color:var(--primary)}
+        .unit-header{font-family:'Outfit',sans-serif;font-size:1.8rem;color:var(--dark);margin:2.5rem 0 1.2rem;border-bottom:3px solid var(--primary);padding-bottom:.4rem;display:inline-block}
+        .question-card{background:white;border-radius:14px;padding:1.8rem;margin-bottom:1.2rem;box-shadow:0 8px 12px -3px rgba(0,0,0,.05);border-left:5px solid var(--secondary);transition:all .3s ease}
+        .question-card:hover{transform:translateY(-4px);box-shadow:0 16px 20px -5px rgba(0,0,0,.1);border-left-width:8px}
+        .tag{display:inline-block;padding:.3rem .7rem;border-radius:9999px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.8rem;background-color:#faf5ff;color:var(--primary);border:1px solid rgba(0,0,0,.05)}
+        .question{font-family:'Outfit',sans-serif;font-size:1.25rem;font-weight:700;color:var(--dark);margin-bottom:.8rem}
+        .answer{font-size:1rem;color:var(--text-light)}
+        .answer p{margin-bottom:.6rem}
+        .answer p:last-child{margin-bottom:0}
+        .highlight{background-color:rgba(6,182,212,.1);color:#0e7490;padding:.1rem .3rem;border-radius:4px;font-weight:600}
+        .wild-tag{background:#fef3c7;color:#92400e}
+        footer{text-align:center;padding:2rem;color:#94a3b8;font-size:.8rem;border-top:1px solid #e2e8f0;margin-top:2rem}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SAD Viva: Out of the Box Questions</h1>
+        <p class="subtitle">Curveball questions examiners throw to test real understanding — not just memorization.</p>
+    </header>
+
+    <div class="container">
+        <div class="nav-links">
+            <a href="sad_viva_simple.html" class="nav-link">1. Simple Recurring</a>
+            <a href="sad_viva_advanced.html" class="nav-link">2. Advanced Syllabus</a>
+            <a href="sad_viva_out_of_box.html" class="nav-link active">3. Out of the Box</a>
+        </div>
+
+        <!-- ==================== UNIT 1 ==================== -->
+        <h2 class="unit-header">Unit 1: Foundations</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">If Agile is so great, why do some companies still use Waterfall?</div>
+            <div class="answer"><p>Because Agile requires <strong>constant customer availability</strong> and <strong>experienced, self-organizing teams</strong> — which many organizations lack. Waterfall works better when: (1) requirements are fixed by law/contract (government, defense, medical devices), (2) the project involves hardware that can't iterate easily, (3) distributed teams across time zones make daily standups impractical, (4) strict regulatory documentation is required (FDA, aviation). Agile isn't universally superior — it's situationally superior.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Can you skip a phase of SDLC? What happens if you skip Analysis?</div>
+            <div class="answer"><p>Technically no phase should be skipped, but in practice, organizations under time pressure sometimes rush or compress phases. Skipping Analysis is catastrophic — you'd be designing a system without understanding what users actually need. The result: building the <strong>wrong system perfectly</strong>. Studies show that fixing a requirements error found during Implementation costs <strong>50-100x more</strong> than catching it during Analysis. This is called the "cost escalation" principle.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Your client says "I don't know what I want, just build something." Which methodology do you choose?</div>
+            <div class="answer"><p><strong>Prototyping</strong> is the ideal choice. Build a quick, rough version, show it to the user, and let them react: "No, not like that — more like THIS." Iterate rapidly. Alternatively, use <strong>Agile with short sprints</strong> so the client sees working pieces every 2 weeks and gradually clarifies their vision. Waterfall would fail here because you can't write a detailed requirements document when the client can't articulate their needs.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What's the difference between a Project Charter and a Baseline Project Plan?</div>
+            <div class="answer"><p>The <strong>Project Charter</strong> comes from the Initiation sub-phase — it's a short, high-level document that formally authorizes the project, names the project manager, and defines the broad scope. Think of it as a "birth certificate." The <strong>BPP</strong> comes from the Planning sub-phase — it's a detailed document with feasibility analysis, system description, NPV calculations, and management schedules. Think of it as the "business case." Charter says "yes, we'll do this project." BPP says "here's exactly how and why."</p></div>
+        </div>
+
+        <!-- ==================== UNIT 2 ==================== -->
+        <h2 class="unit-header">Unit 2: Planning</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">A project has a positive NPV but fails Operational Feasibility. Should you proceed?</div>
+            <div class="answer"><p><strong>No.</strong> NPV only measures financial viability. If users refuse to adopt the system (operational feasibility fails), the projected benefits will never be realized. The system becomes "shelfware" — expensive software nobody uses. All five TELOS criteria must pass. A single failure in any dimension can kill a project. In practice, operational failure is the #1 reason IS projects fail, not technology or budget.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">How would you estimate benefits that are intangible, like "improved customer satisfaction"?</div>
+            <div class="answer"><p>You can try to <strong>quantify the proxy</strong>. For example: improved customer satisfaction → reduced churn rate → retained customers × average revenue per customer = tangible dollar value. Other techniques: (1) survey users and assign weighted scores, (2) benchmark against competitors, (3) use the <strong>"willingness to pay"</strong> approach — ask management "how much would you pay to achieve this benefit?" This converts intangible into a tangible budget ceiling. Never ignore intangibles — just acknowledge you're estimating.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What if the discount rate changes mid-project? How does that affect NPV?</div>
+            <div class="answer"><p>A <strong>higher discount rate</strong> reduces the present value of future cash flows, making the NPV smaller (potentially turning positive NPV negative). A <strong>lower rate</strong> increases PV, making the project look more attractive. This is why economists do <strong>sensitivity analysis</strong> — recalculating NPV at different discount rates (e.g., 8%, 10%, 12%, 15%) to see if the project remains viable under different economic conditions. If NPV is positive only at very low rates, the project is risky.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 3 ==================== -->
+        <h2 class="unit-header">Unit 3: Analysis</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">A user tells you "the system should be fast." How do you turn that into a real requirement?</div>
+            <div class="answer"><p>This is a classic vague requirement. A good analyst converts it into a <strong>measurable, testable specification</strong>: "The system shall load the customer dashboard within 2 seconds for 95% of requests under a load of 500 concurrent users." This is called a <strong>non-functional requirement</strong>. The key techniques: (1) Ask "fast compared to what?" (2) Define specific metrics (response time, throughput), (3) Define conditions (load, network), (4) Define acceptable thresholds. Vague requirements cause scope creep and failed acceptance tests.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Can a DFD show the timing or sequence of events?</div>
+            <div class="answer"><p><strong>No.</strong> This is a fundamental limitation of DFDs. DFDs show WHAT data flows WHERE, but not WHEN or in WHAT ORDER. They are timeless — all processes appear to run simultaneously. If the examiner needs sequence, you'd use a <strong>Sequence Diagram</strong> (UML) or a <strong>Flowchart</strong>. This is actually a common exam trap — students try to show order in DFDs using numbered processes (1.0, 2.0), but those numbers are just labels, not execution order.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What if two users give you contradictory requirements during interviews?</div>
+            <div class="answer"><p>This is extremely common and a key analyst skill. Approaches: (1) <strong>JAD session</strong> — bring both stakeholders into the same room to negotiate. (2) <strong>Prioritization matrix</strong> — rank requirements by business value and let management decide. (3) <strong>Prototyping</strong> — build both versions quickly and let users test which works better. (4) <strong>Escalate to the project sponsor</strong> — someone with authority must make the final call. Never silently pick one user's requirement over another — that breeds resentment and project sabotage.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What's the difference between a Data Flow and a Data Store in terms of data state?</div>
+            <div class="answer"><p>Elegant distinction: A <strong>Data Flow</strong> represents data <strong>in motion</strong> — actively moving between processes, entities, and stores. A <strong>Data Store</strong> represents data <strong>at rest</strong> — passively waiting to be read or written. Similarly, <strong>Process Modeling (DFDs)</strong> captures data in motion (the verbs), while <strong>Data Modeling (ERDs)</strong> captures data at rest (the nouns). They complement each other — DFDs tell you the journey, ERDs tell you the destination.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 4 ==================== -->
+        <h2 class="unit-header">Unit 4: Design</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Is denormalization ever acceptable? When would you deliberately break 3NF?</div>
+            <div class="answer"><p><strong>Yes.</strong> Denormalization is sometimes done deliberately for <strong>performance</strong>. Highly normalized databases require many JOINs to retrieve data, which is slow for read-heavy systems. Example: an e-commerce dashboard that shows order details with customer names — instead of JOINing Orders and Customers every time, you store CustomerName redundantly in the Orders table for faster reads. The tradeoff: faster queries but risk of update anomalies. Rule of thumb: normalize for data integrity, denormalize for read performance.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">You design a beautiful form but users keep making errors. What went wrong?</div>
+            <div class="answer"><p>The form likely failed on the <strong>Accuracy</strong> dimension of usability (SAS). Common causes: (1) No <strong>input validation</strong> — letting users type anything instead of using dropdowns/calendars. (2) Poor <strong>error messages</strong> — cryptic codes instead of helpful guidance. (3) Bad <strong>field ordering</strong> — not following natural workflow. (4) Missing <strong>default values</strong> for common entries. (5) No <strong>confirmation step</strong> before submission. (6) <strong>Visual clutter</strong> — too many fields on one screen overwhelming the user. Good design prevents errors; great design makes errors impossible.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What is BCNF? Is it beyond your syllabus?</div>
+            <div class="answer"><p>BCNF (Boyce-Codd Normal Form) is a slightly stricter version of 3NF. In 3NF, we say non-key attributes must depend on the key. In BCNF, <strong>every determinant must be a candidate key</strong>. The difference only matters in rare cases where a table has multiple overlapping candidate keys. For your exam, knowing 1NF-3NF is sufficient, but mentioning BCNF as "a stricter form of 3NF" shows depth. It's technically in the textbook chapter on normalization.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Why should error messages never use technical jargon or blame the user?</div>
+            <div class="answer"><p>Two reasons: (1) <strong>Usability</strong>: End users aren't programmers. "FATAL ERROR 0x82: NULL POINTER" means nothing to them and causes panic. Instead: "Something went wrong. Please try again or contact support." (2) <strong>Psychology</strong>: Blaming messages like "INVALID INPUT — YOU ENTERED WRONG DATA" make users feel stupid, which leads to frustration, reduced productivity, and resistance to the system. Constructive messages like "Please enter your phone number using only digits (e.g., 9841234567)" guide users toward the correct action.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 5 ==================== -->
+        <h2 class="unit-header">Unit 5: Implementation & Maintenance</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">A company has 50 branches. Which installation approach would you recommend and why?</div>
+            <div class="answer"><p><strong>Pilot installation</strong> first, then <strong>Phased rollout</strong>. Deploy the system at 2-3 branches first (pilot) to catch real-world issues specific to the organization. Fix problems. Then roll out to remaining branches in batches of 5-10 (phased). Direct installation across 50 branches simultaneously is suicidal — one critical bug affects all locations. Parallel across 50 branches is prohibitively expensive (100 systems running). The Pilot → Phased combo balances risk, cost, and speed.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Why does Perfective maintenance consume 50% of effort, not Corrective?</div>
+            <div class="answer"><p>Because <strong>business needs evolve constantly</strong>. Once a system is deployed and stable (bugs are fixed), users immediately start requesting new features: "Can you add an export button? Can we get a mobile version? Can it generate this new report?" These enhancement requests never stop. Corrective maintenance (bug fixes) decreases over time as the system stabilizes, but perfective requests increase as users depend more on the system and want it to do more. The system becomes a victim of its own success.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What is the "second system effect" in implementation?</div>
+            <div class="answer"><p>A concept from Fred Brooks' "The Mythical Man-Month." When a team successfully builds a first system, they become overconfident. The <strong>second system</strong> they build tends to be over-engineered — bloated with features, overly complex, and late. Developers try to include everything they wished they'd put in the first system. The lesson for SAD: scope discipline is critical even when the team is experienced. Always refer back to the requirements — build what's needed, not what's technically cool.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What happens if you train users AFTER installation instead of BEFORE?</div>
+            <div class="answer"><p>Chaos. Users face the new system without understanding it, leading to: (1) <strong>Data entry errors</strong> that corrupt the database. (2) <strong>Resistance and frustration</strong> — "the old system was better!" (3) <strong>Workarounds</strong> — users invent unofficial processes that bypass system controls. (4) <strong>Help desk overload</strong>. Training must happen BEFORE or DURING installation. Best practice: train power users first (train-the-trainer approach), then let them support their colleagues during the transition.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 6 ==================== -->
+        <h2 class="unit-header">Unit 6: Object-Oriented Development</h2>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Why did the industry move from Structured (DFD/ERD) to Object-Oriented (UML) approach?</div>
+            <div class="answer"><p>Structured methods separate data (ERD) and processes (DFD) into different models, creating a <strong>"gap"</strong> — analysts must mentally connect them. OO combines data and behavior into a single unit (the <strong>object</strong>), which mirrors how things work in the real world. A "Student" object has both attributes (name, ID) AND behaviors (enroll, dropCourse). This unity makes systems easier to understand, modify, and reuse. Also, OO supports <strong>inheritance and polymorphism</strong>, enabling massive code reuse that structured methods can't match.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">Can an actor in a Use Case diagram be a system, not a person?</div>
+            <div class="answer"><p><strong>Yes!</strong> An actor is any external entity that interacts with the system — it can be a human (Customer, Admin), another system (Payment Gateway, Email Server), or even a time event (Scheduler that triggers nightly reports). The stick figure notation is misleading — it represents a <strong>role</strong>, not necessarily a person. Example: In an e-commerce system, "PayPal API" is a valid actor that interacts with the "Process Payment" use case.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What's the difference between Polymorphism and Overloading?</div>
+            <div class="answer"><p><strong>Polymorphism</strong> (in SAD context) means the same method name behaves differently in different classes through inheritance. draw() in Circle draws a circle; draw() in Square draws a square. This is <strong>runtime polymorphism</strong> — the correct method is selected at execution time based on the object type. <strong>Overloading</strong> is having multiple methods with the same name but different parameters in the SAME class — add(int, int) vs add(float, float). This is <strong>compile-time</strong>. Both are OO concepts, but polymorphism is the one emphasized in your syllabus.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">If you had to explain the entire SAD course in one sentence, what would you say?</div>
+            <div class="answer"><p>"SAD teaches you to <strong>plan</strong> whether to build a system (feasibility), <strong>analyze</strong> what it must do (DFDs, ERDs), <strong>design</strong> how it will work (databases, interfaces), <strong>implement</strong> it correctly (testing, installation), and <strong>maintain</strong> it forever (CAPP) — and optionally model it using objects (UML)." This shows the examiner you understand the entire course as a coherent pipeline, not isolated chapters. It maps perfectly to SDLC: Planning → Analysis → Design → Implementation → Maintenance.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag wild-tag">🔥 Curveball</span>
+            <div class="question">What is the relationship between DFD Data Stores and ERD Entities?</div>
+            <div class="answer"><p>They represent the <strong>same real-world data</strong> from different perspectives. Each Data Store in a DFD typically corresponds to one or more Entities in the ERD. For example, "D1: Customer Database" in the DFD maps to the "CUSTOMER" entity in the ERD. The DFD shows how data flows IN and OUT of that store; the ERD shows the internal structure (attributes, keys, relationships) of that stored data. They must be consistent — every data store should be traceable to an entity.</p></div>
+        </div>
+
+    </div>
+
+    <footer>
+        SAD Viva — Out of the Box Questions | System Analysis & Design (CSC315) | All 6 Units Covered
+    </footer>
+</body>
+</html>

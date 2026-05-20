@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Unit 2: Planning</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #16a085;
+            margin-top: 20px;
+        }
+
+        blockquote {
+            background: #f9f9f9;
+            border-left: 5px solid #ccc;
+            margin: 1.5em 10px;
+            padding: 0.5em 10px;
+        }
+
+        ul,
+        ol {
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .formula {
+            background-color: #e8f6f3;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #1abc9c;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .example {
+            background-color: #fff8e1;
+            padding: 10px;
+            border-left: 5px solid #ffc107;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>SAD Unit 2: Planning</h1>
+
+    <blockquote>
+        <strong>Exam Focus:</strong> This unit often has short questions on Feasibility and practical questions on
+        Cost-Benefit Analysis (NPV, ROI).
+    </blockquote>
+
+    <h2>2.1 Identifying and Selecting Systems Development Projects</h2>
+
+    <h3>2.1.1 Project Identification</h3>
+    <p>Projects come from two main sources:</p>
+    <ul>
+        <li><strong>Top-Down Source:</strong> Management or steering committee.
+            <ul>
+                <li><em>Examples:</em> Strategic goals, compliance requirements.</li>
+                <li><em>Pros:</em> Broader perspective, better resource allocation.</li>
+            </ul>
+        </li>
+        <li><strong>Bottom-Up Source:</strong> Users or IT development groups.
+            <ul>
+                <li><em>Examples:</em> Operational inefficiencies, bug fixes.</li>
+                <li><em>Pros:</em> Addresses immediate needs, high user buy-in.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>2.1.2 Classifying and Ranking Projects</h3>
+    <p>Evaluation criteria:</p>
+    <ul>
+        <li><strong>Value Chain Analysis:</strong> Assesses how the project adds value to the organization's core
+            activities.</li>
+        <li><strong>Strategic Alignment:</strong> Does it fit the long-term goals?</li>
+        <li><strong>Potential Benefits:</strong> Financial and non-financial.</li>
+        <li><strong>Resource Availability:</strong> Do we have the people/money?</li>
+        <li><strong>Project Size/Duration:</strong> Is it manageable?</li>
+    </ul>
+
+    <hr>
+
+    <h2>2.2 Initiating and Planning Systems Development Projects</h2>
+
+    <h3>2.2.1 Feasibility Assessment - <em>Common Short Q</em></h3>
+    <p>The process of determining if a project is worth doing.</p>
+    <ul>
+        <li><strong>Economic:</strong> Financial benefits vs. costs. (Cost-Benefit Analysis)</li>
+        <li><strong>Technical:</strong> Can we build it? (Hardware, software, expertise).</li>
+        <li><strong>Operational:</strong> Will users accept it? Does it solve the problem?</li>
+        <li><strong>Schedule:</strong> Can we build it on time?</li>
+        <li><strong>Legal and Contractual:</strong> Are there legal issues?</li>
+        <li><strong>Political:</strong> How do key stakeholders view the project?</li>
+    </ul>
+
+    <h3>2.2.2 Economic Feasibility: Cost-Benefit Analysis - <em>Practical Q</em></h3>
+
+    <h4>A. Costs and Benefits</h4>
+    <ul>
+        <li><strong>Tangible Benefits:</strong> Can be measured in dollars (e.g., reduced staff cost, increased sales).
+        </li>
+        <li><strong>Intangible Benefits:</strong> Hard to quantify (e.g., improved morale, better customer service).
+        </li>
+        <li><strong>Tangible Costs:</strong> Hardware, labor, software licenses.</li>
+        <li><strong>Intangible Costs:</strong> Loss of customer goodwill, employee inefficiency during learning curve.
+        </li>
+        <li><strong>One-Time Costs:</strong> Development, hardware purchase.</li>
+        <li><strong>Recurring Costs:</strong> Maintenance, salaries, utilities.</li>
+    </ul>
+
+    <h4>B. Financial Analysis Techniques</h4>
+
+    <p><strong>1. Net Present Value (NPV)</strong><br>
+        Calculates the present value of future cash flows.</p>
+    <div class="formula">
+        PV_n = Y × (1 / (1 + i)^n)
+    </div>
+    <ul>
+        <li><em>Y</em> = Future value</li>
+        <li><em>i</em> = Interest rate (discount rate)</li>
+        <li><em>n</em> = Number of years</li>
+    </ul>
+    <p><strong>Calculated NPV:</strong> Sum of PVs of all benefits minus sum of PVs of all costs.<br>
+        <strong>Decision:</strong> Positive NPV = Good project.
+    </p>
+
+    <p><strong>2. Return on Investment (ROI)</strong><br>
+        Ratio of net benefits to total costs.</p>
+    <div class="formula">
+        ROI = (Total Benefits - Total Costs) / Total Costs
+    </div>
+    <p><strong>Result:</strong> Usually expressed as a percentage. Higher is better.</p>
+
+    <p><strong>3. Break-Even Analysis (BEA)</strong><br>
+        Determines when cumulative benefits equal cumulative costs (Payback Period).</p>
+    <div class="formula">
+        BEA = (Yearly NPV Cash Flow - Overall NPV Cash Flow) / Yearly NPV Cash Flow
+    </div>
+
+    <h3>2.2.3 Baseline Project Plan (BPP)</h3>
+    <p>The major outcome of the planning phase. It contains:</p>
+    <ol>
+        <li><strong>Introduction:</strong> Problem statement, project scope.</li>
+        <li><strong>System Description:</strong> Alternatives considered.</li>
+        <li><strong>Feasibility Assessment:</strong> Economic, technical, operational, etc.</li>
+        <li><strong>Management Issues:</strong> Team structure, communication plan.</li>
+    </ol>
+
+    <h3>2.2.4 Structured Walkthrough</h3>
+    <p>A peer-group review of any product created during the systems development process (e.g., code, design,
+        requirements).</p>
+    <ul>
+        <li><strong>Goal:</strong> Find errors early.</li>
+        <li><strong>Roles:</strong> Coordinator, Presenter, User, Secretary, Standards Bearer, Maintenance Oracle.</li>
+    </ul>
+
+</body>
+
+</html>

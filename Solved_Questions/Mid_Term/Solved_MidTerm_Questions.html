@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Solved Mid-Term Questions</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #16a085;
+            margin-top: 20px;
+        }
+
+        h4 {
+            color: #8e44ad;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        blockquote {
+            background: #f9f9f9;
+            border-left: 5px solid #ccc;
+            margin: 1.5em 10px;
+            padding: 0.5em 10px;
+        }
+
+        ul,
+        ol {
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .answer {
+            background-color: #e8f8f5;
+            padding: 10px;
+            border-left: 5px solid #2ecc71;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>SAD Solved Mid-Term Questions (2020 & 2021)</h1>
+
+    <blockquote>
+        <strong>Note:</strong> These solutions cover the "Long Questions" (DFD Case Studies) and the complex "Financial
+        Analysis" question found in the mid-term papers.
+    </blockquote>
+
+    <hr>
+
+    <h2>2020 Mid-Term (MyRental Ltd.)</h2>
+
+    <h3>Question 1: DFD for Book Rental System</h3>
+    <p><strong>Case Study:</strong> "MyRental Ltd." - A book rental store.</p>
+    <ul>
+        <li><strong>External Entities:</strong> Customer, Book Supplier, Counter Staff (or Management).</li>
+        <li><strong>Data Stores:</strong> D1 Members, D2 Books, D3 Loans (Transaction details).</li>
+    </ul>
+
+    <h4>(a) Context Diagram (Level 0)</h4>
+    <ul>
+        <li><strong>Process 0:</strong> MyRental System.</li>
+        <li><strong>Flows:</strong>
+            <ul>
+                <li><em>Customer:</em> Request Membership, Request Book, Return Book &rarr; <strong>System</strong>
+                    &rarr; Membership Card, Book Issue, Receipt.</li>
+                <li><em>Book Supplier:</em> Invoice, New Books &rarr; <strong>System</strong> &rarr; Payment.</li>
+                <li><em>Management:</em> &rarr; <strong>System</strong> &rarr; Reports.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h4>(b) Level 1 DFD</h4>
+    <ol>
+        <li>
+            <strong>Process 1.0 Register Member:</strong>
+            <ul>
+                <li><em>Input:</em> Customer Details.</li>
+                <li><em>Output:</em> Membership Card.</li>
+                <li><em>Store:</em> Writes to <strong>D1 Members</strong>.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Process 2.0 Borrow Book:</strong>
+            <ul>
+                <li><em>Input:</em> Member ID, Book ID.</li>
+                <li><em>Logic:</em> Check <strong>D1 Members</strong> (valid?), Check <strong>D2 Books</strong>
+                    (available?).</li>
+                <li><em>Output:</em> Book Issue.</li>
+                <li><em>Store:</em> Updates <strong>D2 Books</strong> (status=rented), Writes to <strong>D3
+                        Loans</strong>.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Process 3.0 Process Return/Overdue:</strong>
+            <ul>
+                <li><em>Input:</em> Returned Book.</li>
+                <li><em>Logic:</em> Check <strong>D3 Loans</strong> for due date. If late &rarr; Calculate Fine.</li>
+                <li><em>Output:</em> Receipt (with fine if any).</li>
+                <li><em>Store:</em> Updates <strong>D2 Books</strong> (status=available), Updates <strong>D3
+                        Loans</strong> (returned date).</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Process 4.0 Procure Books:</strong>
+            <ul>
+                <li><em>Input:</em> New Books form Supplier.</li>
+                <li><em>Store:</em> Adds to <strong>D2 Books</strong>.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h4>(c) Level 2 DFD (Expanding Process 2.0: Borrow Book)</h4>
+    <ol>
+        <li>
+            <strong>2.1 Check Availability:</strong>
+            <ul>
+                <li><em>Input:</em> Book Request.</li>
+                <li><em>Read:</em> <strong>D2 Books</strong>.</li>
+                <li><em>Output:</em> Available/Not Available.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>2.2 Validate Member:</strong>
+            <ul>
+                <li><em>Input:</em> Member ID.</li>
+                <li><em>Read:</em> <strong>D1 Members</strong>.</li>
+                <li><em>Output:</em> Valid/Invalid.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>2.3 Create Loan Record:</strong>
+            <ul>
+                <li><em>Input:</em> Validated Request.</li>
+                <li><em>Write:</em> <strong>D3 Loans</strong>.</li>
+                <li><em>Update:</em> <strong>D2 Books</strong>.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <hr>
+
+    <h3>Question 2: Financial Analysis (Q5 in Paper)</h3>
+    <p><strong>Scenario:</strong></p>
+    <ul>
+        <li><strong>Monetary Benefits:</strong> $85,000 / year</li>
+        <li><strong>One-Time Costs:</strong> $75,000 (Year 0 only)</li>
+        <li><strong>Recurring Costs:</strong> $35,000 / year</li>
+        <li><strong>Discount Rate (i):</strong> 12% ($0.12$)</li>
+        <li><strong>Time Horizon:</strong> 5 Years</li>
+    </ul>
+
+    <h4>Step 1: Net Economic Benefit (Cash Flow) per Year</h4>
+    <ul>
+        <li>$Benefit - Recurring Cost = $85,000 - $35,000 = $50,000$ (Net Calculation per year)</li>
+    </ul>
+
+    <h4>Step 2: Net Present Value (NPV)</h4>
+    <p>Formula: PV = Cash Flow / (1 + i)^n</p>
+
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Net Cash Flow</th>
+            <th>PV Factor (1/(1.12)^n)</th>
+            <th>Present Value (PV)</th>
+        </tr>
+        <tr>
+            <td><strong>0</strong></td>
+            <td><strong>($75,000)</strong> <em>(Initial)</em></td>
+            <td>1.0000</td>
+            <td><strong>($75,000.00)</strong></td>
+        </tr>
+        <tr>
+            <td><strong>1</strong></td>
+            <td>$50,000</td>
+            <td>0.8929</td>
+            <td>$44,642.86</td>
+        </tr>
+        <tr>
+            <td><strong>2</strong></td>
+            <td>$50,000</td>
+            <td>0.7972</td>
+            <td>$39,859.69</td>
+        </tr>
+        <tr>
+            <td><strong>3</strong></td>
+            <td>$50,000</td>
+            <td>0.7118</td>
+            <td>$35,589.01</td>
+        </tr>
+        <tr>
+            <td><strong>4</strong></td>
+            <td>$50,000</td>
+            <td>0.6355</td>
+            <td>$31,775.90</td>
+        </tr>
+        <tr>
+            <td><strong>5</strong></td>
+            <td>$50,000</td>
+            <td>0.5674</td>
+            <td>$28,371.34</td>
+        </tr>
+        <tr>
+            <td colspan="3" style="text-align: right;"><strong>Total NPV:</strong></td>
+            <td><strong>$105,238.80</strong></td>
+        </tr>
+    </table>
+
+    <div class="answer">
+        <strong>Answer:</strong> The <strong>NPV is $105,238.80</strong>. Since it is positive, the project is
+        financially feasible.
+    </div>
+
+    <h4>Step 3: Overall Return on Investment (ROI)</h4>
+    <ul>
+        <li><strong>Total Benefits (PV 1-5):</strong> $44,643 + 39,860 + 35,589 + 31,776 + 28,371 =
+            <strong>$180,239</strong></li>
+        <li><strong>Total Costs (PV 0):</strong> <strong>$75,000</strong></li>
+        <li><strong>ROI Formula:</strong> (Total Benefits - Total Costs) / Total Costs</li>
+        <li><strong>Calc:</strong> (180,239 - 75,000) / 75,000 = 105,239 / 75,000 = 1.403</li>
+    </ul>
+
+    <div class="answer">
+        <strong>Answer:</strong> The <strong>ROI is 140.3%</strong>.
+    </div>
+
+    <h4>Step 4: Break-Even Analysis</h4>
+    <ul>
+        <li><strong>Year 0:</strong> Balance = ($75,000)</li>
+        <li><strong>Year 1:</strong> Balance = -75,000 + 44,643 = ($30,357)</li>
+        <li><strong>Year 2:</strong> Balance = -30,357 + 39,860 = <strong>$9,503</strong> (Positive!)</li>
+    </ul>
+
+    <div class="answer">
+        <strong>Answer:</strong> Break-even occurs <strong>during Year 2</strong> (specifically between Year 1 and Year
+        2).
+    </div>
+
+    <hr>
+
+    <h2>2021 Mid-Term (QuickRentals Inc.)</h2>
+
+    <h3>Question 1: DFD for Car Rental System</h3>
+    <p><strong>Case Study:</strong> "QuickRentals Inc."</p>
+    <ul>
+        <li><strong>Entities:</strong> Customer, Car Dealer.</li>
+        <li><strong>Stores:</strong> D1 Cars (Inventory), D2 Rentals (Agreements).</li>
+    </ul>
+
+    <h4>(a) Context Diagram</h4>
+    <ul>
+        <li><strong>Process 0:</strong> QuickRentals System.</li>
+        <li><strong>Flows:</strong>
+            <ul>
+                <li><em>Customer:</em> Search Criteria &rarr; <strong>System</strong> &rarr; Car Results.</li>
+                <li><em>Customer:</em> Booking Request &rarr; <strong>System</strong> &rarr; Confirmation.</li>
+                <li><em>Car Dealer:</em> Car Details &rarr; <strong>System</strong> &rarr; Inventory Update.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h4>(b) Level 1 DFD</h4>
+    <ol>
+        <li>
+            <strong>Process 1.0 Search Car:</strong> (Customer &rarr; Criteria &rarr; Read <strong>D1 Cars</strong>
+            &rarr; Output Results).
+        </li>
+        <li>
+            <strong>Process 2.0 Rent Car:</strong> (Customer &rarr; Booking &rarr; Write <strong>D2 Rentals</strong>
+            &rarr; Update <strong>D1 Cars</strong> status).
+        </li>
+        <li>
+            <strong>Process 3.0 Manage Return:</strong> (Customer &rarr; Return Car &rarr; Read <strong>D2
+                Rentals</strong> &rarr; Calc Fee &rarr; Update <strong>D1 Cars</strong>).
+        </li>
+        <li>
+            <strong>Process 4.0 Manage Inventory:</strong> (Dealer &rarr; New Car &rarr; Write <strong>D1
+                Cars</strong>).
+        </li>
+    </ol>
+
+</body>
+
+</html>

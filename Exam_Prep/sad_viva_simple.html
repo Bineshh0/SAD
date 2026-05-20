@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Viva: Simple Recurring Questions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8b5cf6;
+            --secondary: #10b981;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-light: #475569;
+            --bg-color: #f1f5f9;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, var(--dark), var(--primary));
+            color: white;
+            padding: 3.5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.08) 10%, transparent 10%),
+                        radial-gradient(circle, rgba(255,255,255,0.08) 10%, transparent 10%);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            opacity: 0.3;
+            animation: moveBg 30s linear infinite;
+        }
+        @keyframes moveBg {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(30px, 30px); }
+        }
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.8rem;
+            margin-bottom: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+        .subtitle {
+            font-size: 1.1rem;
+            font-weight: 300;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .container {
+            max-width: 900px;
+            margin: -2.5rem auto 3rem;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 2;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+        .nav-link {
+            padding: 0.7rem 1.4rem;
+            background: white;
+            color: var(--dark);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            transition: all 0.2s;
+            border: 2px solid transparent;
+        }
+        .nav-link:hover { border-color: var(--primary); color: var(--primary); }
+        .nav-link.active { background: var(--primary); color: white; border-color: var(--primary); }
+        .unit-header {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin: 2.5rem 0 1.2rem;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 0.4rem;
+            display: inline-block;
+        }
+        .question-card {
+            background: white;
+            border-radius: 14px;
+            padding: 1.8rem;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 8px 12px -3px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--secondary);
+            transition: all 0.3s ease;
+        }
+        .question-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 20px -5px rgba(0,0,0,0.1);
+            border-left-width: 8px;
+        }
+        .tag {
+            display: inline-block;
+            padding: 0.3rem 0.7rem;
+            border-radius: 9999px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.8rem;
+            background-color: var(--light);
+            color: var(--primary);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .question {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 0.8rem;
+        }
+        .answer {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+        .answer p { margin-bottom: 0.6rem; }
+        .answer p:last-child { margin-bottom: 0; }
+        .highlight {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: var(--secondary);
+            padding: 0.1rem 0.3rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #94a3b8;
+            font-size: 0.8rem;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SAD Viva: Simple Recurring Questions</h1>
+        <p class="subtitle">Fundamental questions examiners ask every year — nail these first.</p>
+    </header>
+
+    <div class="container">
+        <div class="nav-links">
+            <a href="sad_viva_simple.html" class="nav-link active">1. Simple Recurring</a>
+            <a href="sad_viva_advanced.html" class="nav-link">2. Advanced Syllabus</a>
+            <a href="sad_viva_out_of_box.html" class="nav-link">3. Out of the Box</a>
+        </div>
+
+        <!-- ==================== UNIT 1 ==================== -->
+        <h2 class="unit-header">Unit 1: Foundations for Systems Development</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is a System?</div>
+            <div class="answer"><p>A system is a set of interrelated components that work together to achieve a common goal. It accepts inputs, processes them, and produces outputs. Every system has a boundary, an environment, and interfaces.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is SDLC? Name its phases.</div>
+            <div class="answer"><p>The Systems Development Life Cycle is a structured methodology to develop, maintain, and replace information systems. It has 5 phases: <span class="highlight">Planning → Analysis → Design → Implementation → Maintenance</span>. Remember "PADIM."</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is the difference between Logical Design and Physical Design?</div>
+            <div class="answer"><p><strong>Logical Design</strong> is hardware-independent — it defines what the system should do (forms, reports, database structure). <strong>Physical Design</strong> is hardware-specific — it decides which programming language, DBMS, and servers to use.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is Prototyping?</div>
+            <div class="answer"><p>Prototyping is an iterative approach where a quick, preliminary version of the system (a prototype) is built and shown to users for feedback. It helps refine requirements early. The prototype is then improved or discarded.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is Agile Development?</div>
+            <div class="answer"><p>Agile is a modern, adaptive methodology that delivers working software in short iterative cycles called "Sprints" (1-4 weeks). It values individuals and interactions over processes, working software over documentation, and responding to change over following a rigid plan.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is a CASE tool?</div>
+            <div class="answer"><p>CASE stands for Computer-Aided Software Engineering. These are software tools that automate parts of the SDLC — like drawing DFDs, managing a central repository, generating code, and checking diagram consistency.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What are the four phases of Project Management?</div>
+            <div class="answer"><p><span class="highlight">Initiation → Planning → Execution → Closedown</span> (IPEC). Initiation produces the Project Charter. Planning creates the WBS and Gantt chart. Execution monitors progress. Closedown delivers the product and releases the team.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is the difference between a Gantt chart and a Network diagram?</div>
+            <div class="answer"><p>A <strong>Gantt chart</strong> is a horizontal bar chart showing tasks against time — great for seeing duration, poor for dependencies. A <strong>Network diagram</strong> (PERT/CPM) uses boxes and arrows — great for showing task dependencies and identifying the critical path.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is the Spiral model?</div>
+            <div class="answer"><p>The Spiral model combines iterative development with systematic risk analysis. Each loop of the spiral goes through planning, risk analysis, engineering, and evaluation. It is best for large, high-risk projects.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1: Foundations</span>
+            <div class="question">What is RAD?</div>
+            <div class="answer"><p>Rapid Application Development is a methodology that emphasizes speed. It uses prototyping, CASE tools, and visual programming to deliver systems very quickly. It works best for smaller projects with well-understood requirements.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 2 ==================== -->
+        <h2 class="unit-header">Unit 2: Planning</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">What are the types of Feasibility?</div>
+            <div class="answer"><p>Use the <span class="highlight">TELOS</span> framework: <strong>T</strong>echnical (do we have the tech?), <strong>E</strong>conomic (is it worth the money?), <strong>L</strong>egal (does it comply with laws?), <strong>O</strong>perational (will users actually use it?), <strong>S</strong>chedule (can it be done on time?).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">What is the difference between tangible and intangible benefits?</div>
+            <div class="answer"><p><strong>Tangible benefits</strong> can be measured in money — like reduced labor costs or increased sales. <strong>Intangible benefits</strong> cannot be easily quantified — like improved employee morale, better customer satisfaction, or enhanced company image.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">What is NPV?</div>
+            <div class="answer"><p>Net Present Value is an economic method to assess project worth. It calculates the present value of all future cash flows (benefits minus costs) discounted at a given rate. If NPV is positive, the project is financially viable.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">What is a Baseline Project Plan (BPP)?</div>
+            <div class="answer"><p>The BPP is the formal document produced at the end of the Planning phase. It has four sections: <strong>Introduction</strong> (scope), <strong>System Description</strong> (alternatives), <strong>Feasibility Assessment</strong> (TELOS + NPV), and <strong>Management Issues</strong> (schedule, staffing). It goes through a Structured Walkthrough for approval.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">What is the difference between one-time costs and recurring costs?</div>
+            <div class="answer"><p><strong>One-time costs</strong> are incurred only once — like buying hardware or initial development. <strong>Recurring costs</strong> are ongoing — like monthly hosting, annual licenses, and support staff salaries.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2: Planning</span>
+            <div class="question">Explain Top-Down vs Bottom-Up planning.</div>
+            <div class="answer"><p><strong>Top-Down</strong>: Projects originate from senior management driven by corporate strategy — broad scope, high budget. <strong>Bottom-Up</strong>: Projects originate from end-users or department managers to solve immediate problems — narrow scope, often struggles for funding.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 3 ==================== -->
+        <h2 class="unit-header">Unit 3: Analysis</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What are the traditional methods for gathering requirements?</div>
+            <div class="answer"><p>The four traditional methods are: <strong>Interviews</strong> (one-on-one or group), <strong>Questionnaires</strong> (surveys for large user bases), <strong>Observation</strong> (watching users work — beware the Hawthorne effect), and <strong>Document Analysis</strong> (reading existing forms and manuals).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What is JAD?</div>
+            <div class="answer"><p>Joint Application Design is a contemporary method where all stakeholders (users, managers, analysts) meet together in intensive, structured sessions led by a trained JAD Session Leader, with a Scribe documenting everything. It replaces months of interviews with a few days of focused meetings.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What is a DFD? What are its components?</div>
+            <div class="answer"><p>A Data Flow Diagram graphically represents how data moves through a system. Its four components are: <strong>Processes</strong> (circles — transform data), <strong>Data Flows</strong> (arrows — data in motion), <strong>Data Stores</strong> (open rectangles — data at rest), and <strong>External Entities</strong> (rectangles — sources/sinks outside the system).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What is a Context Diagram?</div>
+            <div class="answer"><p>A Context Diagram is the highest-level DFD showing the entire system as a single process interacting with external entities. It has NO data stores — only the system, external entities, and data flows between them.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What are Black Holes and Miracles in a DFD?</div>
+            <div class="answer"><p>A <strong>Black Hole</strong> is a process with inputs but no outputs — data goes in and disappears. A <strong>Miracle</strong> is a process with outputs but no inputs — data is magically created from nothing. Both are errors.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What is the difference between Process Modeling and Data Modeling?</div>
+            <div class="answer"><p><strong>Process Modeling</strong> (DFDs) focuses on data in motion — how data flows and gets transformed (the verbs). <strong>Data Modeling</strong> (ERDs) focuses on data at rest — what data is permanently stored and how entities relate to each other (the nouns).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3: Analysis</span>
+            <div class="question">What are the three types of relationships in ERD?</div>
+            <div class="answer"><p><strong>1:1 (One-to-One)</strong>: One Manager manages One Department. <strong>1:N (One-to-Many)</strong>: One Customer places Many Orders — the most common. <strong>M:N (Many-to-Many)</strong>: Many Students enroll in Many Courses — must be resolved using an Associative Entity.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 4 ==================== -->
+        <h2 class="unit-header">Unit 4: Design</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">What is Normalization? Why do we normalize?</div>
+            <div class="answer"><p>Normalization is the process of organizing database tables to reduce redundancy and prevent anomalies. We normalize to prevent <strong>Insertion Anomaly</strong> (can't add data without other data), <strong>Deletion Anomaly</strong> (deleting one thing loses other data), and <strong>Update Anomaly</strong> (changing data in one place but not everywhere).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">Explain 1NF, 2NF, and 3NF.</div>
+            <div class="answer"><p>Remember: "The KEY, the Whole KEY, and Nothing But the KEY." <strong>1NF</strong>: All values must be atomic (no repeating groups) — every row has a KEY. <strong>2NF</strong>: No partial dependency — columns depend on the Whole KEY. <strong>3NF</strong>: No transitive dependency — columns depend on Nothing But the KEY.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">How do you convert a 1:N relationship to tables?</div>
+            <div class="answer"><p>The foreign key ALWAYS goes to the "Many" side table. Example: If one Customer has many Orders, put Customer_ID as a foreign key in the Orders table.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">How do you handle an M:N relationship in database design?</div>
+            <div class="answer"><p>Create a third table (Associative Entity / Junction Table). This table has a composite primary key made of the foreign keys from both original tables. Example: Students ↔ Courses → create an Enrollment table with [StudentID, CourseID].</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">What is the difference between a Form and a Report?</div>
+            <div class="answer"><p>A <strong>Form</strong> is for data INPUT — users enter data into it (active). A <strong>Report</strong> is for data OUTPUT — users read data from it (passive).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4: Design</span>
+            <div class="question">What is the difference between an Interface and a Dialogue?</div>
+            <div class="answer"><p>An <strong>Interface</strong> is a single screen or page that provides controls for user interaction (buttons, text fields). A <strong>Dialogue</strong> is the sequence of screens a user navigates through to complete a task (Screen 1 → Screen 2 → Screen 3).</p></div>
+        </div>
+
+        <!-- ==================== UNIT 5 ==================== -->
+        <h2 class="unit-header">Unit 5: Implementation & Maintenance</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 5: Implementation</span>
+            <div class="question">What are the four installation approaches?</div>
+            <div class="answer"><p><strong>Direct</strong>: "Do or Die" — instant switch, highest risk. <strong>Parallel</strong>: "Play Safe" — run both old and new systems simultaneously, lowest risk, most expensive. <strong>Pilot</strong>: "Probe First" — test at one location, then expand. <strong>Phased</strong>: "Piece by Piece" — replace one module at a time.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5: Implementation</span>
+            <div class="question">What are the levels of software testing?</div>
+            <div class="answer"><p>From smallest to largest scope: <strong>Unit Testing</strong> (individual modules), <strong>Integration Testing</strong> (modules combined together), <strong>System Testing</strong> (entire system as a whole), <strong>Acceptance Testing</strong> (end-user validates). Alpha = at developer's site; Beta = at user's site.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5: Maintenance</span>
+            <div class="question">What are the four types of maintenance?</div>
+            <div class="answer"><p><strong>Corrective</strong> (~20%): Fix existing bugs. <strong>Adaptive</strong> (~25%): Adjust to new environments (OS upgrade, new DB). <strong>Perfective</strong> (~50%): Add new features or improve performance — the LARGEST share. <strong>Preventive</strong> (~5%): Restructure code to prevent future problems.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5: Maintenance</span>
+            <div class="question">What percentage of an IS budget goes to maintenance?</div>
+            <div class="answer"><p>Maintenance consumes <span class="highlight">60-80% of total IS budget</span>. This is a critical fact examiners love to ask. Most effort goes to perfective maintenance (adding features), not fixing bugs.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5: Implementation</span>
+            <div class="question">What is the difference between System Documentation and User Documentation?</div>
+            <div class="answer"><p><strong>System Documentation</strong> is for maintenance programmers — covers internal design, architecture, and code specs. <strong>User Documentation</strong> is for end-users — covers how-to guides, tutorials, and online help.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 6 ==================== -->
+        <h2 class="unit-header">Unit 6: Object-Oriented Development</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What are the basic characteristics of Object-Oriented systems?</div>
+            <div class="answer"><p>Six key characteristics: <strong>Modularity</strong> (break into small pieces), <strong>Encapsulation</strong> (hide internals/data hiding), <strong>Inheritance</strong> (child gets parent's properties), <strong>Polymorphism</strong> (same name, different behavior), <strong>Abstraction</strong> (show essential, hide complexity), <strong>Identity</strong> (every object is unique).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What is a Class Diagram?</div>
+            <div class="answer"><p>A class diagram shows the blueprint of objects in a system. Each class box has three sections: <strong>Name</strong> (top), <strong>Attributes</strong> (middle), <strong>Methods</strong> (bottom). It shows relationships like Association, Aggregation, Composition, and Inheritance between classes.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What is the difference between Include and Extend in Use Case diagrams?</div>
+            <div class="answer"><p><strong>Include = Inseparable (mandatory)</strong>: The base use case is INCOMPLETE without it. Arrow points TO the included UC. <strong>Extend = Extra (optional)</strong>: The base use case is COMPLETE on its own; the extending UC adds optional behavior. Arrow points TO the base UC.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What is the difference between Aggregation and Composition?</div>
+            <div class="answer"><p><strong>Aggregation</strong> (hollow diamond ◇) is a weak "has-a" — parts can exist independently. Department has Professors; professors survive without the department. <strong>Composition</strong> (filled diamond ◆) is a strong "has-a" — parts cannot exist alone. House has Rooms; destroy the house, rooms are destroyed too.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What is a Sequence Diagram?</div>
+            <div class="answer"><p>A behavioral UML diagram that shows object interactions ordered by time (top to bottom). Objects are boxes at the top with dashed lifelines going down. Messages (arrows) flow between lifelines. Synchronous = solid arrowhead (caller waits), Asynchronous = open arrowhead (caller continues).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">Name the 4 Structural and 4 Behavioral UML diagrams in your syllabus.</div>
+            <div class="answer"><p><strong>Structural (COCD)</strong>: Class, Object, Component, Deployment. <strong>Behavioral (UASS)</strong>: Use Case, Activity, Sequence, State. Structural = "what is it?" Behavioral = "what does it do?"</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6: Object-Oriented</span>
+            <div class="question">What is a State Diagram?</div>
+            <div class="answer"><p>A State Diagram shows the lifecycle of a single object — how it transitions between different states in response to events. Components: States (rounded rectangles), Events (triggers), Transitions (arrows). Starts with a filled circle ● and ends with a bull's-eye ⊙.</p></div>
+        </div>
+
+    </div>
+
+    <footer>
+        SAD Viva — Simple Recurring Questions | System Analysis & Design (CSC315) | All 6 Units Covered
+    </footer>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+  "title": "Unit 4: Design",
+  "subtitle": "System Analysis and Design (CSC315) 5th Semester\nBinesh Bhatta | St. Xavier's College",
+  "slides": [
+    {
+      "title": "Presentation Outline",
+      "content": [
+        "Part A: Designing Databases",
+        "   Database Design Process, Relational Model & Normalization",
+        "   E-R to Relations, Merging & Physical Design",
+        "",
+        "Part B: Designing Forms and Reports",
+        "   Principles of Form & Report Design",
+        "   Formatting Guidelines & Usability Assessment",
+        "",
+        "Part C: Designing Interfaces and Dialogues",
+        "   Interface Design Principles & Interaction Methods",
+        "   Dialogue Design & GUI Environments"
+      ]
+    },
+    {
+      "title": "4.1 Designing Databases — Overview",
+      "content": [
+        "Database design translates the logical data model (E-R Diagram from analysis) into a physical database structure.",
+        "Goal: Create a database that is efficient, reliable, and supports all required operations.",
+        "",
+        "Key Steps in Database Design:",
+        "   Develop a logical data model (E-R Diagram)",
+        "   Transform E-R diagrams into relations (tables)",
+        "   Normalize relations to reduce redundancy",
+        "   Merge relations and resolve conflicts",
+        "   Design physical files and database storage",
+        "",
+        "Relational Database Model: data organized into tables (relations) with rows (tuples) and columns (attributes) [1]."
+      ]
+    },
+    {
+      "title": "Normalization",
+      "content": [
+        "Normalization organizes data to minimize redundancy and dependency.",
+        "",
+        "First Normal Form (1NF):",
+        "   Eliminate repeating groups; each cell holds a single atomic value",
+        "   Example: Student table should NOT have multiple phone numbers in one column",
+        "",
+        "Second Normal Form (2NF):",
+        "   Must be in 1NF + all non-key attributes depend on the entire primary key",
+        "   Eliminates partial dependencies",
+        "",
+        "Third Normal Form (3NF):",
+        "   Must be in 2NF + no transitive dependencies",
+        "   Non-key attributes depend only on the primary key",
+        "",
+        "Denormalization may be used selectively for performance in read-heavy systems [1]."
+      ]
+    },
+    {
+      "title": "Transforming E-R Diagrams into Relations",
+      "content": [
+        "Each entity in the E-R diagram becomes a relation (table).",
+        "   Entity attributes become columns; entity PK becomes table PK",
+        "",
+        "Handling Relationships:",
+        "   One-to-Many (1:M): Add PK of 'one' side as FK in 'many' side table",
+        "   Many-to-Many (M:N): Create associative (junction) table with PKs from both",
+        "   One-to-One (1:1): Add PK of one entity as FK in the other",
+        "",
+        "Merging Relations:",
+        "   Combine relations with the same primary key",
+        "   Resolve synonyms (same concept, different names)",
+        "   Resolve homonyms (same name, different concepts)",
+        "   After merging, re-normalize to ensure no anomalies [1]."
+      ]
+    },
+    {
+      "title": "Physical Database Design",
+      "content": [
+        "Physical design maps the logical schema to actual storage structures.",
+        "",
+        "Designing Fields:",
+        "   Choose appropriate data types (VARCHAR, INT, DATE, BOOLEAN)",
+        "   Define field sizes, constraints (NOT NULL, UNIQUE, DEFAULT)",
+        "   Use coding/encoding for efficiency (e.g., 'M'/'F' vs. full text)",
+        "",
+        "Designing Physical Tables:",
+        "   Indexing strategies for frequently queried columns",
+        "   Plan primary keys, foreign keys, and composite keys",
+        "",
+        "File Organization:",
+        "   Sequential: Records stored in order (batch processing)",
+        "   Indexed: B-tree or hash index for fast lookup",
+        "   Hashed: Direct address calculation for rapid access [1]."
+      ]
+    },
+    {
+      "title": "4.2 Designing Forms and Reports",
+      "content": [
+        "Forms: used for data input/interaction. Reports: used for data output/presentation.",
+        "Both are the primary communication between the system and its users.",
+        "",
+        "Key Design Principles:",
+        "   Meaningful title that clearly identifies the purpose",
+        "   Organized layout with logical grouping of related fields",
+        "   Familiar terminology the user understands",
+        "   Consistent design: uniform fonts, colors, spacing across all forms/reports",
+        "   Minimal input effort: defaults, drop-downs, auto-fill where possible",
+        "",
+        "A well-designed form reduces data entry errors and improves productivity [1]."
+      ]
+    },
+    {
+      "title": "Formatting Forms and Reports",
+      "content": [
+        "General Formatting Guidelines:",
+        "   Use meaningful headings and labels for all sections",
+        "   Group related information using boxes, lines, or whitespace",
+        "   Balance text and white space to avoid clutter",
+        "   Highlight important info using bold, color, or size",
+        "   Consistent alignment (left-align text, right-align numbers)",
+        "",
+        "Forms-Specific:",
+        "   Place fields in logical sequence (top-to-bottom, left-to-right)",
+        "   Provide clear instructions and error messages",
+        "   Use input masks and validation (date format, required fields)",
+        "",
+        "Reports-Specific:",
+        "   Include date, page numbers, and report ID",
+        "   Provide totals, subtotals, and summary statistics",
+        "   Design for the output medium (screen vs. print) [1]."
+      ]
+    },
+    {
+      "title": "Assessing Usability",
+      "content": [
+        "Usability Assessment ensures forms and reports meet user needs.",
+        "",
+        "Key Usability Metrics:",
+        "   Speed: How quickly can users complete a task?",
+        "   Accuracy: How few errors do users make?",
+        "   Learnability: How fast can a new user learn?",
+        "   Satisfaction: How pleasant is the experience?",
+        "",
+        "Methods of Assessment:",
+        "   Heuristic Evaluation: Experts review against usability principles",
+        "   User Testing: Real users perform tasks while observed",
+        "   Questionnaires: Users rate design on various criteria",
+        "   Consistency Inspection: Checking uniformity across forms/reports",
+        "",
+        "Iterate: Use feedback to revise design before final implementation [1]."
+      ]
+    },
+    {
+      "title": "4.3 Designing Interfaces and Dialogues",
+      "content": [
+        "Interface: the part of the system through which users interact.",
+        "Dialogue: a sequence of interactions between user and system.",
+        "",
+        "Shneiderman's 8 Golden Rules of Interface Design:",
+        "   1. Strive for consistency",
+        "   2. Provide shortcuts for frequent users",
+        "   3. Offer informative feedback",
+        "   4. Design dialogues to yield closure",
+        "   5. Prevent errors",
+        "   6. Permit easy reversal of actions",
+        "   7. Keep users in control",
+        "   8. Reduce short-term memory load [2]."
+      ]
+    },
+    {
+      "title": "Interaction Methods and Devices",
+      "content": [
+        "Common Interaction Methods:",
+        "   Command Language: User types commands (CLI, SQL)",
+        "   Menus: User selects from a list of options",
+        "   Forms/Fill-in: User enters data into structured fields",
+        "   Direct Manipulation: User acts on visual objects (drag, drop)",
+        "",
+        "Each method suits different user expertise levels:",
+        "   Command Language: powerful but requires training (expert users)",
+        "   Menus: easy to learn (novice users)",
+        "   Forms: good for data entry with known formats",
+        "   Direct Manipulation: intuitive, used in modern GUIs",
+        "",
+        "Interaction Devices:",
+        "   Keyboard, Mouse, Touchscreen, Stylus, Voice",
+        "   Selection depends on user, task, and environment [1]."
+      ]
+    },
+    {
+      "title": "Designing Dialogues",
+      "content": [
+        "A dialogue is the complete conversation between user and system.",
+        "",
+        "Design Approaches:",
+        "   Sequence Diagram: Shows flow of screens in order",
+        "   Dialogue Map: State diagram showing all possible paths",
+        "",
+        "Types of Dialogue:",
+        "   Linear: Fixed sequence (wizard/step-by-step)",
+        "   Branching: User choices determine next screen (menu-driven)",
+        "   Networked: User navigates freely between any screens",
+        "",
+        "Best Practices:",
+        "   Minimize steps to complete a task",
+        "   Provide navigation cues (breadcrumbs, progress indicators)",
+        "   Allow cancel/go-back at any point",
+        "   Give clear error messages with recovery options [1]."
+      ]
+    },
+    {
+      "title": "GUI Design Considerations",
+      "content": [
+        "Modern systems use Graphical User Interfaces (GUIs).",
+        "",
+        "Design Considerations:",
+        "   Layout: Grid system; keep important actions visible",
+        "   Color: Consistent palette; color for emphasis, not decoration",
+        "   Typography: Readable fonts; hierarchy through size/weight",
+        "   Icons: Universally recognizable with text labels",
+        "   Feedback: Visual cues for loading, success, errors",
+        "",
+        "Responsive Design:",
+        "   Interface adapts to different screen sizes/devices",
+        "   Mobile-first approach increasingly standard",
+        "",
+        "Accessibility:",
+        "   Support screen readers, keyboard navigation",
+        "   Follow WCAG guidelines for inclusive design [1][2]."
+      ]
+    },
+    {
+      "title": "Summary",
+      "content": [
+        "Key Takeaways:",
+        "",
+        "Database Design: Transform E-R models into normalized relational tables; design fields and physical storage for performance.",
+        "",
+        "Forms & Reports: Follow formatting guidelines (grouping, alignment, consistency); assess usability through testing and iteration.",
+        "",
+        "Interfaces & Dialogues: Apply Shneiderman's 8 Golden Rules; choose interaction methods by user expertise; design dialogue maps.",
+        "",
+        "The design phase bridges analysis and implementation — quality of design directly impacts usability and maintainability [1]."
+      ]
+    },
+    {
+      "title": "References (IEEE Format)",
+      "content": [
+        "[1] J. S. Valacich and J. F. George, Modern Systems Analysis and Design, 8th ed. Pearson, 2019.",
+        "[2] B. Shneiderman et al., Designing the User Interface, 6th ed. Pearson, 2016.",
+        "[3] K. E. Kendall and J. E. Kendall, Systems Analysis and Design, 10th ed. Pearson, 2019.",
+        "[4] R. Elmasri and S. B. Navathe, Fundamentals of Database Systems, 7th ed. Pearson, 2016."
+      ]
+    },
+    {
+      "title": "Thank You!",
+      "content": [
+        "Questions & Discussion",
+        "",
+        "System Analysis and Design (CSC315)",
+        "Unit 4: Design"
+      ]
+    }
+  ]
+}

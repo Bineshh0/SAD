@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Foundations | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 1: Foundations — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model Questions</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 10 MARKS</span><br>
+<strong>Q1: Define system development life cycle (SDLC). Explain each phase of SDLC in detail. (2+8=10 marks)</strong>
+</div>
+<div class="ans">
+<strong>Definition (2 marks):</strong><br>
+The Systems Development Life Cycle (SDLC) is a traditional, structured methodology used by organizations to develop, maintain, and replace information systems. It consists of a series of well-defined phases that developers follow to ensure high-quality software is built efficiently.
+
+<strong>Phases of SDLC (8 marks):</strong><br>
+<ol>
+<li><strong>Planning:</strong> The first phase where the business value of the system is identified. It involves two main activities:
+  <ul>
+  <li><strong>Project Initiation:</strong> Defining the problem, determining system scope, and establishing a project team.</li>
+  <li><strong>Project Planning:</strong> Developing a schedule, conducting feasibility studies (technical, economic, operational), and producing a Baseline Project Plan.</li>
+  </ul>
+</li>
+<li><strong>Analysis:</strong> Focuses on thoroughly understanding the current system and identifying user needs for the new one. Activities include requirements gathering (interviews, observation) and structuring those requirements using modeling techniques like DFDs and Use Cases. The output is a clear specification of <em>what</em> the system must do.</li>
+<li><strong>Design:</strong> Converts the requirements from the Analysis phase into a blueprint for the physical system. It defines <em>how</em> the system will work. 
+  <ul>
+  <li><strong>Logical Design:</strong> Designing forms, reports, and databases independently of specific hardware.</li>
+  <li><strong>Physical Design:</strong> Choosing specific programming languages, hardware, network architectures, and DBMS.</li>
+  </ul>
+</li>
+<li><strong>Implementation:</strong> The system is constructed based on the design blueprints. Code is written and rigorously tested (unit, integration, and system testing). Sub-phases include installation (converting from old to new system), user training, and providing documentation.</li>
+<li><strong>Maintenance:</strong> The longest phase, beginning once the system is deployed. The system is monitored for performance errors (bug fixes) and continuously updated or enhanced to meet evolving business needs.</li>
+</ol>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q2: What is CASE tool? Explain different components of CASE tool. (1+4=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Definition (1 mark):</strong><br>
+Computer-Aided Software Engineering (CASE) tools are software applications that help systems analysts develop and maintain information systems. They automate a large portion of the SDLC.
+
+<strong>Components of CASE (4 marks):</strong><br>
+<ol>
+<li><strong>Diagramming Tools:</strong> Enable graphical representation of systems, processes, and data. Analysts use them to draw DFDs, ERDs, and UML diagrams quickly.</li>
+<li><strong>Computer Displays and Report Generators:</strong> Tools that allow rapid prototyping of user interfaces and paper report layouts without writing code, allowing early user feedback.</li>
+<li><strong>Analysis Tools:</strong> Evaluate the models and diagrams for consistency, completeness, and correctness (e.g., checking if a data store in a DFD has both inputs and outputs).</li>
+<li><strong>Central Repository:</strong> The heart of a CASE tool. It is a centralized database containing comprehensive information about the project, preventing redundancy and assuring consistency among teammates.</li>
+<li><strong>Code Generators:</strong> Automatically generate programming code directly from the design models created in the repository, greatly speeding up implementation.</li>
+</ol>
+</div>
+
+<!-- Q3 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q3: Define software project management. Explain each phase of software project management in brief. (1+4=5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Definition (1 mark):</strong><br>
+Software project management is the controlled process of initiating, planning, executing, and closing down a software development project to ensure that it meets customer expectations while adhering to predefined time and budget constraints.
+
+<strong>Phases of Project Management (4 marks):</strong><br>
+<ol>
+<li><strong>Project Initiation:</strong> The starting point where the project scope, size, and complexity are assessed. Key activities include establishing the project team, building relationships with the customer, and developing the formal Project Charter.</li>
+<li><strong>Project Planning:</strong> Organizing the detailed work. The manager creates a Work Breakdown Structure (WBS), estimates resource requirements (staff, time, budget), and creates scheduling charts (Gantt charts and Network Diagrams) to establish a baseline plan.</li>
+<li><strong>Project Execution:</strong> Putting the baseline plan into action. The manager oversees the execution of tasks, coordinates communication among stakeholders, monitors progress against the baseline, and manages changes to the scope.</li>
+<li><strong>Project Closedown:</strong> The formal termination of the project. It includes delivering the final product to the customer, conducting post-project performance evaluations, and reassigning the project team members.</li>
+</ol>
+</div>
+
+<!-- Q4 -->
+<div class="q">
+<span class="tag">⭐ SHORT NOTE — 2.5 MARKS</span><br>
+<strong>Q4: Write short notes on: Agile development (2.5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+Agile Development is a modern family of software development methodologies that emerged as a reaction to the rigid, document-heavy traditional Waterfall approach. Rather than relying on rigid, predictive planning, Agile is <em>adaptive</em>. It emphasizes continuous collaboration between developers and business stakeholders. Work is broken down into short iterative cycles called "Sprints" (usually 1-4 weeks), with each sprint delivering a small, working piece of the software. It values "individuals and interactions over processes and tools" and "responding to change over following a plan." Popular Agile frameworks include Scrum and eXtreme Programming (XP).
+</div>
+
+<footer>
+Unit 1 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

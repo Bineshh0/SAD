@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 — Planning | Study-Oriented Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0a0a12 0%,#0d0d1a 50%,#0a0a12 100%);color:#d4d4d4;line-height:1.85;padding:20px}
+.container{max-width:920px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px 30px;background:linear-gradient(135deg,#1a0a0a,#2a0a1a);border-radius:16px;margin-bottom:30px;border:1px solid #ef444420}
+.hero h1{font-size:1.9rem;background:linear-gradient(135deg,#ef4444,#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:6px}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#dc2626,#ea580c);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:600;margin-top:8px}
+h2{color:#ef4444;font-size:1.2rem;margin:30px 0 14px;padding:12px 18px;background:linear-gradient(90deg,#ef444410,transparent);border-left:4px solid #ef4444;border-radius:0 10px 10px 0}
+h3{color:#fca5a5;font-size:1.02rem;margin:18px 0 10px}
+p{margin-bottom:10px;font-size:.91rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.91rem}
+li{margin-bottom:6px}
+.mnemonic{background:linear-gradient(135deg,#1a0a0a,#1a0a10);border:1px solid #dc262640;border-radius:12px;padding:16px 20px;margin:14px 0;position:relative}
+.mnemonic::before{content:'🧠';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.mnemonic strong{color:#fca5a5}
+.mnemonic .label{color:#ef4444;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.exam-tip{background:linear-gradient(135deg,#1a1a0a,#1a150a);border:1px solid #f59e0b40;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.exam-tip::before{content:'🎯';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.exam-tip strong{color:#fbbf24}
+.exam-tip .label{color:#f59e0b;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.real-world{background:linear-gradient(135deg,#0a1a15,#0a1a1a);border:1px solid #10b98140;border-radius:12px;padding:14px 18px;margin:14px 0;position:relative}
+.real-world::before{content:'🌍';position:absolute;top:-10px;left:14px;font-size:1.2rem;background:#0a0a12;padding:0 6px}
+.real-world strong{color:#34d399}
+.real-world .label{color:#10b981;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ef4444}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a0a0a;color:#ef4444;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.marks{display:inline-block;background:#dc262630;color:#fca5a5;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-left:8px}
+.compare-box{background:#0e0e1a;border:1px solid #1e1e30;border-radius:12px;padding:16px;margin:14px 0}
+.compare-box h4{color:#fca5a5;margin-bottom:10px;font-size:.95rem}
+.quick-recall{background:linear-gradient(135deg,#150a0a,#0a0a1a);border:1px solid #ef444440;border-radius:12px;padding:16px 20px;margin:14px 0}
+.quick-recall .label{color:#ef4444;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:block}
+.quick-recall strong{color:#fca5a5}
+footer{text-align:center;padding:30px;color:#444;font-size:.78rem;margin-top:30px;border-top:1px solid #1e1e30}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html" class="active">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<div class="hero">
+<h1>📅 Unit 2: Planning</h1>
+<p style="color:#888;font-size:.82rem">Study-Oriented Notes — Score Maximum Marks</p>
+<span class="badge">⚡ FEASIBILITY • BPP • NPV CALCULATION • PROJECT SELECTION</span>
+</div>
+
+<h2>2.1 Mastering Feasibility Study <span class="marks">5-10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Board Exam Strategy</span>
+Whenever asked about "Evaluating a Project" or "Feasibility Analysis", always categorize your answer using the TELOS framework. Examiners look for these exact 5 headings.
+</div>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — 5 Types of Feasibility</span>
+<strong>"TELOS"</strong><br>
+<strong>T</strong>echnical (Do we have the hardware/skills?)<br>
+<strong>E</strong>conomic (Will it make money/save money?)<br>
+<strong>L</strong>egal (Does it violate laws like GDPR?)<br>
+<strong>O</strong>perational (Will the users actually use it?)<br>
+<strong>S</strong>chedule (Can it be done by the deadline?)
+</div>
+
+<div class="real-world">
+<span class="label">Real-World Application</span>
+Imagine implementing a new Biometric Attendance System at TU.
+<ul>
+<li><strong>Technical:</strong> Do we have reliable internet and fingerprint scanners?</li>
+<li><strong>Economic:</strong> Does the money saved on paper registers justify the $500 scanner cost?</li>
+<li><strong>Operational:</strong> Will teachers refuse to use it because they feel tracked? (If yes, operational feasibility fails).</li>
+</ul>
+</div>
+
+<h2>2.2 Sources of Projects <span class="marks">5 Marks</span></h2>
+
+<div class="compare-box">
+<h4>Top-Down vs. Bottom-Up Planning</h4>
+<table>
+<tr><th>Feature</th><th>Top-Down (Strategic)</th><th>Bottom-Up (Operational)</th></tr>
+<tr><td><strong>Origin</strong></td><td>CEO, Steering Committee, Senior Execs</td><td>End-users, Department Managers</td></tr>
+<tr><td><strong>Drivers</strong></td><td>Corporate strategy, enterprise-wide goals (e.g., migrating to Cloud)</td><td>Solving immediate, specific data problems (e.g., fixing a broken payroll form)</td></tr>
+<tr><td><strong>Scope</strong></td><td>Broad (Organization-wide)</td><td>Narrow (Single department)</td></tr>
+<tr><td><strong>Funding</strong></td><td>High budget available</td><td>Often struggles for funding</td></tr>
+</table>
+</div>
+
+<h2>2.3 The Math: NPV, ROI, and Break-Even <span class="marks">10 Marks</span></h2>
+
+<div class="exam-tip">
+<span class="label">Calculation Warning</span>
+You MUST know how to calculate NPV. If a math problem appears, it is a guaranteed 10 marks if your steps are clean. Do not skip steps.
+</div>
+
+<h3>The 3 Golden Formulas to Memorize:</h3>
+<ol>
+<li><strong>PV Factor:</strong> <code>1 / (1 + r)^t</code> <em>(where 'r' is discount rate like 0.12, 't' is the year)</em></li>
+<li><strong>NPV:</strong> <code>(Sum of PV of Net Cash Flows) - (Initial One-Time Cost)</code></li>
+<li><strong>ROI:</strong> <code>(Total PV of Benefits - Total PV of Costs) / Total PV of Costs</code></li>
+<li><strong>Break-Even:</strong> The exact year where <code>Cumulative PV of Cash Flows = Initial One-Time Cost</code></li>
+</ol>
+<p><em>Pro Tip:</em> Break-even usually happens between whole years. To find the exact fraction, calculate: <code>(Amount needed to break even) / (Cash flow during that specific year)</code>.</p>
+
+<h2>2.4 The Baseline Project Plan (BPP) <span class="marks">5 Marks</span></h2>
+
+<div class="mnemonic">
+<span class="label">Mnemonic — BPP Sections</span>
+<strong>"IS FM"</strong> (like Is an FM radio)<br>
+<strong>I</strong>ntroduction (Project scope and recommendation)<br>
+<strong>S</strong>ystem Description (Alternatives considered)<br>
+<strong>F</strong>easibility Assessment (The TELOS details + NPV calculations)<br>
+<strong>M</strong>anagement Issues (Team staffing, Gantt charts, schedules)
+</div>
+
+<p><strong>What happens to the BPP?</strong> It goes through a "Structured Walkthrough" where a steering committee peers reviews it. If it passes, the project formally leaves the Planning phase and enters the Analysis phase.</p>
+
+<div class="quick-recall">
+<span class="label">Last-Minute Quick Recall — Unit 2</span>
+<ul>
+<li><strong>Project ID Process:</strong> Identify ➡️ Classify & Rank ➡️ Select.</li>
+<li><strong>TELOS Feasibility:</strong> Technical, Economic, Legal, Operational, Schedule.</li>
+<li><strong>Tangible vs Intangible:</strong> Money you can count (Tangible) vs improved morale (Intangible).</li>
+<li><strong>One-Time vs Recurring:</strong> Buying a server (One-time) vs paying monthly cloud hosting (Recurring).</li>
+<li><strong>BPP (IS-FM):</strong> Intro, System Description, Feasibility, Management.</li>
+</ul>
+</div>
+
+<footer>
+Unit 2 Study-Oriented Notes — System Analysis and Design (CSC315)<br>
+Enhanced with custom mnemonics, calculation tips & exam strategies
+</footer>
+</div>
+</body>
+</html>

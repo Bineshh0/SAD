@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 5 — Implementation & Maintenance | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#60a5fa,#93c5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#60a5fa;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#60a5fa10;border-left:4px solid #60a5fa;border-radius:0 8px 8px 0}
+h3{color:#93c5fd;font-size:1.05rem;margin:20px 0 8px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#93c5fd}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#93c5fd;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🚀 Unit 5: Implementation & Maintenance</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 4 Teaching Hours</p>
+
+<!-- 5.1 SYSTEM IMPLEMENTATION -->
+<h2>5.1 System Implementation</h2>
+
+<div class="def">
+<strong>System Implementation</strong> is the phase of the SDLC where the physical design specifications are converted into working, reliable software and hardware. After maintenance, it is the most expensive and time-consuming phase of the entire life cycle because so many people are involved.
+</div>
+
+<p>Implementation is made up of six major activities:</p>
+<ol>
+<li><strong>Coding:</strong> The process where the physical design specifications created by the analysis team are turned into working computer code by the programming team.</li>
+<li><strong>Testing:</strong> As each program module is produced, it can be tested individually, then as part of a larger program, and then as part of the larger system.</li>
+<li><strong>Installation:</strong> The process during which the current system is replaced by the new system, including conversion of existing data, software, documentation, and work procedures.</li>
+<li><strong>Documentation:</strong> Recording detailed information about the system's design, workings, and functionality for maintenance programmers and end users.</li>
+<li><strong>Training:</strong> Equipping users with the skills needed to operate the new system effectively.</li>
+<li><strong>Support:</strong> Providing ongoing help and resources after the system goes live.</li>
+</ol>
+
+<h3>5.1.1 Coding, Testing, and Installation Process</h3>
+<p>Once coding has begun, the testing process can begin and proceed in parallel. As each program module is produced, it can be tested individually, then as part of a larger program, and then as part of a larger system. Although testing is done during implementation, you must begin planning for testing earlier in the project. Planning involves determining what needs to be tested and collecting test data.</p>
+
+<h3>5.1.2 Deliverables from Coding, Testing, and Installation</h3>
+<ul>
+<li>Clear, complete documentation for all individual modules and programs</li>
+<li>Results of program and system testing (document the tests as well as the test results)</li>
+<li>User guides providing information on how to use the new system</li>
+<li>Training plan — a strategy for training users so they can quickly learn the new system</li>
+<li>Installation plan — answers when the new system will be installed, which strategies will be used, who will be involved, what resources are required, which data will be converted and cleansed, and how long the process will take</li>
+</ul>
+
+<!-- SOFTWARE APPLICATION TESTING -->
+<h2>5.1.3 Software Application Testing</h2>
+
+<div class="def">
+Software testing begins early in the SDLC, even though many actual testing activities are carried out during implementation. During analysis, a <strong>master test plan</strong> is developed. During design, a <strong>unit test plan</strong>, an <strong>integration test plan</strong>, and a <strong>system test plan</strong> is developed. During implementation, these various plans are put into effect and actual testing is performed.
+</div>
+
+<p>The master test plan is not just a single document, but a collection of documents. Each component document represents a complete test plan for one part of the system or for a particular type of test.</p>
+
+<h3>Types of Testing</h3>
+
+<table>
+<tr><th>Type</th><th>Description</th></tr>
+<tr><td><strong>Inspection</strong></td><td>Participants examine program code for predictable language-specific errors. Code is NOT executed.</td></tr>
+<tr><td><strong>Walkthrough</strong></td><td>The programmer presents code to reviewers and walks through it in detail, focusing on the logic of the code rather than on specific test cases.</td></tr>
+<tr><td><strong>Desk Checking</strong></td><td>Program code is sequentially executed manually by the reviewer.</td></tr>
+<tr><td><strong>Syntax Testing</strong></td><td>Typically done by a compiler. Errors in syntax are uncovered but the code is NOT executed.</td></tr>
+<tr><td><strong>Unit Testing</strong></td><td>Tests that verify the functionality of a specific section of code, usually at the function level. Also called Component Testing. Written by developers (white-box style).</td></tr>
+<tr><td><strong>Integration Testing</strong></td><td>Seeks to verify the interfaces between components against a software design. Exposes defects in the interfaces and interaction between integrated components (modules).</td></tr>
+<tr><td><strong>System Testing</strong></td><td>Tests a completely integrated system to verify that it meets its requirements. Programs are typically integrated in a top-down incremental fashion.</td></tr>
+<tr><td><strong>Stub Testing</strong></td><td>A technique where a few lines of code substitute for subordinate modules. Used in top-down testing.</td></tr>
+<tr><td><strong>Automated Testing</strong></td><td>Tools that allow creation of recorded "scripts" replayed for each test run. Can reduce testing time by ~80%.</td></tr>
+</table>
+
+<h3>Acceptance Testing by Users</h3>
+<p>The process whereby actual users test a completed information system, the end result of which is the users' acceptance of it. Users typically sign off on the system and accept it once they are satisfied.</p>
+
+<table>
+<tr><th>Type</th><th>Description</th></tr>
+<tr><td><strong>Alpha Testing</strong></td><td>Simulated or actual operational testing by potential users/customers at the <strong>developer's site</strong>. Used as internal acceptance testing before beta testing.</td></tr>
+<tr><td><strong>Beta Testing</strong></td><td>Performed in <strong>real environment with real data</strong> after alpha testing. Software (beta versions) are released to a limited audience outside the programming team to find remaining bugs.</td></tr>
+</table>
+
+<!-- INSTALLATION -->
+<h2>5.1.4 Installation</h2>
+
+<div class="def">
+<strong>Installation</strong> is the process during which the current system is replaced by the new one. It includes conversion of existing data, software, documentation and work procedures to those consistent with the new system. Users must give up old ways of doing their jobs and adjust to the new system.
+</div>
+
+<h3>Four Approaches to Installation</h3>
+<table>
+<tr><th>Approach</th><th>Description</th><th>Risk Level</th></tr>
+<tr><td><strong>Direct Installation</strong></td><td>Old system is turned off when the new one is turned on. Instant switchover.</td><td>🔴 Highest Risk — no fallback if new system fails</td></tr>
+<tr><td><strong>Parallel Installation</strong></td><td>Run old and new systems simultaneously until management decides the old system can be turned off.</td><td>🟢 Lowest Risk — but doubles operational costs</td></tr>
+<tr><td><strong>Single-Location (Pilot)</strong></td><td>Try out the new system at one site first, use the experience to decide if and how it should be deployed throughout the organization.</td><td>🟡 Moderate Risk — limited exposure</td></tr>
+<tr><td><strong>Phased Installation</strong></td><td>Change from old to new incrementally, starting with one or a few functional components, then gradually extending to the whole system.</td><td>🟡 Moderate Risk — gradual transition</td></tr>
+</table>
+
+<!-- DOCUMENTING THE SYSTEM -->
+<h2>5.1.5 Documenting the System</h2>
+<p>Documentation receives formal attention during the implementation phase because the end of implementation largely marks the end of the analysis team's involvement. Two audiences exist for final documentation:</p>
+<ol>
+<li><strong>System Documentation:</strong> Records detailed information about a system's design specifications, its internal workings, and its functionality. Intended primarily for maintenance programmers.</li>
+<li><strong>User Documentation:</strong> Provides information on how to use the new system. Intended primarily for users. For modern IS, this includes any online help designed as part of the system interface.</li>
+</ol>
+
+<!-- TRAINING AND SUPPORTING USERS -->
+<h2>5.1.6 Training and Supporting Users</h2>
+<h3>Training Information Systems Users</h3>
+<p>The type of training needed varies by system type and user expertise. Potential training topics include:</p>
+<ul>
+<li>Use of the system (e.g., how to enter a class registration request)</li>
+<li>General computer concepts (e.g., computer files and how to copy them)</li>
+<li>Information system concepts (e.g., batch processing)</li>
+<li>Organizational concepts (e.g., FIFO inventory accounting)</li>
+<li>System management (e.g., how to request changes to a system)</li>
+<li>System installation (e.g., how to reconcile current and new systems during phased installation)</li>
+</ul>
+
+<h3>Supporting Information System Users</h3>
+<ul>
+<li><strong>Automated Support:</strong> Online support forums, FAQs, voice-response systems, internal email and office automation to provide self-service support</li>
+<li><strong>Help Desk:</strong> An IS department function staffed by IS personnel. The first place users should call when they need assistance. Help desk staff either deal with questions directly or refer users to the appropriate person.</li>
+</ul>
+
+<!-- ORGANIZATIONAL ISSUES -->
+<h2>5.1.7 Organizational Issues in Systems Implementation</h2>
+<p>Despite the best efforts of the development team, implementation sometimes fails. Users may resist changes and must be helped to adjust. The organizational context—including history, politics, work habits, beliefs, interrelationships, and personal goals—all affect the implementation process and can contribute to failure if ignored.</p>
+
+<!-- 5.2 MAINTAINING INFORMATION SYSTEMS -->
+<h2>5.2 Maintaining Information Systems</h2>
+
+<div class="def">
+<strong>System Maintenance</strong> is the ongoing process of updating and improving software after it has been delivered and deployed. It typically consumes <strong>60-80%</strong> of an organization's total IS budget.
+</div>
+
+<h3>Four Types of Maintenance</h3>
+<table>
+<tr><th>Type</th><th>Description</th><th>% of Effort</th></tr>
+<tr><td><strong>Corrective</strong></td><td>Changes made to repair defects or flaws in the design, coding, or implementation of the system.</td><td>~20%</td></tr>
+<tr><td><strong>Adaptive</strong></td><td>Changes to evolve functionality to changing business needs or to migrate to a different operating environment. Generally a small part but adds value.</td><td>~25%</td></tr>
+<tr><td><strong>Perfective</strong></td><td>Enhancements to improve processing performance, interface usability, or to add desired (but not necessarily required) system features.</td><td>~50%</td></tr>
+<tr><td><strong>Preventive</strong></td><td>Changes made to reduce the chance of future system failure.</td><td>~5%</td></tr>
+</table>
+
+<h3>Cost of Maintenance — Factors That Affect Maintainability</h3>
+<ul>
+<li><strong>Latent Defects:</strong> The number of unknown errors existing in the system after installation.</li>
+<li><strong>Number of Customers:</strong> The greater the number of customers, the greater the maintenance costs. Fewer customers makes training, error reporting, and support simpler.</li>
+<li><strong>Quality of System Documentation:</strong> Without quality documentation, maintenance efforts can increase exponentially. Good documentation explains what a system does and why alternatives were not feasible.</li>
+<li><strong>Maintenance Personnel:</strong> Highly skilled programmers are needed because the maintenance programmer is typically not the original programmer and must quickly understand and carefully change the software.</li>
+<li><strong>Tools:</strong> Tools that can automatically generate new code based on system specification changes can dramatically reduce maintenance time and costs.</li>
+<li><strong>Well-structured Programs:</strong> Well-designed programs are easier to understand and fix.</li>
+</ul>
+
+<h3>Measuring Maintenance Effectiveness</h3>
+<p>The factors used to measure effectiveness are: number of failures, time between each failure, and type of failure. The <strong>Mean Time Between Failures (MTBF)</strong> is a widely used metric that shows the average length of time between one system failure and the next. Over time, MTBF must rapidly increase after a few months of use. If it doesn't increase rapidly, it signals major unresolved problems.</p>
+
+<h3>Managing Maintenance</h3>
+<ul>
+<li>Maintenance requests can be frequent and must be prioritized based on type and urgency</li>
+<li>Evaluations are based on feasibility analysis</li>
+<li><strong>Configuration Management:</strong> The process of ensuring that only authorized changes are made to a system. A system librarian controls the checking out and checking in of baseline modules.</li>
+<li><strong>Build Routines:</strong> Guidelines that list the instructions to construct an executable system from the baseline source code.</li>
+</ul>
+
+<h3>Using Automated Tools in Maintenance</h3>
+<ul>
+<li><strong>Traditional approach:</strong> Emphasis on coding and testing first. Documentation done after maintenance is performed (and often neglected).</li>
+<li><strong>CASE approach:</strong> Emphasis on design documents. Changes are implemented in design documents first, then code is regenerated. Documentation is updated during maintenance.</li>
+<li><strong>Reverse Engineering:</strong> Automated tools that read program source code as input and create graphical/textual representations of design-level information (control structures, data structures, logical flow).</li>
+<li><strong>Reengineering:</strong> Automated tools that read source code, perform analysis, and automatically or interactively alter an existing system to improve its quality or performance.</li>
+</ul>
+
+<footer>
+Unit 5 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

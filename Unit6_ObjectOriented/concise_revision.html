@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — Object-Oriented Development | Concise Revision</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#a78bfa,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#a78bfa;font-size:1.1rem;margin:22px 0 10px;padding:8px 14px;background:#a78bfa10;border-left:3px solid #a78bfa;border-radius:0 8px 8px 0}
+h3{color:#c4b5fd;font-size:1.0rem;margin:14px 0 6px}
+p{margin-bottom:8px;font-size:.88rem}
+ul{padding-left:20px;margin-bottom:10px;font-size:.88rem}
+li{margin-bottom:4px}
+.key{background:#12121a;border:1px solid #1e1e30;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:.85rem}
+.key strong{color:#c4b5fd}
+pre{background:#0e0e18;padding:12px;border-radius:8px;font-size:.8rem;overflow-x:auto;border:1px solid #1e1e30;color:#d4d4d4;font-family:'Courier New',monospace;margin:8px 0}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html" class="active">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>⚡ Unit 6: Object-Oriented Development — Quick Revision</h1>
+<p class="sub">Bullet-Point Summary for Last-Minute Revision</p>
+
+<h2>6.1 OOAD Basics</h2>
+<ul>
+<li><strong>OOAD:</strong> Software engineering approach modeling real-world objects and their interactions.</li>
+<li><strong>6 OO Characteristics:</strong> Modularity, Encapsulation, Inheritance, Polymorphism, Abstraction, Identity.</li>
+<li><strong>Encapsulation:</strong> Hide internals, expose necessary info only.</li>
+<li><strong>Inheritance:</strong> Reuse code via parent-child class hierarchy.</li>
+<li><strong>Polymorphism:</strong> One interface, multiple behaviors (same method name, different actions).</li>
+</ul>
+
+<h2>6.2 OOAD vs Structured Design</h2>
+<ul>
+<li><strong>Structured:</strong> Procedural, top-down, focuses on processes. Uses DFDs, ERDs.</li>
+<li><strong>OOAD:</strong> Modular, bottom-up, focuses on objects. Uses UML diagrams.</li>
+<li><strong>OOAD benefits:</strong> Higher reusability (inheritance), better scalability, easier complexity management.</li>
+</ul>
+
+<h2>6.3 UML (Unified Modeling Language)</h2>
+<ul>
+<li><strong>UML:</strong> Standardized visual language for modeling software systems.</li>
+<li><strong>Two categories:</strong> Structural (static structure) vs Behavioral (dynamic behavior).</li>
+<li><strong>Structural Diagrams:</strong> Class, Object, Component, Deployment.</li>
+<li><strong>Behavioral Diagrams:</strong> Use Case, Activity, Sequence, State.</li>
+</ul>
+
+<h2>6.4 Structural Diagrams</h2>
+
+<h3>Class Diagram</h3>
+<ul>
+<li><strong>3 parts:</strong> Class Name | Attributes | Methods.</li>
+<li><strong>Visibility:</strong> + Public, - Private, # Protected, ~ Package.</li>
+<li><strong>Relationships:</strong> Association (line), Aggregation (hollow diamond ◇), Composition (filled diamond ◆), Inheritance (hollow triangle △), Dependency (dashed arrow).</li>
+</ul>
+
+<h3>Object Diagram</h3>
+<ul>
+<li>Snapshot of a class diagram at a specific moment. Shows concrete instances, not abstract classes.</li>
+</ul>
+
+<h3>Component Diagram</h3>
+<ul>
+<li>Shows software components and their dependencies. High-level architecture view.</li>
+</ul>
+
+<h3>Deployment Diagram</h3>
+<ul>
+<li>Physical deployment of software on hardware nodes. Shows which software runs on which machine.</li>
+</ul>
+
+<h2>6.5 Behavioral Diagrams</h2>
+
+<h3>Use Case Diagram</h3>
+<ul>
+<li><strong>Actor:</strong> Stick figure. External entity (person/system). Named by noun.</li>
+<li><strong>Use Case:</strong> Oval. System functionality. Named by Verb+Noun (e.g., "Place Order").</li>
+<li><strong>Include («include»):</strong> Mandatory. Base case ALWAYS invokes included case.</li>
+<li><strong>Extend («extend»):</strong> Optional. Adds behavior only under certain conditions.</li>
+<li><strong>Generalization:</strong> Parent-child relationship between use cases.</li>
+</ul>
+
+<h3>Activity Diagram</h3>
+<ul>
+<li>Workflow of stepwise activities. Supports choice (diamond), iteration (loops), concurrency (fork/join bars).</li>
+</ul>
+
+<h3>Sequence Diagram</h3>
+<ul>
+<li>Shows object interactions arranged on a timeline (top to bottom).</li>
+<li><strong>Synchronous:</strong> Caller waits (solid arrowhead). <strong>Asynchronous:</strong> Caller doesn't wait (open arrowhead).</li>
+<li><strong>Activation box:</strong> Thin rectangle on lifeline showing when object is active.</li>
+</ul>
+
+<h3>State Diagram</h3>
+<ul>
+<li>Shows states (rounded rectangles) and transitions (arrows) of an object throughout its lifecycle.</li>
+<li><strong>Event:</strong> Triggers a transition. <strong>Guard Condition:</strong> Must be true for transition to occur.</li>
+</ul>
+
+<footer>
+Unit 6 Concise Revision — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

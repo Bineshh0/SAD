@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Model Question - Solved</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e4e4e4;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .header-info {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        h2 {
+            color: #ff6b6b;
+            border-bottom: 2px solid #ff6b6b;
+            padding-bottom: 10px;
+            margin: 30px 0 20px;
+        }
+
+        h3 {
+            color: #4ecdc4;
+            margin: 25px 0 15px;
+            padding: 10px;
+            background: rgba(78, 205, 196, 0.1);
+            border-left: 4px solid #4ecdc4;
+            border-radius: 0 8px 8px 0;
+        }
+
+        h4 {
+            color: #ffd93d;
+            margin: 20px 0 10px;
+        }
+
+        .question {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul,
+        ol {
+            margin: 10px 0 10px 25px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        code {
+            background: #2d2d44;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+            color: #00ff88;
+        }
+
+        pre {
+            background: #1e1e30;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            border: 1px solid #333;
+            white-space: pre-wrap;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            background: rgba(0, 212, 255, 0.1);
+            color: #00d4ff;
+        }
+
+        .marks {
+            color: #ffd93d;
+            font-weight: bold;
+        }
+
+        .formula {
+            background: #2a2a40;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-family: 'Consolas', monospace;
+            margin: 10px 0;
+            border-left: 3px solid #ff6b6b;
+        }
+
+        .answer {
+            color: #00ff88;
+            font-weight: bold;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>📋 SAD Model Question - Solved</h1>
+        <div class="header-info"><strong>Full Marks: 60 | Pass Marks: 24 | Credit Hrs: 3</strong></div>
+
+        <h2>Section A <span class="marks">(2 × 10 = 20)</span></h2>
+
+        <div class="question">
+            <h3>Q1: SDLC Definition and Phases <span class="marks">(2+8)</span></h3>
+            <p><strong>SDLC:</strong> A structured framework describing phases in developing an information system.</p>
+
+            <h4>Phases:</h4>
+            <ol>
+                <li><strong>Planning:</strong> Feasibility study, define scope, budget, schedule</li>
+                <li><strong>Analysis:</strong> Gather requirements, study current system, create DFDs/ERDs</li>
+                <li><strong>Design:</strong> Logical & physical design, database schema, UI layouts</li>
+                <li><strong>Implementation:</strong> Coding, testing, documentation, training</li>
+                <li><strong>Installation:</strong> Deploy system (direct, parallel, phased, pilot)</li>
+                <li><strong>Maintenance:</strong> Corrective, adaptive, perfective, preventive</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q2: NPV, ROI, Break-Even Analysis <span class="marks">(10)</span></h3>
+            <p><strong>Given:</strong> Benefits=$85K/yr, One-time=$75K, Recurring=$35K/yr, Rate=12%, 5 years</p>
+
+            <h4>NPV Calculation:</h4>
+            <table>
+                <tr>
+                    <th>Year</th>
+                    <th>PV Factor</th>
+                    <th>PV Benefits</th>
+                    <th>PV Costs</th>
+                </tr>
+                <tr>
+                    <td>0</td>
+                    <td>1.000</td>
+                    <td>-</td>
+                    <td>$75,000</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>0.893</td>
+                    <td>$75,905</td>
+                    <td>$31,255</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>0.797</td>
+                    <td>$67,745</td>
+                    <td>$27,895</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>0.712</td>
+                    <td>$60,520</td>
+                    <td>$24,920</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>0.636</td>
+                    <td>$54,060</td>
+                    <td>$22,260</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>0.567</td>
+                    <td>$48,195</td>
+                    <td>$19,845</td>
+                </tr>
+                <tr>
+                    <th>Total</th>
+                    <th>-</th>
+                    <th>$306,425</th>
+                    <th>$201,175</th>
+                </tr>
+            </table>
+            <div class="formula">NPV = $306,425 - $201,175 = <span class="answer">$105,250</span></div>
+
+            <h4>ROI:</h4>
+            <div class="formula">ROI = ($175,000 / $250,000) × 100 = <span class="answer">70%</span></div>
+
+            <h4>Break-Even:</h4>
+            <div class="formula">Break-Even = $75,000 / $50,000 = <span class="answer">1.5 years (18 months)</span>
+            </div>
+        </div>
+
+        <div class="question">
+            <h3>Q3: Process Modeling and DFD <span class="marks">(2+8)</span></h3>
+            <p><strong>Process Modeling:</strong> Technique to represent how data flows through a system using DFDs.</p>
+
+            <h4>Context Diagram (Burger Restaurant):</h4>
+            <pre>Customer ──Order──> [Burger Restaurant System] ──Report──> Management
+                              |
+                    <──Receipt──</pre>
+
+            <h4>Level-0 DFD Processes:</h4>
+            <ol>
+                <li><strong>Process Order:</strong> Take customer orders</li>
+                <li><strong>Prepare Order:</strong> Kitchen prepares food</li>
+                <li><strong>Monitor Inventory:</strong> Track goods sold</li>
+                <li><strong>Generate Reports:</strong> Management reports</li>
+            </ol>
+        </div>
+
+        <hr>
+
+        <h2>Section B <span class="marks">(8 × 5 = 40)</span></h2>
+
+        <div class="question">
+            <h3>Q4: CASE Tool Components <span class="marks">(1+4)</span></h3>
+            <p><strong>CASE:</strong> Computer-Aided Software Engineering tools.</p>
+            <ol>
+                <li>Central Repository</li>
+                <li>Diagramming Tools (DFD, ERD)</li>
+                <li>Screen/Form Designers</li>
+                <li>Code Generators</li>
+                <li>Documentation Generators</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q5: Project Management Phases <span class="marks">(1+4)</span></h3>
+            <ol>
+                <li><strong>Initiation:</strong> Define objectives, stakeholders</li>
+                <li><strong>Planning:</strong> WBS, schedule, resources</li>
+                <li><strong>Execution:</strong> Coordinate team, implement plan</li>
+                <li><strong>Monitoring:</strong> Track progress, manage changes</li>
+                <li><strong>Closure:</strong> Acceptance, lessons learned</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q6: Identifying IS Development Projects <span class="marks">(5)</span></h3>
+            <ol>
+                <li>Identify sources (management, users, steering committee)</li>
+                <li>Classify (mandatory, improvement, new capability)</li>
+                <li>Apply selection criteria (strategic alignment, cost-benefit)</li>
+                <li>Prioritize using scoring models, NPV, ROI</li>
+                <li>Get management approval and allocate resources</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q7: JAD Method <span class="marks">(3+2)</span></h3>
+            <p><strong>JAD:</strong> Facilitated workshop bringing users, management, IT together.</p>
+            <p><strong>Benefits:</strong> Faster development (20-50%), higher quality, user buy-in, reduced errors</p>
+        </div>
+
+        <div class="question">
+            <h3>Q8: Data Modeling vs Process Modeling <span class="marks">(1+2+2)</span></h3>
+            <table>
+                <tr>
+                    <th>Data Modeling</th>
+                    <th>Process Modeling</th>
+                </tr>
+                <tr>
+                    <td>Data structures (ERD)</td>
+                    <td>Data transformations (DFD)</td>
+                </tr>
+                <tr>
+                    <td>Static view</td>
+                    <td>Dynamic view</td>
+                </tr>
+                <tr>
+                    <td>What data exists</td>
+                    <td>How data flows</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="question">
+            <h3>Q9: Formatting Forms and Reports <span class="marks">(2+3)</span></h3>
+            <ul>
+                <li>Meaningful titles and clear headers</li>
+                <li>Logical grouping with white space</li>
+                <li>Consistent alignment (left for text, right for numbers)</li>
+                <li>Highlighting (bold, color, boxing)</li>
+                <li>Appropriate field sizes with defaults</li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <h3>Q10: Installation Approaches <span class="marks">(1+4)</span></h3>
+            <ol>
+                <li><strong>Direct:</strong> Immediate switch (high risk, low cost)</li>
+                <li><strong>Parallel:</strong> Both systems run (low risk, high cost)</li>
+                <li><strong>Phased:</strong> Gradual implementation by module</li>
+                <li><strong>Pilot:</strong> Test at one location first</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <h3>Q11: Class Diagram <span class="marks">(2+3)</span></h3>
+            <p>UML diagram showing classes, attributes, methods, and relationships.</p>
+            <pre>+-------------+       +-------------+
+|   Library   |1    * |    Book     |
++-------------+◇──────+-------------+
+| - name      |       | - ISBN      |
++-------------+       | - title     |
+| + addBook() |       +-------------+
++-------------+       | + checkOut()|
+                      +-------------+</pre>
+        </div>
+
+        <div class="question">
+            <h3>Q12: Short Notes <span class="marks">(2.5+2.5)</span></h3>
+            <h4>a) Agile Development</h4>
+            <p>Iterative approach with short sprints, customer collaboration, responding to change. Methods: Scrum, XP,
+                Kanban.</p>
+
+            <h4>b) Maintenance Cost</h4>
+            <p>60-80% of total software lifecycle cost. Types: corrective, adaptive, perfective, preventive.</p>
+        </div>
+    </div>
+</body>
+
+</html>

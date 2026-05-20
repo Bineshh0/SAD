@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Pre-Board Priority Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0B0F1A;
+            --card: rgba(22, 30, 50, 0.8);
+            --border: rgba(255,255,255,0.08);
+            --text: #E2E8F0;
+            --muted: #8892A8;
+            --accent1: #6366F1;
+            --accent2: #EC4899;
+            --accent3: #10B981;
+            --red: #EF4444;
+            --amber: #F59E0B;
+            --green: #10B981;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 40px 20px;
+            background-image:
+                radial-gradient(ellipse at 15% 10%, rgba(99,102,241,0.12) 0%, transparent 50%),
+                radial-gradient(ellipse at 85% 90%, rgba(236,72,153,0.10) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+        .container { max-width: 950px; margin: 0 auto; }
+        .header { text-align: center; margin-bottom: 50px; }
+        .header h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            background: linear-gradient(135deg, #6366F1, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+        .header .sub { color: var(--muted); font-size: 1.1rem; }
+        .header .sub2 { color: var(--muted); font-size: 0.9rem; margin-top: 5px; }
+
+        .legend {
+            display: flex; gap: 20px; justify-content: center;
+            margin-bottom: 40px; flex-wrap: wrap;
+        }
+        .legend-item {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 0.85rem; color: var(--muted);
+        }
+        .legend-dot {
+            width: 12px; height: 12px; border-radius: 50%;
+        }
+        .dot-red { background: var(--red); box-shadow: 0 0 8px var(--red); }
+        .dot-amber { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+        .dot-green { background: var(--green); box-shadow: 0 0 8px var(--green); }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px 30px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+            transition: transform 0.25s, border-color 0.25s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(99,102,241,0.3);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .badge-red { background: rgba(239,68,68,0.12); color: var(--red); border: 1px solid rgba(239,68,68,0.4); }
+        .badge-amber { background: rgba(245,158,11,0.12); color: var(--amber); border: 1px solid rgba(245,158,11,0.4); }
+        .badge-green { background: rgba(16,185,129,0.12); color: var(--green); border: 1px solid rgba(16,185,129,0.4); }
+
+        .card h2 {
+            font-size: 1.25rem;
+            color: #fff;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .marks-tag {
+            background: rgba(255,255,255,0.08);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: var(--muted);
+            font-weight: 400;
+        }
+        .card p { color: var(--muted); margin-bottom: 10px; font-size: 0.95rem; }
+        .card ul { color: var(--muted); padding-left: 18px; font-size: 0.95rem; }
+        .card li { margin-bottom: 6px; }
+        strong { color: #fff; }
+        em { color: #a5b4fc; font-style: normal; }
+
+        .year-tags { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+        .year-tag {
+            font-size: 0.7rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+        .tag-2023 { background: rgba(99,102,241,0.15); color: #818cf8; border: 1px solid rgba(99,102,241,0.3); }
+        .tag-2024 { background: rgba(236,72,153,0.15); color: #f472b6; border: 1px solid rgba(236,72,153,0.3); }
+
+        .divider {
+            border: none;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            margin: 40px 0 30px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 25px;
+            padding-left: 15px;
+            border-left: 3px solid var(--accent1);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>System Analysis &amp; Design (CSC 315)</h1>
+        <p class="sub">Pre-Board Priority Analysis &mdash; 2023 vs 2024</p>
+        <p class="sub2">Questions ranked by exam importance based on repetition across both years</p>
+    </div>
+
+    <div class="legend">
+        <div class="legend-item"><div class="legend-dot dot-red"></div> Guaranteed (Exact Repeat)</div>
+        <div class="legend-item"><div class="legend-dot dot-amber"></div> High Priority (Core Theme)</div>
+        <div class="legend-item"><div class="legend-dot dot-green"></div> Medium Priority (Appeared Once)</div>
+    </div>
+
+    <!-- ============================== -->
+    <h3 class="section-title">🚨 Guaranteed Questions (Appeared in BOTH Years — Nearly Identical)</h3>
+    <!-- ============================== -->
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>1. Data Flow Diagrams (Level 0, 1, 2, 3) <span class="marks-tag">10 Marks</span></h2>
+        <p><strong>Both years asked:</strong> Create a Level 0, 1, 2 and 3 DFD for a given scenario. Only the scenario changes.</p>
+        <ul>
+            <li>2023 → Online Ordering System (customers, warehouse, shipping, carriers)</li>
+            <li>2024 → Student Enrollment System (students, professors, registration office)</li>
+        </ul>
+        <p><strong>What to learn:</strong> The <em>method</em> of drawing DFDs is the same regardless of scenario. Master the technique: identify external entities, processes, data stores, and data flows. Then expand each process level by level.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group A #1</span><span class="year-tag tag-2024">2024 Group A #1</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>2. Software Maintenance Types &amp; Costs <span class="marks-tag">10 Marks</span></h2>
+        <p><strong>LITERALLY the same question both years!</strong> "How does a software development team manage the lifecycle of a software project, considering the various types of maintenance required and their associated costs?"</p>
+        <p><strong>What to learn:</strong> 4 types of maintenance (Corrective, Adaptive, Perfective, Preventive) + their cost distribution.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group A #3</span><span class="year-tag tag-2024">2024 Group A #3</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>3. Database Normalization &amp; 3NF <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>Exact same question both years:</strong> "Write the need of database Normalization. Discuss 3NF with an example."</p>
+        <p><strong>What to learn:</strong> Why normalization? (remove redundancy, anomalies). 1NF → 2NF → 3NF rules with a table example.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #1</span><span class="year-tag tag-2024">2024 Group B #1</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>4. Net Present Value (NPV) Calculation <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>IDENTICAL numbers both years!</strong> Benefits $85,000/yr, one-time costs $75,000, recurring $35,000/yr, discount rate 12%, 5-year horizon.</p>
+        <p><strong>What to learn:</strong> The NPV formula and year-by-year calculation table. This is a <em>free 5 marks</em> if you memorize the method.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #4</span><span class="year-tag tag-2024">2024 Group B #2</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>5. Decision Table &amp; Decision Tree <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>Both years asked:</strong> Convert a business narrative into a Decision Table and Decision Tree. Only the scenario changes.</p>
+        <ul>
+            <li>2023 → Payroll system (salaried vs hourly, hours &lt; 40, = 40, &gt; 40)</li>
+            <li>2024 → Loan approval (credit score, income, employment status)</li>
+        </ul>
+        <p><strong>What to learn:</strong> The technique: identify conditions, actions, and all possible combinations.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #8</span><span class="year-tag tag-2024">2024 Group B #6</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-red">Guaranteed — Exact Repeat</span>
+        <h2>6. Formatting Forms &amp; Reports <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>Both years asked:</strong> "Explain the general formatting guidelines for forms and reports."</p>
+        <p><strong>What to learn:</strong> Guidelines for titles, headings, column widths, fonts, color usage, alignment, and output types.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #6</span><span class="year-tag tag-2024">2024 Group B #9</span></div>
+    </div>
+
+    <!-- ============================== -->
+    <hr class="divider">
+    <h3 class="section-title">🔥 High Priority (Core Theme Both Years)</h3>
+    <!-- ============================== -->
+
+    <div class="card">
+        <span class="badge badge-amber">High Priority — Core Theme</span>
+        <h2>7. UML Diagrams (Use Case, Class, Sequence) <span class="marks-tag">10 Marks</span></h2>
+        <p><strong>Both years:</strong> Given a scenario, draw Use Case Diagram, Class Diagram, and Sequence Diagram.</p>
+        <ul>
+            <li>2023 → Also asked to "Compare OO analysis with Structured analysis"</li>
+            <li>2024 → Library management system scenario</li>
+        </ul>
+        <p><strong>What to learn:</strong> How to identify actors/use-cases, classes/attributes/methods, and object interactions over time.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group A #2</span><span class="year-tag tag-2024">2024 Group A #2</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-amber">High Priority — Core Theme</span>
+        <h2>8. Cost-Benefit Analysis <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>Both years:</strong> What is cost-benefit analysis? How to determine overall system cost? Different CBA techniques?</p>
+        <p><strong>What to learn:</strong> One-time vs recurring costs, tangible vs intangible benefits, techniques (NPV, ROI, Break-Even Point).</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #2 (implied)</span><span class="year-tag tag-2024">2024 Group B #2, #4</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-amber">High Priority — Core Theme</span>
+        <h2>9. System Maintenance Categories <span class="marks-tag">5 Marks</span></h2>
+        <p><strong>Both years asked about maintenance</strong> — once as 10-mark Group A and once as a shorter Group B question.</p>
+        <p><strong>What to learn:</strong> 4 types: Corrective (fix bugs), Adaptive (new environment), Perfective (improve features), Preventive (future-proof).</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #5</span><span class="year-tag tag-2024">2024 Group A #3</span></div>
+    </div>
+
+    <!-- ============================== -->
+    <hr class="divider">
+    <h3 class="section-title">🟢 Medium Priority (Appeared Once — Still Important)</h3>
+    <!-- ============================== -->
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2023 Only</span>
+        <h2>10. GANTT Charts &amp; Network Diagrams <span class="marks-tag">5 Marks</span></h2>
+        <p>Methods to illustrate project plans. GANTT = bar chart showing task timelines. Network Diagram = shows task dependencies.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #3</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2023 Only</span>
+        <h2>11. Forward, Reverse &amp; Round-Trip Engineering <span class="marks-tag">5 Marks</span></h2>
+        <p>Forward = design → code. Reverse = code → design. Round-trip = keeping both in sync automatically.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #7</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2023 Only</span>
+        <h2>12. CPM (Critical Path Method) <span class="marks-tag">5 Marks</span></h2>
+        <p>Significance of CPM in optimizing project schedules and mitigating potential delays.</p>
+        <div class="year-tags"><span class="year-tag tag-2023">2023 Group B #9</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2024 Only</span>
+        <h2>13. Feasibility Analysis <span class="marks-tag">5 Marks</span></h2>
+        <p>How feasibility analysis helps determine if a proposed system is viable. Types: Technical, Economic, Operational, Schedule.</p>
+        <div class="year-tags"><span class="year-tag tag-2024">2024 Group B #3</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2024 Only</span>
+        <h2>14. ER Diagram to Relational Tables <span class="marks-tag">5 Marks</span></h2>
+        <p>Steps to transform entities, attributes, and relationships from an ER diagram into relational database tables.</p>
+        <div class="year-tags"><span class="year-tag tag-2024">2024 Group B #5</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2024 Only</span>
+        <h2>15. Test Cases &amp; Test Data <span class="marks-tag">5 Marks</span></h2>
+        <p>Writing test scenarios with test data for features like Add to Cart, Remove from Cart, Checkout, etc.</p>
+        <div class="year-tags"><span class="year-tag tag-2024">2024 Group B #7</span></div>
+    </div>
+
+    <div class="card">
+        <span class="badge badge-green">Medium — 2024 Only</span>
+        <h2>16. Types of Documentation <span class="marks-tag">5 Marks</span></h2>
+        <p>Purpose and importance of each documentation type (User Manual, System Manual, Technical Docs, etc.).</p>
+        <div class="year-tags"><span class="year-tag tag-2024">2024 Group B #8</span></div>
+    </div>
+
+</div>
+</body>
+</html>

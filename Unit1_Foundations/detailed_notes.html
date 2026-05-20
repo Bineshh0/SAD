@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 1 — Foundations | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#ff6b6b;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+h3{color:#ff8e8e;font-size:1.05rem;margin:20px 0 8px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#ff8888}
+.diagram{background:#0f0f1a;border:1px solid #4d96ff40;border-radius:10px;padding:16px;margin:14px 0;text-align:center;font-size:.85rem;color:#88aaff;font-family:monospace}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🏗️ Unit 1: Foundations for Systems Development</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 10 Teaching Hours</p>
+
+<!-- 1.1 THE SYSTEMS DEVELOPMENT ENVIRONMENT -->
+<h2>1.1 The Systems Development Environment</h2>
+
+<div class="def">
+<strong>System Analysis and Design (SAD)</strong> is the complex organizational process whereby computer-based information systems are developed and maintained. It is a step-by-step process for developing high-quality Information Systems (IS).
+</div>
+
+<h3>1.1.1 A Modern Approach to SAD</h3>
+<p>Modern SAD emphasizes the integration of data and processes rather than treating them independently. It also involves the active participation of users and management throughout the process. The shift has moved from purely technical coding to focusing heavily on business analysis, requirements gathering, and strategic alignment.</p>
+
+<h3>1.1.2 Systems Development Life Cycle (SDLC)</h3>
+<p>The SDLC is the traditional methodology used to develop, maintain, and replace information systems. It features a sequence of interrelated phases.</p>
+
+<div class="diagram">
+<strong>Phases of the SDLC</strong><br><br>
+[Planning] ➡️ [Analysis] ➡️ [Design] ➡️ [Implementation] ➡️ [Maintenance]
+</div>
+
+<ol>
+<li><strong>Planning:</strong> Identifying the need for a new system. Includes project initiation (defining the scope/business value) and project planning (structuring the project work).</li>
+<li><strong>Analysis:</strong> Studying the current procedures and information systems used to perform tasks. Key task: gathering requirements (what the system must do).</li>
+<li><strong>Design:</strong> Creating the system's architecture. Includes Logical Design (business rules, ERDs, DFDs independent of specific hardware) and Physical Design (database schemas, specific programming languages, hardware).</li>
+<li><strong>Implementation:</strong> The system is coded, tested, installed, and supported. Includes writing code, performing unit/integration testing, and user training.</li>
+<li><strong>Maintenance:</strong> System is systematically repaired to correct errors or improved to meet new requirements. Usually the longest and most expensive phase.</li>
+</ol>
+
+<h3>1.1.3 The Heart of SDLC: Traditional Waterfall</h3>
+<p>The traditional Waterfall SDLC is a linear, sequential approach where you must completely finish one phase before passing the results to the next. It assumes requirements are completely understood at the beginning.</p>
+<ul>
+<li><strong>Strengths:</strong> Highly structured, easy to manage, clear milestones, works well for small projects with well-understood requirements.</li>
+<li><strong>Weaknesses:</strong> Too rigid, finding errors late (during testing) is very expensive, users don't see the working product until the very end.</li>
+</ul>
+
+<h3>1.1.4 CASE Tools</h3>
+<div class="def">
+<strong>Computer-Aided Software Engineering (CASE) tools</strong> are software programs that automate or support the drawing and analysis of system models and provide for the translation of system models into application programs. Examples: Oracle Designer, Rational Rose.
+</div>
+<p><strong>Components of CASE tools:</strong></p>
+<ul>
+<li><strong>Diagramming Tools:</strong> Allow representing systems geographically (DFDs, ERDs, UML diagrams).</li>
+<li><strong>Computer Display and Report Generators:</strong> Help prototype how systems will look and feel to the user.</li>
+<li><strong>Analysis Tools:</strong> Automatically check for incomplete, inconsistent, or incorrect specifications in models.</li>
+<li><strong>Repository:</strong> A centralized database containing all system documentation (data dictionary).</li>
+<li><strong>Code Generators:</strong> Automatically generate programming code from the design models.</li>
+</ul>
+
+<!-- 1.2 OTHER APPROACHES -->
+<h2>1.2 Other Approaches to System Development</h2>
+
+<h3>1.2.1 Prototyping</h3>
+<p>An iterative process of systems development in which requirements are converted to a working system that is continually revised through close collaboration between an analyst and users.</p>
+<ul>
+<li>Build a rough, working model quickly.</li>
+<li>Users interact with it and provide feedback.</li>
+<li>Refine the prototype until it meets the user's needs.</li>
+<li><strong>Advantage:</strong> Users are highly involved; reduces risk of building the wrong system.</li>
+</ul>
+
+<h3>1.2.2 Spiral Model</h3>
+<p>A risk-driven process model generator that guides multi-stakeholder concurrent engineering of software intensive systems. Evaluates risk iterations.</p>
+<div class="diagram">
+<strong>Spiral Phases:</strong><br>
+Determine Objectives ➡️ Identify & Resolve Risks ➡️ Development & Test ➡️ Plan next iteration
+</div>
+
+<h3>1.2.3 Rapid Application Development (RAD)</h3>
+<p>A methodology structured to respond to the need to deliver systems very fast. Uses an iterative approach prioritizing rapid prototyping and quick feedback over strict planning.</p>
+<ul>
+<li>Involves heavy user participation, prototyping, and integrated CASE tools.</li>
+<li><strong>Phases:</strong> Requirements Planning, User Design, Construction, Cutover.</li>
+</ul>
+
+<h3>1.2.4 Agile Development</h3>
+<p>A family of software development methodologies emphasizing iteration, team collaboration, and adaptability. Example: Scrum, eXtreme Programming (XP).</p>
+<ul>
+<li>Core principles: Focus on adaptive rather than predictive methodologies; focus on people rather than roles.</li>
+<li>Sprints: Short development cycles (1-4 weeks) that produce working software.</li>
+<li><strong>Advantage:</strong> Highly adaptable to changing requirements.</li>
+</ul>
+
+<!-- 1.3 MANAGING IS PROJECTS -->
+<h2>1.3 Managing the Information Systems Project</h2>
+
+<div class="def">
+<strong>Project Management</strong> is a controlled process of initiating, planning, executing, and closing down a project. A Project Manager ensures the project meets customer expectations, is delivered on time, and stays within budget.
+</div>
+
+<h3>1.3.1 Phases of Project Management</h3>
+<ol>
+<li><strong>Project Initiation:</strong> Assessing size, scope, and complexity. Establishing the project initiation team and developing the Project Charter.</li>
+<li><strong>Project Planning:</strong> Defining clear, discrete activities and the work needed to complete them. Creating a Work Breakdown Structure (WBS), estimating resources, creating schedules.</li>
+<li><strong>Project Execution:</strong> Putting the baseline project plan into action. Monitoring project progress against the baseline. Coordinating changes and resolving issues.</li>
+<li><strong>Project Closedown:</strong> Bringing the project to an end. Evaluating project success. Conducting post-project reviews and releasing project resources.</li>
+</ol>
+
+<h3>1.3.2 Representing and Scheduling Project Plans</h3>
+<p>Two major tools used globally to visualize project schedules:</p>
+<ul>
+<li><strong>Gantt Chart:</strong> A horizontal bar chart showing project tasks against a calendar representation. It visually shows task durations and overlaps but doesn't clearly show dependencies.</li>
+<li><strong>Network Diagram (PERT/CPM):</strong> A graphical depiction of project tasks and their interrelationships (dependencies). Shows the "Critical Path" – the sequence of dependent tasks that determines the shortest time to complete the project.</li>
+</ul>
+
+<h3>1.3.3 Using Project Management Software</h3>
+<p>Software like Microsoft Project, Jira, or Trello helps automate the tedious tasks of project management.</p>
+<ul>
+<li>Automatically recalculates timelines when one task is delayed.</li>
+<li>Tracks resource allocation (who is working on what to avoid overallocation).</li>
+<li>Generates real-time Gantt charts, network diagrams, and cost reports.</li>
+</ul>
+
+<footer>
+Unit 1 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 2 — Planning | Important Questions</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem;background:linear-gradient(135deg,#ff6b6b,#ff8e8e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.82rem;margin-bottom:25px}
+h2{color:#ff6b6b;font-size:1.15rem;margin:24px 0 12px;padding:10px 16px;background:#ff6b6b10;border-left:4px solid #ff6b6b;border-radius:0 8px 8px 0}
+p{margin-bottom:10px;font-size:.9rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.9rem}
+li{margin-bottom:5px}
+.q{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:14px 0}
+.q .tag{display:inline-block;background:#ff6b6b20;color:#ff8888;padding:2px 10px;border-radius:12px;font-size:.72rem;font-weight:600;margin-bottom:8px}
+.q strong{color:#ff8888}
+.ans{background:#0a0f0a;border:1px solid #6bcb7720;border-radius:8px;padding:12px 16px;margin:8px 0;font-size:.88rem}
+.ans strong{color:#6bcb77}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:8px;border:1px solid #1e1e30;text-align:center}
+th{background:#1a1a2e;color:#ff8888;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+.formula{background:#0a151e;border:1px solid #0891b240;border-radius:8px;padding:12px 16px;margin:10px 0;font-family:monospace;font-size:.86rem;color:#67e8f9;line-height:1.7}
+footer{text-align:center;padding:20px;color:#444;font-size:.78rem;margin-top:20px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html" class="active">Important Questions</a>
+</div>
+<h1>📝 Unit 2: Planning — Important Questions</h1>
+<p class="sub">Predicted Questions with Model Answers | Based on TU Model Questions</p>
+
+<!-- Q1 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 10 MARKS</span><br>
+<strong>Q1: Assuming monetary benefits of an information system at $85,000 per year, one-time costs of $75,000, recurring costs of $35,000 per year, a discount rate of 12 percent, and a five-year time horizon, calculate the net present value (NPV) of these costs and benefits. Also calculate the overall return on investment (ROI) of the project and then present a break-even analysis. At what point does breakeven occur? (10 marks)</strong>
+</div>
+<div class="ans">
+<strong>Step 1: Given Data</strong><br>
+<ul>
+<li>Benefits = $85,000 per year</li>
+<li>One-time costs (Year 0) = $75,000</li>
+<li>Recurring costs = $35,000 per year</li>
+<li>Discount Rate (r) = 12% = 0.12</li>
+<li>Time horizon (n) = 5 years</li>
+</ul>
+<em>Note: The discount factor formula is 1 / (1 + r)^t</em>
+
+<strong>Step 2: Calculate Present Value (PV) of Net Cash Flows</strong><br>
+Net Cash Flow (Benefits - Recurring Costs) each year = $85,000 - $35,000 = $50,000.
+<table>
+<tr>
+  <th>Year (t)</th>
+  <th>Net Cash Flow</th>
+  <th>PV Factor (1/1.12^t)</th>
+  <th>Present Value (PV)</th>
+  <th>Cumulative PV</th>
+</tr>
+<tr><td>1</td><td>$50,000</td><td>0.8929</td><td>$44,645</td><td>$44,645</td></tr>
+<tr><td>2</td><td>$50,000</td><td>0.7972</td><td>$39,860</td><td>$84,505</td></tr>
+<tr><td>3</td><td>$50,000</td><td>0.7118</td><td>$35,590</td><td>$120,095</td></tr>
+<tr><td>4</td><td>$50,000</td><td>0.6355</td><td>$31,775</td><td>$151,870</td></tr>
+<tr><td>5</td><td>$50,000</td><td>0.5674</td><td>$28,370</td><td>$180,240</td></tr>
+</table>
+
+<strong>Step 3: Calculate Net Present Value (NPV)</strong><br>
+NPV = (Total PV of Net Cash Flows) - (One-time Initial Cost)<br>
+NPV = $180,240 - $75,000 = <strong>$105,240</strong>
+
+<strong>Step 4: Calculate Return on Investment (ROI)</strong><br>
+Total PV of Benefits over 5 years:<br>
+Each year benefit = $85,000. PV factors sum (0.8929 + 0.7972 + 0.7118 + 0.6355 + 0.5674) = 3.6048<br>
+Total PV of Benefits = $85,000 * 3.6048 = $306,408<br><br>
+Total PV of Costs = (One-time cost) + (Total PV of Recurring Costs)<br>
+Total PV of Recurring Costs = $35,000 * 3.6048 = $126,168<br>
+Total PV of Costs = $75,000 + $126,168 = $201,168<br>
+<div class="formula">
+ROI = (Total PV of Benefits - Total PV of Costs) / Total PV of Costs<br>
+ROI = ($306,408 - $201,168) / $201,168 = 105,240 / 201,168 = 0.5231<br>
+<strong>ROI = 52.31%</strong>
+</div>
+
+<strong>Step 5: Break-Even Analysis</strong><br>
+Break-even occurs when Cumulative PV of Net Cash Flows equals the initial One-time Cost ($75,000).<br>
+Looking at the table above in Step 2:<br>
+At Year 1, Cumulative PV = $44,645 (Not yet reached $75,000).<br>
+At Year 2, Cumulative PV = $84,505 (Exceeds $75,000).<br><br>
+Break-even happens during Year 2. To find the exact fraction of the year:<br>
+Amount needed at start of Year 2 = $75,000 - $44,645 = $30,355.<br>
+Cash flow during Year 2 = $39,860.<br>
+Fraction of Year 2 = 30,355 / 39,860 ≈ 0.76 years.<br>
+<strong>Break-even Point = 1 year and 0.76 years (approx 1.76 years or 1 year and 9 months).</strong>
+</div>
+
+<!-- Q2 -->
+<div class="q">
+<span class="tag">⭐ MODEL QUESTION — 5 MARKS</span><br>
+<strong>Q2: Explain the process of identifying and selecting information system development project in brief. (5 marks)</strong>
+</div>
+<div class="ans">
+<strong>Answer:</strong><br>
+The process of identifying and selecting IS development projects is the crucial first step where organizations decide which systems to build based on their strategic priorities. It involves three primary steps:
+
+<ol>
+<li><strong>Identifying Potential Development Projects:</strong>
+  <ul>
+  <li>Ideas can come from a <strong>top-down</strong> approach (senior management or steering committee driven by strategic corporate goals, like moving to the cloud).</li>
+  <li>Ideas can also come from a <strong>bottom-up</strong> approach (business unit managers or users requesting systems to solve specific operational inefficiencies).</li>
+  </ul>
+</li>
+<li><strong>Classifying and Ranking IS Development Projects:</strong> Once potential projects are proposed, they must be rigorously evaluated. A steering committee or IS manager assesses the projects based on various criteria, such as value chain analysis, strategic alignment, resource availability, risk level, and potential Return on Investment (ROI).</li>
+<li><strong>Selecting IS Development Projects:</strong> This is a formal decision-making process. Projects are either accepted, rejected, or placed in a holding queue for the future. The approved projects are formally funded, resources are committed, and they move into the Project Initiation and Planning phase where the Project Charter is drafted.</li>
+</ol>
+This systematic selection ensures an organization doesn't waste money and manpower on systems that don't support its long-term corporate goals.
+</div>
+
+<footer>
+Unit 2 Important Questions — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,800 @@
+Click to edit Master title style
+1
+ER. RAJAN KARMACHARYA
+DEPARTMENT OF COMPUTER SCIENCE 
+ST. XAVIER’S COLLEGE
+MAITIGHAR, KATHMANDU
+UNIT 5 :
+IMPLEMENTATION 
+AND MAINTENANCE
+SYSTEMS ANALYSIS AND DESIGN
+B.SC.CSIT 5TH SEM
+Click to edit Master title style
+2
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Unit 5.1 
+System Implementation
+
+I n t r o d u c t i o n ,
+
+S y s t e m  I m p l e m e n t a t i o n  ( C o d i n g ,  T e s t i n g  a n d  I n s t a l l a t i o n  P r o c e s s ,  
+D e l i v e r a b l e s  a n d  O u t c o m e s  f r o m  C o d i n g ,  T e s t i n g ,  I n s t a l l a t i o n ,  
+D o c u m e n t i n g ,  a n d  T r a i n i n g  a n d  S u p p o r t i n g  U s e r s ) ,  
+
+S o f t w a r e  A p p l i c a t i o n  T e s t i n g  ( D i f f e r e n t  T y p e s  o f  T e s t i n g ,  t h e  T e s t i n g  
+P r o c e s s ) ,  
+
+I n s t a l l a t i o n ( I n s t a l l a t i o n  a n d  i t s  T y p e s ) ,
+
+D o c u m e n t i n g  t h e  S y s t e m ,  
+
+T r a i n i n g  a n d  S u p p o r t i n g  U s e r s ,
+
+O r g a n i z a t i o n a l  I s s u e s  i n  S y s t e m s  I m p l e m e n t a t i o n
+2
+Click to edit Master title style
+3
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Introduction
+3
+
+After maintenance, the implementation phase of the systems development life cycle (SDLC) is
+the most expensive and time-consuming phase of the entire life cycle.
+
+Implementation is expensive because so many people are involved in the process; it is time
+consuming because of all the work that has to be completed.
+
+Implementing a new information system into an organizational context is not a mechanical
+process. The organizational context has been shaped and reshaped by the people who work
+in the organization. The work habits, beliefs, interrelationships, and personal goals of an
+organization’s members all affect the implementation process.
+
+During implementation, you must be attuned to key aspects of the organizational context,
+such as history, politics, and environmental demands—aspects that can contribute to
+implementation failure if ignored.
+Click to edit Master title style
+4
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+System Implementation
+4
+System implementation is made up of 
+many activities. The six major activities  
+concerned are coding, testing, installation, 
+documentation, training, and support. The 
+purpose of these steps is to convert the 
+physical system specifications into 
+working and reliable software and 
+hardware, document the work that has 
+been done, and provide help for current 
+and future users and caretakers of the 
+system.
+Click to edit Master title style
+5
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Coding, Testing, and Installation Process
+5
+
+Coding, as we mentioned before, is the process whereby the physical design specifications 
+created by the analysis team are turned into working computer code by the programming team.
+
+Regardless of the development methodology followed, once coding has begun, the testing 
+process can begin and proceed in parallel. As each program module is produced, it can be 
+tested individually, then as part of a larger program, and then as part of a larger system.
+
+Although testing is done during implementation, you must begin planning for testing earlier in the 
+project. Planning involves determining what needs to be tested and collecting test data.
+
+Installation is the process during which the current system is replaced by the new system. This 
+includes conversion of existing data, software, documentation, and work procedures to those 
+consistent with the new system. Users must give up the old ways of doing their jobs, whether 
+manual or automated, and adjust to accomplishing the same tasks with the new system.
+Click to edit Master title style
+6
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Deliverables and outcomes from Coding, testing, and 
+Installation
+6
+
+Clear, complete documentation for all individual modules and programs is crucial to the 
+system’s continued smooth operation.
+
+The results of program and system testing  are important deliverables from the testing process 
+because they document the tests as well as the test results.
+
+User guides provide information on how to use the new system, and the training plan is a 
+strategy for training users so that they can quickly learn the new system.(plan finalized during 
+the early stage of implementation).
+
+Installation includes installing the system (hardware and software) at central and user sites. The 
+installation plan answers such questions as when the new system will be installed, which 
+installation strategies will be used, who will be involved, what resources are required, which data 
+will be converted and cleansed, and how long the installation process will take.
+Click to edit Master title style
+7
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Deliverables and outcomes from Coding, testing, and 
+Installation
+7
+Click to edit Master title style
+8
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+The Processes of Documenting the System, Training Users, 
+and Supporting Users
+8
+
+Documentation receives formal attention during the implementation phase because the end of 
+implementation largely marks the end of the analysis team’s involvement in systems 
+development.
+
+Team gets ready foe new projects thus need to prepare documents that reveal all of the 
+important information you have accumulated about this system during its development and 
+implementation.
+
+Two audiences for final documentation: the information system personnel who will maintain the 
+system throughout its productive life  and the people who will use the system as part of their 
+lives.
+
+The analysis team in a large organization can get help in preparing documentation from 
+specialized staff in the information systems department.
+Click to edit Master title style
+9
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+The Processes of Documenting the System, Training Users, 
+and Supporting Users
+9
+
+Larger organizations also tend to provide training and support to computer users throughout the 
+organization. 
+
+Analysts are mostly uninvolved with general training and support, but they do work with 
+corporate trainers to provide training and support tailored to particular  computer applications 
+they have helped to develop.
+
+Centralized information system training facilities tend to have specialized staff who can help 
+with training and support issues.
+
+In smaller organizations that cannot afford to have well staffed centralized training and support 
+facilities, fellow users are the best source of training and support that users have, whether the 
+software is customized or off the shelf.
+Click to edit Master title style
+10
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Deliverables and outcomes from Documenting the System, 
+training Users, and Supporting Users
+10
+
+At the very least, the development team must prepare user documentation.
+
+For most modern information systems, documentation includes any online help designed as 
+part of the system interface. The development team should think through the user training 
+process: Who should be trained? How much training is adequate for each training audience? 
+What do different types of users need to learn during training? The training plan should be 
+supplemented by actual training modules, or at least outlines of such modules, that at a 
+minimum address the three questions stated previously.
+
+The development team should also deliver a user support plan that addresses issues such as 
+how users will be able to find help once the information system has become integrated into the 
+organization. The development team should consider a multitude of support mechanisms and 
+modes of delivery.
+Click to edit Master title style
+11
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Deliverables and outcomes from Documenting the System, 
+training Users, and Supporting Users
+11
+Click to edit Master title style
+12
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Software Application Testing
+12
+
+Software testing begins early in the SDLC, even though many of the actual testing activities are 
+carried out during implementation.
+
+During analysis, a master test plan is developed. During design,  a unit test plan, an integration 
+test plan, and a system test plan is developed.
+
+During implementation, these various plans are put into effect and the actual testing is 
+performed.
+Click to edit Master title style
+13
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Software Application Testing
+13
+
+The purpose of these written test plans is to improve communication among all the people 
+involved in testing the application software. The plan specifies what each person’s role will be 
+during testing. The test plans also serve as checklists you can use to determine whether the 
+master test plan has been completed. 
+
+The master test plan is not just a single document, but a collection of documents. Each of the 
+component documents represents a complete test plan for one part of the system or for a 
+particular type of test.
+Click to edit Master title style
+14
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Table of Contents for a Mater Test Plan
+14
+Click to edit Master title style
+15
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Different Types of Testing
+15
+Click to edit Master title style
+16
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Inspection
+16
+
+A testing technique in which participants examine program code for predictable language-
+specific errors.
+Click to edit Master title style
+17
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Walkthroughs (what the code does is an important question)
+17
+
+Guidelines for conducting a Code Walkthrough
+1. Have the review meeting chaired by the project manager or chief programmer, who is also 
+responsible for scheduling the meeting, reserving a room, setting the agenda, inviting participants 
+and so on.
+2. The programmer presents his or her work to the reviewers. Discussion should be general 
+during the presentation.
+3. Following the general discussion, the programmer walk through the code in detail, focusing on 
+the logic of the code rather than on specific test cases.
+4. Reviewers ask to walk through specific test cases
+5. The chair resolves disagreements if the review team cannot reach agreement among 
+themselves and assigns duties, usually to the programmer, for making specific
+Click to edit Master title style
+18
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Desk Checking
+18
+
+Program code is sequentially executed manually by the reviewer.
+Click to edit Master title style
+19
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Syntax Testing
+19
+
+Syntax checking is typically done by a compiler.
+
+Errors in syntax are uncovered but the code is not executed.
+Click to edit Master title style
+20
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Unit Testing
+20
+
+Unit testing refers to tests that verify the functionality of a specific section of code, usually at 
+the function level. In an object-oriented environment, this is usually at the class level, and the 
+minimal unit tests include the constructors and destructors.
+
+These type of tests are usually written by developers as they work on code (white-box style), to 
+ensure that the specific function is working as expected. One function might have multiple 
+tests, to catch corner cases or other branches in the code. Unit testing alone cannot verify the 
+functionality of a piece of software, but rather is used to assure that the building blocks the 
+software uses work independently of each other. Unit testing is also called Component 
+Testing.
+Click to edit Master title style
+21
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Integration Testing
+21
+
+Integration testing is any type of software testing that seeks to verify the interfaces between 
+components against a software design.
+
+Integration testing works to expose defects in the interfaces and interaction between 
+integrated components (modules). Progressively larger groups of tested software 
+components corresponding to elements of the architectural design are integrated and tested 
+until the software works as a system.
+Click to edit Master title style
+22
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+System Testing
+22
+
+System testing tests a completely integrated system to verify that it meets its requirements. It 
+is the bringing together of all of the programs that a system comprises for testing purposes. 
+Programs are typically integrated in a top-down incremental fashion.
+Click to edit Master title style
+23
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Stub Testing
+23
+
+A technique used in testing modules, especially where modules are written and tested in a top-
+down fashion, where a few lines of code are used to substitute for subordinate modules.
+Click to edit Master title style
+24
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Automated Testing
+24
+
+Automated software testing tools can improve the quality of software testing and reduce the 
+time for software testing by almost 80% by providing the following functions
+1. Allow the creation of recorded “scripts” of data entry, menu selection and mouse clicks, and 
+input data, which can be replayed in exact sequence for each test run as the software evolves.
+2. Allows the comparison of test results from one test run with those from prior test cases to 
+identify errors or to highlight the results of new features.
+3. Allows unattended or repeated, scripts playing to simulate high-volume or stress situations.
+Click to edit Master title style
+25
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Acceptance testing by users
+25
+
+is the process whereby actual users test a completed information system, the end result of 
+which is the users’ acceptance of it.
+
+refers to the fact that users typically sign off on the system and accept it once they are 
+satisfied with it.
+
+purpose of this test is for users to determine whether the system meets their requirements.
+
+Common acceptance testing include alpha and beta testing
+Click to edit Master title style
+26
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Alpha testing
+26
+
+Alpha testing is simulated or actual operational testing by potential users/customers or an 
+independent test team at the developers' site. Alpha testing is often employed for off-the-shelf 
+software as a form of internal acceptance testing, before the software goes to beta testing.
+Click to edit Master title style
+27
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+27
+Click to edit Master title style
+28
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Beta Testing
+28
+
+comes after alpha testing where test is performed in real environment with real data. The 
+intent of beta test is to determine whether the software, documentation, technical support and 
+training activities work as intended. Versions of the software, known as beta versions, are 
+released to a limited audience outside of the programming team. The software is released to 
+groups of people so that further testing can ensure the product has few faults or bugs. 
+Sometimes, beta versions are made available to the open public to increase the feedback field 
+to a maximal number of future users.
+Click to edit Master title style
+29
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Installation
+29
+
+Is the process during which the current system is replaced by a new one.
+
+Includes conversion of existing data, software, documentation and work procedures to those 
+consistent with the new system.
+
+Users must give up the old ways of doing their jobs whether manual or automated and adjust 
+to accomplishing the same tasks with the new system
+
+Users will sometimes resist these changes and they must be helped to adjust themselves.
+
+Four different approaches to installation have emerged over the years.
+Click to edit Master title style
+30
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Direct Installation
+30
+
+changing over from old information system to a new one by turning off the old system when 
+the new one is turned on.
+Click to edit Master title style
+31
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Parallel Installation
+31
+
+Running the old information system and the new on at the same time until management 
+decides the old system can be turned off.
+Click to edit Master title style
+32
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Single-location Installation (With Direct Installation At Each 
+Location)
+32
+
+Trying out a new information system at one site and using the experience to decide if and how 
+the new system should be deployed throughout the organization.
+Click to edit Master title style
+33
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Phased Installation
+33
+
+Changing from the old information system to the new one incrementally, starting with one or a 
+few functional components and then gradually extending the installation to cover the whole 
+new system.
+Click to edit Master title style
+34
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Documenting the System
+34
+
+Every systems development project is unique and will generate its own unique documentation. 
+The approach taken by the development team, whether more traditional and plan oriented or 
+more Agile, will also determine the amount and type of documentation that is generated.
+
+We can divide the documentation into two types:
+
+System documentation records detailed information about a system’s design 
+specifications, its internal workings, and its functionality; is intended primarily for 
+maintenance programmers
+
+User documentation is intended primarily for users.
+Click to edit Master title style
+35
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Training and Supporting Users
+35
+
+As the person whom the user holds responsible for the new system, the project team must 
+ensure that high-quality training and support are available.
+Click to edit Master title style
+36
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Training Information Systems Users
+36
+
+The type of training needed will vary by system type and user expertise. 
+
+The list of potential topics from which it can be determined, if training will be useful includes 
+the following:
+
+Use of the system (e.g., how to enter a class registration request)
+
+General computer concepts (e.g., computer files and how to copy them)
+
+Information system concepts (e.g., batch processing)
+
+Organizational concepts (e.g., FIFO inventory accounting)
+
+System management (e.g., how to request changes to a system)
+
+System installation (e.g., how to reconcile current and new systems during phased installation)
+Click to edit Master title style
+37
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Supporting Information System Users
+37
+Automating Support in an attempt to cut the costs of providing support and to
+catch up with the demand for additional support services, vendors have automated
+many of their support offerings. Online support forums provide users access to information
+on new releases, bugs, and tips for more effective usage. Forums are offered
+over the Internet or over company intranets. Voice-response systems allow users to
+navigate option menus that lead to prerecorded messages about usage, problems,
+and workarounds. Organizations have established similar support mechanisms for
+systems developed or purchased by the organization. Internal e-mail and office automation
+can be used to support such capabilities within an organization.
+Click to edit Master title style
+38
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Supporting Information System Users
+38
+Providing Support through a Help Desk:
+
+A help desk is an information systems department function and is staffed by IS personnel. The 
+help desk is the first place users should call when they need assistance with an information 
+system. The help desk staff members either deal with the users’ questions or refer the users to 
+the most appropriate person.
+Click to edit Master title style
+39
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Organizational Issues in System Implementation
+39
+
+Despite the best efforts of the systems development team to design and build a quality 
+system and to manage the change process in the organization, the implementation effort 
+sometimes fails.
+Click to edit Master title style
+40
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Why Implementation Sometime Fails?
+40
+
+Management support and user involvement are important to implementation success, but 
+they may be overrated compared to other factors that are also important. Research has 
+shown that the link between user involvement and implementation success is sometimes 
+weak.
+
+User involvement can help reduce the risk of failure when the system is complex, but user 
+participation in the development process only makes failure more likely when there are 
+financial and time constraints in the development process
+Click to edit Master title style
+41
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Unit 5.2
+Maintaining
+Information Systems
+
+I n t r o d u c t i o n ,  
+
+M a i n t a i n i n g  I n f o r m a t i o n  S y s t e m s ( P r o c e s s ,  
+D e l i v e r a b l e s  a n d  O u t c o m e s ) ,
+
+C o n d u c t i n g  S y s t e m s  M a i n t e n a n c e  ( T y p e s  a n d  C o s t  o f  
+M a i n t e n a n c e ,  M a n a g i n g  M a i n t e n a n c e ,  U s i n g  A u t o m a t e d  
+T o o l s )
+41
+Click to edit Master title style
+42
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Introduction
+42
+Process of returning to the beginning of the SDLC and repeating development steps focusing 
+on system change until the change is implemented.
+For the maintenance, the system development group is responsible for collecting data from 
+system users, data center and network management staffs.
+Once collected, data is analyzed to better understand how it will alter the system and what 
+business benefits and necessities will result from such a change. If the change request is 
+approved, a system change is designed and then implemented.
+Click to edit Master title style
+43
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Process of Maintaining Information System
+43
+Click to edit Master title style
+44
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+44
+a.
+Obtaining Maintaining Request
+Former process where user can submit change requests.
+b.
+Transforming Request into changes
+
+Analysis is conducted to gain an understanding of scope of request
+c.
+Designing Changes
+
+Change request can be transformed into a formal design change
+d.
+Implementing Changes
+
+The design is then implemented in maintenance implementation phase.
+Click to edit Master title style
+45
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+45
+Fig:-System Service Request for purchasing fulfillment system (Pine Valley Furniture)
+Click to edit Master title style
+46
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+46
+Fig:-Maintenance activities parallel those of the SDLC
+Click to edit Master title style
+47
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Conducting System Maintenance
+47
+Changes made to a system to fix or enhance its functionality.
+A significant portion of the expenditures for information systems within organizations does 
+not go to the development of new systems but to the maintenance of existing systems. 
+Click to edit Master title style
+48
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Types of Maintenance
+48
+Corrective Maintenance
+Adaptive Maintenance
+Perfective Maintenance
+Preventive Maintenance
+Click to edit Master title style
+49
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+49
+1.
+Corrective Maintenance 
+- Refers to changes made to repair defects or flaws in the design, coding, or 
+implementation of the system.
+2.
+Adaptive Maintenance
+- Involves making changes to an information system to evolve its functionality to 
+changing business needs or to migrate it to a different operating environment.
+- Adaptive maintenance is generally a small part of an organization’s maintenance 
+effort, but it adds value to the organization.
+Click to edit Master title style
+50
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+50
+3.
+Perfective Maintenance
+- Involves making enhancements to improve processing performance or interface 
+usability or to add desired, but not necessarily required, system features. 
+4.
+Preventive Maintenance
+- Involves changes made to a system to reduce the chance of future system failure. 
+Click to edit Master title style
+51
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Cost of Maintenance
+51
+
+Almost 60 to 80 percent of an organization’s information systems budget is allocated to 
+maintenance activities.
+It is usually cost effective to invest effort when designing and implementing a system to 
+reduce maintenance cost.
+The factors which affect maintainability of a system are
+
+the number of latent defects
+
+the number of customers
+documentation quality
+Maintenance Personnel
+Tools
+Well structured Program
+Click to edit Master title style
+52
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Introduction
+52
+Latent Defects
+The number of unknown errors existing in the system after it is installed
+Number of Customers
+The greater the number of customers, the greater the maintenance costs. Less 
+customer makes training, error reporting, and support simpler.
+Quality of System Documentation
+
+Without quality documentation, maintenance efforts can increase exponentially. 
+Good documentation explains what a system does and why alternatives were not 
+feasible, which saves wasted maintenance efforts. 
+Click to edit Master title style
+53
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+53
+Maintenance Personnel
+Highly skilled programmers are needed because the maintenance programmer is 
+typically not the original programmer and must quickly understand and carefully 
+change the software. 
+Tools
+Tools that can automatically generate new code based on system specification 
+changes can dramatically reduce maintenance time and costs. 
+Well-structured Programs
+Well-designed programs are easier to understand and fix. 
+Click to edit Master title style
+54
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Managing Maintenance
+54
+
+Historically, many organizations had a maintenance group that was separate form the 
+development group.
+One key issue is that many systems professionals don’t want to perform maintenance 
+because they feel that it is more exciting to build something new than change an existing 
+system 
+Should the maintenance group be separate from development group? 
+Click to edit Master title style
+55
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Advantages and Disadvantages of Different Maintenance 
+Organization Structure 
+55
+Click to edit Master title style
+56
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Measuring Maintenance Effectiveness
+56
+The factors that are used to measure the effectiveness are-
+Number of failures 
+Time between each failure 
+Type of failure 
+Click to edit Master title style
+57
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+57
+Measuring the number of and time between failures provide with the basis to calculate a 
+widely used measure of system quality called the mean time between failures (MTBF). 
+MTBF metric shows the average length of time between the identification of one system 
+failure and the next. 
+Over time, the MTBF value must rapidly increase after a few months of use (and corrective 
+maintenance) of the system.
+Click to edit Master title style
+58
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+How the MTBF should change over time
+58
+If the MTBF does not 
+increase rapidly over 
+time, it will be a signal to 
+management that major 
+problems exist within 
+the system that are not 
+being adequately 
+resolved through the 
+maintenance process
+Click to edit Master title style
+59
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Controlling Maintenance Request
+59
+Maintenance requests can be frequent. 
+Must be prioritized based on type and urgency of request. 
+Evaluations are based on feasibility analysis.
+Click to edit Master title style
+60
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+How to prioritize maintenance requests?
+60
+Click to edit Master title style
+61
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+61
+How a maintenance request moves through an organization
+Click to edit Master title style
+62
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Configuration Management
+62
+The process of ensuring that only authorized changes are made to a system.
+Once a system has been implemented and installed, the programming code used to construct 
+the system represents the baseline modules of the system. 
+The baseline modules are the software modules for the most recent version of a system 
+whereby each module has passed the organization’s quality assurance process and 
+documentation standards
+A system librarian controls the checking out and checking in of the baseline modules for a 
+system when a system is being developed or maintained. 
+Click to edit Master title style
+63
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+63
+If maintenance personnel are assigned to make changes to a system, they must first check 
+out a copy of the baseline system modules—no one can directly modify the baseline modules.
+Build routines are the guidelines that list the instructions to construct an executable system 
+from the baseline source code.
+Click to edit Master title style
+64
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Using Automated Tools in Maintenance
+64
+
+Traditional systems development 
+Emphasis on coding and testing. 
+Changes are implemented by coding and testing first. 
+Documentation is done after maintenance is performed. 
+
+Keeping documentation current is often neglected due to time-consuming nature of 
+task.
+Click to edit Master title style
+65
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Introduction
+65
+Development with CASE 
+Emphasis is on design documents. 
+Changes are implemented in design documents. 
+Code is regenerated using code generators. 
+Documentation is updated during maintenance.
+Two special-purpose tools, reverse engineering and reengineering tools, are used to maintain 
+older systems that have incomplete documentation. 
+Click to edit Master title style
+66
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Reverse Engineering
+66
+Automated tools that read program source code as input and create graphical and textual 
+representations of design-level information such as program control structures, data 
+structures, logical flow, and data flow.
+Click to edit Master title style
+67
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+VISUAL STUDIO.NET CAN REVERSE ENGINEER APPLICATIONS 
+INTO VISIO UML DIAGRAMS 
+67
+Click to edit Master title style
+68
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC
+Reengineering
+68
+Automated tools that read program source code as input; perform an analysis of the 
+program’s data and logic; and then automatically, or interactively with a systems analyst, alter 
+an existing system to improve its quality or performance.
+Click to edit Master title style
+69
+Er. Rajan Karmacharya, Dept. Of Computer Science, SXC

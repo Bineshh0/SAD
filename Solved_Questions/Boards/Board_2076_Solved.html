@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Board Question 2076 - Solved</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0a0a1a; color: #d1d5db; line-height: 1.8; padding: 30px; }
+        .wrap { max-width: 900px; margin: auto; }
+        h1 { text-align: center; font-size: 1.8em; padding: 24px; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; border-radius: 16px; margin-bottom: 10px; letter-spacing: -0.5px; }
+        .subtitle { text-align: center; color: #888; margin-bottom: 20px; font-style: italic; }
+        .group-hdr { text-align: center; font-size: 1.4em; color: #f59e0b; margin: 30px 0 10px; padding: 12px; border: 2px solid #f59e0b; border-radius: 12px; background: rgba(245, 158, 11, 0.05); }
+        .q-card { background: #18182f; border: 1px solid #2d2d4a; border-radius: 14px; padding: 22px 26px; margin: 22px 0; transition: border-color .3s; }
+        .q-card:hover { border-color: #ec4899; }
+        .q-num { display: inline-block; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; font-weight: 700; padding: 4px 14px; border-radius: 20px; font-size: .85em; margin-bottom: 4px; }
+        .marks { display: inline-block; background: #8b5cf6; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: .8em; margin-left: 8px; }
+        .q-title { color: #f59e0b; font-size: 1.1em; font-weight: 700; margin: 8px 0 14px; }
+        h4 { color: #ec4899; margin: 16px 0 8px; font-size: 1em; }
+        p { margin: 8px 0; text-align: justify; }
+        b { color: #fbbf24; }
+        em { color: #34d399; font-style: normal; }
+        ul, ol { margin: 8px 0 8px 22px; }
+        li { margin: 4px 0; }
+        .def { background: linear-gradient(135deg, #451a03, #4c1d95); padding: 14px 18px; border-radius: 10px; margin: 10px 0; border-left: 4px solid #ec4899; }
+        .solve { background: #1a1a3e; border: 1px solid #3b3b5e; padding: 14px; border-radius: 10px; margin: 10px 0; overflow-x: auto;}
+        table { width: 100%; border-collapse: collapse; margin: 14px 0; border-radius: 10px; overflow: hidden; }
+        th { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; padding: 10px; font-size: .9em; }
+        td { padding: 8px 10px; border: 1px solid #2d2d4a; background: #1a1a30; font-size: .9em; text-align: center; }
+        tr:nth-child(even) td { background: #1f1f3a; }
+        .diagram { border: 2px dashed #4b5563; padding: 20px; text-align: center; margin: 15px 0; border-radius: 10px; background: #111827; font-family: monospace; color: #6ee7b7; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>🚀 SAD Board Question 2076 — Solved</h1>
+    <p class="subtitle">System Analysis and Design (CSC315)</p>
+
+    <div class="group-hdr">📋 SECTION A — 10 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q1</span><span class="marks">10 marks</span>
+        <div class="q-title">Waterfall Model vs Prototyping Model</div>
+        
+        <h4>A. Waterfall Model</h4>
+        <p>The Waterfall Model is a traditional, linear, sequential design approach where progress is seen as flowing steadily downwards (like a waterfall) through the phases of conception, initiation, analysis, design, construction, testing, and deployment. You cannot proceed to the next phase until the previous phase is 100% complete and documented.</p>
+
+        <h4>B. Prototyping Model</h4>
+        <p>Instead of freezing requirements upfront, a working prototype is built rapidly and shown to users. Feedback is collected, and the prototype is continuously refined. It solves the issue of users not knowing what they want until they see it.</p>
+        
+        <h4>C. Merits and Demerits of Prototyping</h4>
+        <table>
+            <tr><th>Merits</th><th>Demerits</th></tr>
+            <tr><td>Highly accurate requirement gathering.</td><td>Can lead to "scope creep" with endless revisions.</td></tr>
+            <tr><td>Users see tangible progress early.</td><td>Prototype code might be sloppy and used as production.</td></tr>
+            <tr><td>Reduces the risk of total project failure.</td><td>Requires significant time commitment from end-users.</td></tr>
+        </table>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q2</span><span class="marks">10 marks</span>
+        <div class="q-title">Feasibility and Economic Feasibility</div>
+
+        <h4>A. Define Feasibility</h4>
+        <p>Feasibility is a formal study conducted during the Planning phase to determine if a project is worth the organization's time, money, and resources to pursue.</p>
+
+        <h4>B. Categories of Feasibility</h4>
+        <ul>
+            <li><b>Economic Feasibility:</b> Do the financial benefits outweigh the costs?</li>
+            <li><b>Technical Feasibility:</b> Do we have the technology and technical expertise to build it?</li>
+            <li><b>Operational Feasibility:</b> Will the proposed system actually solve the business problem? Will users accept it?</li>
+            <li><b>Schedule Feasibility:</b> Can the system be built in the required timeframe?</li>
+            <li><b>Legal/Political Feasibility:</b> Does the system comply with laws (like GDPR) and internal company politics?</li>
+        </ul>
+
+        <h4>C. Measuring Economic Feasibility</h4>
+        <p>Measured using rigorous Cost-Benefit Analysis metrics:</p>
+        <ul>
+            <li><b>Net Present Value (NPV):</b> Discounts all future cash flows back to today's value to see if the project yields a positive net return over its lifetime.</li>
+            <li><b>Return on Investment (ROI):</b> A percentage showing the overall ratio of net benefits to costs.</li>
+            <li><b>Breakeven Analysis:</b> Calculates exactly how many months/years it will take for the accumulated benefits to pay off the initial development costs.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q3</span><span class="marks">10 marks</span>
+        <div class="q-title">DFD for Retail Clothing Store Selling System</div>
+
+        <h4>A. Context Diagram (Level-0)</h4>
+        <div class="diagram">
+[Customer] ---(Item Request & Payment)---> (0: Retail Selling System)
+(0: Retail Selling System) ---(Receipt & Clothes)---> [Customer]
+(0: Retail Selling System) ---(Daily Sales Total)---> [Management]
+        </div>
+
+        <h4>B. Level-0 Diagram</h4>
+        <div class="diagram">
+[Customer] --(Item Request)--> (1.0 Check Availability)
+(1.0 Check Availability) <--(Stock Level)-- [D1: Inventory]
+(1.0 Check Availability) --(Item Found)--> (2.0 Process Sale)
+
+(2.0 Process Sale) --(Amt Due)--> [Customer]
+[Customer] --(Payment)--> (2.0 Process Sale)
+(2.0 Process Sale) --(Receipt)--> [Customer]
+
+(2.0 Process Sale) --(Sales Details)--> (3.0 Record Transaction)
+(3.0 Record Transaction) --(Txn Data)--> [D2: Sales Ledger]
+(3.0 Record Transaction) --(Deduct Stock)--> [D1: Inventory]
+        </div>
+    </div>
+
+    <div class="group-hdr">📋 SECTION B — 5 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q4</span><span class="marks">5 marks</span>
+        <div class="q-title">Modern Approach to System Analysis and Design</div>
+        <p>Modern approaches recognize that business requirements change rapidly, rendering traditional, rigid Waterfall models obsolete. Modern SAD incorporates:</p>
+        <ul>
+            <li><b>Agile Methodologies:</b> Developing in short sprints, welcoming changing requirements.</li>
+            <li><b>Object-Oriented Development (UML):</b> Reusing code components (classes) rather than writing monolithic structural code.</li>
+            <li><b>Rapid Application Development (RAD):</b> Extensive use of CASE tools and prototyping to slash development time.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q5</span><span class="marks">5 marks</span>
+        <div class="q-title">Rapid Application Development (RAD)</div>
+        <p><b>RAD</b> is a methodology that drastically shrinks the SDLC. It achieves this by heavily involving the user in the design process (JAD sessions), using extensive prototyping, and relying heavily on integrated CASE tools to automatically generate code from models. It sacrifices deep, long-term architectural planning in favor of extreme speed and user satisfaction.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q6</span><span class="marks">5 marks</span>
+        <div class="q-title">Project Initiation & Activities</div>
+        <p><b>Project Initiation</b> is the first step where the project is officially recognized and authorized. Activities include:</p>
+        <ol>
+            <li>Establishing the project initiation team.</li>
+            <li>Establishing a relationship with the customer.</li>
+            <li>Establishing the Project Initiation Plan.</li>
+            <li>Establishing Management Procedures (defining team roles, reporting structures).</li>
+            <li>Creating the Project Charter.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q7</span><span class="marks">5 marks</span>
+        <div class="q-title">Identifying and Selecting IS Project</div>
+        <p>Organizations have limited budgets, so they must prioritize which systems to build.</p>
+        <ol>
+            <li><b>Identify:</b> Requests come from top-down (Management strategic goals) or bottom-up (user departments needing automation).</li>
+            <li><b>Classify and Rank:</b> Analysts evaluate projects based on Value Chain analysis and potential ROI.</li>
+            <li><b>Select:</b> An IT steering committee makes the final decision on whether to allocate resources to the project.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q8</span><span class="marks">5 marks</span>
+        <div class="q-title">Group Interviews</div>
+        <p><b>Group Interview:</b> Interviewing multiple stakeholders (e.g., users, managers, clerks) in the same room simultaneously to gather requirements.</p>
+        <ul>
+            <li><b>Benefits:</b> Much faster than individual interviews. Hear different viewpoints. Synergies occur where one user's comment triggers another user's memory about a missing feature.</li>
+            <li><b>Drawbacks:</b> Hard to schedule. Group dynamics can be toxic (e.g., a junior employee might be afraid to speak up if their strict boss is in the room).</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q9</span><span class="marks">5 marks</span>
+        <div class="q-title">Formatting Forms and Reports Guidelines</div>
+        <p>Proper formatting ensures users can interact with the system efficiently without errors.</p>
+        <ul>
+            <li><b>Meaningful Titles:</b> Clear, specific titles for all forms and reports.</li>
+            <li><b>Meaningful Information:</b> Only display data that is actually needed. No clutter.</li>
+            <li><b>Balance the Layout:</b> Information should be balanced on the screen, not crammed into one corner.</li>
+            <li><b>Easy Navigation System:</b> Clear paths to move forward, backward, or submit data.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q10</span><span class="marks">5 marks</span>
+        <div class="q-title">Maintenance Activities & Types</div>
+        <p>Maintenance happens after deployment to keep the system running.</p>
+        <ul>
+            <li><b>Corrective Maintenance (70%):</b> Fixing critical bugs and errors that were missed during testing.</li>
+            <li><b>Adaptive Maintenance (10%):</b> Changing the system to adapt to a new environment (e.g., upgrading from Windows 10 to Windows 11).</li>
+            <li><b>Perfective Maintenance (15%):</b> Adding new features or improving performance based on user requests.</li>
+            <li><b>Preventive Maintenance (5%):</b> Refactoring code to prevent future errors.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q11</span><span class="marks">5 marks</span>
+        <div class="q-title">Object-Oriented vs Structured Development</div>
+        <p><b>Structured Development</b> treats data and processes as two completely separate entities. You build DFDs for processes and ERDs for data.</p>
+        <p><b>Object-Oriented Development</b> binds data and processes together into "Objects" (Encapsulation). It uses UML (Unified Modeling Language). It is highly modular, making it much easier to reuse code and maintain large, complex systems compared to the rigid structured approach.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q12</span><span class="marks">5 marks</span>
+        <div class="q-title">Short Notes</div>
+        <h4>a. Spiral Model</h4>
+        <p>A risk-driven SDLC model that combines the iterative nature of prototyping with the controlled aspects of the waterfall model. Development spirals outwards through four phases: Planning, Risk Analysis, Engineering (building a prototype), and Evaluation. Heavy focus on risk assessment.</p>
+
+        <h4>b. Decision Table</h4>
+        <p>A matrix representation used in logic design to define complex business rules. It lists all possible conditions in rows, maps out all possible combinations of those conditions (rules) in columns, and indicates the corresponding actions to be taken. It's excellent for ensuring no logical gaps exist in the system logic.</p>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Viva: Advanced Syllabus Questions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#e11d48;--secondary:#f59e0b;--dark:#0f172a;--light:#f8fafc;--text-dark:#1e293b;--text-light:#475569;--bg-color:#f1f5f9}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background-color:var(--bg-color);color:var(--text-dark);line-height:1.7}
+        header{background:linear-gradient(135deg,var(--dark),var(--primary));color:white;padding:3.5rem 2rem;text-align:center;position:relative;overflow:hidden}
+        header::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,0.08) 10%,transparent 10%),radial-gradient(circle,rgba(255,255,255,0.08) 10%,transparent 10%);background-size:30px 30px;background-position:0 0,15px 15px;opacity:.3;animation:moveBg 30s linear infinite}
+        @keyframes moveBg{0%{transform:translate(0,0)}100%{transform:translate(30px,30px)}}
+        h1{font-family:'Outfit',sans-serif;font-size:2.8rem;margin-bottom:.8rem;position:relative;z-index:1}
+        .subtitle{font-size:1.1rem;font-weight:300;opacity:.9;position:relative;z-index:1;max-width:600px;margin:0 auto}
+        .container{max-width:900px;margin:-2.5rem auto 3rem;padding:0 1.5rem;position:relative;z-index:2}
+        .nav-links{display:flex;justify-content:center;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap}
+        .nav-link{padding:.7rem 1.4rem;background:white;color:var(--dark);text-decoration:none;border-radius:8px;font-weight:600;box-shadow:0 4px 6px -1px rgba(0,0,0,.1);transition:all .2s;border:2px solid transparent}
+        .nav-link:hover{border-color:var(--primary);color:var(--primary)}
+        .nav-link.active{background:var(--primary);color:white;border-color:var(--primary)}
+        .unit-header{font-family:'Outfit',sans-serif;font-size:1.8rem;color:var(--dark);margin:2.5rem 0 1.2rem;border-bottom:3px solid var(--primary);padding-bottom:.4rem;display:inline-block}
+        .question-card{background:white;border-radius:14px;padding:1.8rem;margin-bottom:1.2rem;box-shadow:0 8px 12px -3px rgba(0,0,0,.05);border-left:5px solid var(--secondary);transition:all .3s ease}
+        .question-card:hover{transform:translateY(-4px);box-shadow:0 16px 20px -5px rgba(0,0,0,.1);border-left-width:8px}
+        .tag{display:inline-block;padding:.3rem .7rem;border-radius:9999px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.8rem;background-color:var(--light);color:var(--primary);border:1px solid rgba(0,0,0,.05)}
+        .question{font-family:'Outfit',sans-serif;font-size:1.25rem;font-weight:700;color:var(--dark);margin-bottom:.8rem}
+        .answer{font-size:1rem;color:var(--text-light)}
+        .answer p{margin-bottom:.6rem}
+        .answer p:last-child{margin-bottom:0}
+        .highlight{background-color:rgba(245,158,11,.12);color:#b45309;padding:.1rem .3rem;border-radius:4px;font-weight:600}
+        footer{text-align:center;padding:2rem;color:#94a3b8;font-size:.8rem;border-top:1px solid #e2e8f0;margin-top:2rem}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SAD Viva: Advanced Syllabus Questions</h1>
+        <p class="subtitle">Deeper questions within your syllabus — for when the examiner pushes further.</p>
+    </header>
+
+    <div class="container">
+        <div class="nav-links">
+            <a href="sad_viva_simple.html" class="nav-link">1. Simple Recurring</a>
+            <a href="sad_viva_advanced.html" class="nav-link active">2. Advanced Syllabus</a>
+            <a href="sad_viva_out_of_box.html" class="nav-link">3. Out of the Box</a>
+        </div>
+
+        <!-- ==================== UNIT 1 ==================== -->
+        <h2 class="unit-header">Unit 1: Foundations for Systems Development</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 1</span>
+            <div class="question">Why is Maintenance called the most expensive phase of SDLC?</div>
+            <div class="answer"><p>Because it consumes 60-80% of the total IS budget and lasts the entire operational life of the system. Most of this cost goes to <strong>perfective maintenance</strong> (~50%) — adding new features users demand — not fixing bugs. The system must constantly adapt to changing business rules, new regulations, and evolving technology.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1</span>
+            <div class="question">Compare Waterfall and Agile. When would you pick one over the other?</div>
+            <div class="answer"><p><strong>Waterfall</strong>: Sequential, rigid phases, heavy documentation, one final delivery. Best when requirements are clear, stable, and well-understood upfront (e.g., government defense systems). <strong>Agile</strong>: Iterative sprints, minimal documentation, continuous user collaboration, frequent deliveries. Best when requirements change frequently and users need to see progress early (e.g., startup apps). Waterfall struggles when requirements change mid-project; Agile struggles when stakeholders are unavailable for continuous feedback.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1</span>
+            <div class="question">What is the Central Repository in a CASE tool and why is it the most critical component?</div>
+            <div class="answer"><p>The Central Repository is a unified database that stores ALL project artifacts — data dictionaries, models, diagrams, and specifications. It's the most critical because it ensures <strong>consistency</strong> (all team members see the same latest version), prevents <strong>redundancy</strong> (no duplicate definitions), and enables <strong>traceability</strong> (changes to one diagram automatically propagate to related models). Without it, a CASE tool is just a drawing tool.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1</span>
+            <div class="question">What is the Critical Path in project scheduling? Why is it important?</div>
+            <div class="answer"><p>The Critical Path is the longest sequence of dependent tasks in a Network Diagram. It determines the <strong>minimum time</strong> to complete the entire project. Tasks on the critical path have <strong>zero slack</strong> — any delay to them directly delays the whole project. A project manager must monitor critical path tasks most closely. Non-critical path tasks have "float" or slack time.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 1</span>
+            <div class="question">What is the Spiral model's main advantage over Waterfall?</div>
+            <div class="answer"><p>The Spiral model incorporates <strong>explicit risk analysis</strong> at every loop. In each iteration, risks are identified, evaluated, and mitigated before engineering begins. Waterfall has no built-in risk assessment — problems are discovered late during testing. Spiral is ideal for large, mission-critical, high-risk projects where early risk detection saves millions.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 2 ==================== -->
+        <h2 class="unit-header">Unit 2: Planning</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 2</span>
+            <div class="question">Walk me through the NPV calculation process step by step.</div>
+            <div class="answer"><p><strong>Step 1</strong>: Calculate Net Cash Flow for each year = (Benefits − Recurring Costs). <strong>Step 2</strong>: Calculate PV Factor for each year = 1/(1+r)^t where r is the discount rate. <strong>Step 3</strong>: Multiply Net Cash Flow × PV Factor to get Present Value per year. <strong>Step 4</strong>: Sum all PVs. <strong>Step 5</strong>: Subtract the one-time initial cost. If NPV > 0, the project is financially viable. ROI = (Total PV of Benefits − Total PV of Costs) / Total PV of Costs.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2</span>
+            <div class="question">What is Break-Even Analysis and how do you calculate the exact break-even point?</div>
+            <div class="answer"><p>Break-even is the point in time where cumulative discounted benefits equal cumulative discounted costs — the project starts "paying for itself." To find the exact point: identify the year where cumulative PV crosses from negative to positive. Then interpolate: <span class="highlight">Fraction = (Amount still needed at start of year) ÷ (PV of cash flow during that year)</span>. Break-even = Previous year + Fraction.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2</span>
+            <div class="question">Explain Operational Feasibility. Why do projects with good technology still fail?</div>
+            <div class="answer"><p>Operational Feasibility assesses whether users will <strong>actually adopt</strong> the system. Even a technically perfect system fails if users resist it. Reasons include: fear of job loss due to automation, discomfort with new technology, lack of training, political resistance from managers who lose power, and organizational culture that resists change. This is why user involvement during planning is critical.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 2</span>
+            <div class="question">What is a Structured Walkthrough and when does it happen?</div>
+            <div class="answer"><p>A Structured Walkthrough is a formal peer review where the Baseline Project Plan is presented to a Steering Committee or review board. The team walks through the BPP section by section, and reviewers check for feasibility gaps, missing requirements, or unrealistic schedules. It happens at the <strong>end of the Planning phase</strong> — the "gate" that determines if the project moves to Analysis.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 3 ==================== -->
+        <h2 class="unit-header">Unit 3: Analysis</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">Explain all the rules of a valid DFD. What connections are forbidden?</div>
+            <div class="answer"><p>Five forbidden connections: (1) <strong>Entity → Entity</strong>: Data must pass through a process. (2) <strong>Entity → Data Store</strong>: Can't write directly to a DB. (3) <strong>Data Store → Data Store</strong>: Databases can't communicate without a process. (4) <strong>Data Store → Entity</strong>: Data must be processed before sending out. (5) <strong>No Black Holes or Miracles</strong>: Every process must have both inputs AND outputs. Also: Context Diagrams cannot have data stores.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">Explain the concept of "Balancing" between DFD levels.</div>
+            <div class="answer"><p>Balancing means that when you decompose a process from a higher-level DFD into a lower-level DFD, the data flows must be <strong>exactly preserved</strong>. If Process 1.0 in the Level-0 DFD has 2 inputs and 1 output, then the Level-1 DFD that explodes Process 1.0 must also collectively show those same 2 inputs entering and 1 output leaving. No data flows can appear or disappear during decomposition.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">What is the Hawthorne Effect and why is it a problem in Observation?</div>
+            <div class="answer"><p>The Hawthorne Effect is a phenomenon where people <strong>change their behavior when they know they're being observed</strong>. During observation-based requirements gathering, users may work more carefully or differently than normal, giving the analyst an inaccurate picture of actual workflows. To mitigate this, analysts may observe for extended periods until users become comfortable, or use hidden/indirect observation techniques.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">What is Decision Table vs Decision Tree? When do you use each?</div>
+            <div class="answer"><p>Both model complex business logic. A <strong>Decision Table</strong> is a tabular matrix listing all possible condition combinations and their corresponding actions — best for complex logic with many interacting conditions. A <strong>Decision Tree</strong> is a graphical tree showing sequential decisions and outcomes — best for visualizing a clear sequence of choices. Use tables when conditions are independent and numerous; use trees when decisions follow a clear hierarchical path.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">What is an Associative Entity and when do you use it?</div>
+            <div class="answer"><p>An Associative Entity is created to resolve a Many-to-Many (M:N) relationship in an ERD because relational databases cannot directly implement M:N. It becomes a new entity placed between the two original entities, with 1:N relationships to each. Example: Students and Courses have M:N → create "Enrollment" entity with composite key [StudentID, CourseID] plus its own attributes like EnrollDate and Grade.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 3</span>
+            <div class="question">What is BPR (Business Process Reengineering) as a radical method?</div>
+            <div class="answer"><p>BPR is a radical approach to requirements determination where instead of improving the existing system, you <strong>completely rethink and redesign</strong> business processes from scratch. It asks "If we could start from zero, how would we design this process?" It often leads to dramatic improvements but carries high risk because it discards all existing processes and organizational structures.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 4 ==================== -->
+        <h2 class="unit-header">Unit 4: Design</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 4</span>
+            <div class="question">Walk through an example of converting a table from UNF to 3NF.</div>
+            <div class="answer"><p>Consider: ORDER(OrderID, CustName, CustCity, ProductID, ProductName, Qty). <strong>→ 1NF</strong>: Ensure atomic values and a primary key. If one order has multiple products, separate them into individual rows. <strong>→ 2NF</strong>: Remove partial dependencies. CustName and CustCity depend only on OrderID (not ProductID), so move them to a CUSTOMER table. <strong>→ 3NF</strong>: Remove transitive dependencies. CustCity depends on CustName (not directly on OrderID), so it stays with Customer, not Order.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4</span>
+            <div class="question">What are the three usability metrics for assessing Forms and Reports?</div>
+            <div class="answer"><p>The "SAS" framework: <strong>Speed</strong> — how quickly can the user complete a task using the form? <strong>Accuracy</strong> — does the UI prevent user errors through validation, dropdowns, and constraints? <strong>Satisfaction</strong> — does the user find the interface pleasant and intuitive? Good design balances all three, but in critical systems (e.g., hospital), Accuracy takes priority over Speed.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4</span>
+            <div class="question">What formatting rules should you follow when designing reports?</div>
+            <div class="answer"><p>Key rules: (1) <strong>Text left-justified, numbers right-justified</strong> so decimal points align. (2) <strong>Meaningful titles with timestamps</strong> so users know data freshness. (3) <strong>Selective highlighting</strong> — bold/color only for critical info; overuse creates visual clutter. (4) <strong>Consistent layout</strong> — headers, page numbers, and legends in the same position on every page. (5) Group related data with clear section separators.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4</span>
+            <div class="question">What is Dialogue Reversibility and why is it important?</div>
+            <div class="answer"><p>Dialogue Reversibility means providing users a way to go <strong>back to a previous step</strong> in a multi-screen process. A checkout wizard must have "Previous Step" or "Undo" buttons. Without reversibility, a single mistake forces the user to restart the entire process, causing frustration and errors. It's a core principle of user-centered interface design.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 4</span>
+            <div class="question">How do you merge relations after converting ERD to tables?</div>
+            <div class="answer"><p>After converting each entity and relationship to tables, you may end up with redundant tables that share the same primary key. Merging combines these into a single table. Rules: (1) Only merge tables with the <strong>same primary key</strong>. (2) Watch out for synonyms (same data, different names) and homonyms (same name, different data). (3) Never merge if it introduces excessive NULL values, which would indicate a poor design.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 5 ==================== -->
+        <h2 class="unit-header">Unit 5: Implementation & Maintenance</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 5</span>
+            <div class="question">Compare all four installation approaches with their risks and costs.</div>
+            <div class="answer"><p><strong>Direct</strong>: Lowest cost, highest risk — if it fails, there's no fallback. <strong>Parallel</strong>: Highest cost (running two systems), lowest risk — old system is the safety net. <strong>Pilot</strong>: Moderate cost/risk — tests at one site, but if that site has unique conditions, results may not generalize. <strong>Phased</strong>: Moderate cost/risk — gradual rollout, but the transition period is long and maintaining two partial systems is complex.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5</span>
+            <div class="question">What is the difference between Alpha and Beta testing?</div>
+            <div class="answer"><p><strong>Alpha testing</strong> is performed at the <strong>developer's site</strong> by internal testers or a select group of users under controlled conditions. Think "A for At-home." <strong>Beta testing</strong> is performed at the <strong>user's real-world site</strong> under actual operating conditions. Think "B for Beyond." Beta catches issues that controlled lab environments miss — like network latency, diverse hardware, or unexpected user behaviors.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5</span>
+            <div class="question">What is MTBF and what does it indicate about system quality?</div>
+            <div class="answer"><p>MTBF (Mean Time Between Failures) measures the average time a system operates before encountering a failure. A <strong>rapidly increasing MTBF</strong> indicates bugs are being found and fixed effectively — the system is stabilizing. A <strong>flat or decreasing MTBF</strong> signals deep, unresolved structural problems. Project managers track MTBF to decide if a system is ready for release or needs more maintenance.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 5</span>
+            <div class="question">What is the difference between Reverse Engineering and Reengineering?</div>
+            <div class="answer"><p><strong>Reverse Engineering</strong>: Code → Design. Takes existing source code and recreates design documentation (control flow diagrams, data structures). Used when documentation is lost or outdated. <strong>Reengineering</strong>: Code → Improved Code. Reads, analyzes, and then restructures the source code to improve quality, performance, or maintainability without changing external behavior. Think: Reverse = understand; Reengineer = improve.</p></div>
+        </div>
+
+        <!-- ==================== UNIT 6 ==================== -->
+        <h2 class="unit-header">Unit 6: Object-Oriented Development</h2>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">Explain all five relationships in a Class Diagram with examples.</div>
+            <div class="answer"><p><strong>Association</strong> (solid line): Student enrolls in Course — simple "knows about." <strong>Aggregation</strong> (hollow diamond ◇): Department has Professors — weak whole-part; professors exist independently. <strong>Composition</strong> (filled diamond ◆): House has Rooms — strong whole-part; rooms die with house. <strong>Inheritance</strong> (hollow triangle △): Dog IS-A Animal — child inherits parent's attributes. <strong>Dependency</strong> (dashed arrow): Order uses PaymentGateway — temporary usage, not ownership.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">What is the difference between a Class Diagram and an Object Diagram?</div>
+            <div class="answer"><p>A <strong>Class Diagram</strong> is the blueprint — it shows abstract templates with attribute types and method signatures (e.g., Student: name:String, age:int). An <strong>Object Diagram</strong> is a snapshot at a specific moment — it shows concrete instances with actual values (e.g., s1:Student: name="Binesh", age=21). Object diagrams are used to verify that the class model works with real data.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">Draw and explain a Use Case Diagram for a Library Management System.</div>
+            <div class="answer"><p>Actors: <strong>Member</strong>, <strong>Librarian</strong>. Use Cases: "Search Book," "Borrow Book," "Return Book," "Pay Fine," "Add Book" (Librarian only). Relationships: "Borrow Book" <strong>includes</strong> "Verify Membership" (mandatory — must verify before borrowing). "Borrow Book" is <strong>extended by</strong> "Reserve Book" (optional — only if book is unavailable). Librarian <strong>generalizes</strong> Member (can do everything Member can, plus admin tasks).</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">What is the difference between an Activity Diagram and a Sequence Diagram?</div>
+            <div class="answer"><p><strong>Activity Diagram</strong>: Shows the WORKFLOW — step-by-step actions with decision points (diamonds), parallel paths (fork/join bars), and swimlanes for responsibilities. Focus is on "what steps happen and in what order." <strong>Sequence Diagram</strong>: Shows object INTERACTIONS over TIME — lifelines go top to bottom, messages flow between objects. Focus is on "who talks to whom and when." Use Activity for business processes; Sequence for system-level message passing.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">What is the difference between Component and Deployment diagrams?</div>
+            <div class="answer"><p><strong>Component Diagram</strong>: Shows the software architecture — which modules/packages exist and how they depend on each other (e.g., LoginModule depends on AuthService depends on DatabaseConnector). <strong>Deployment Diagram</strong>: Shows the physical architecture — which software components run on which hardware nodes (e.g., WebServer node contains the Frontend, AppServer node contains BusinessLogic, DBServer node contains MySQL). Component = logical; Deployment = physical.</p></div>
+        </div>
+
+        <div class="question-card">
+            <span class="tag">Unit 6</span>
+            <div class="question">Explain Encapsulation vs Abstraction with an example.</div>
+            <div class="answer"><p>They're related but different. <strong>Abstraction</strong> is about WHAT — showing only essential features and hiding complexity. A car's steering wheel abstracts away the rack-and-pinion mechanism. <strong>Encapsulation</strong> is about HOW — bundling data and methods together and restricting direct access using private/public. A class BankAccount encapsulates the balance field as private and only allows access through deposit() and withdraw() methods. Abstraction is the concept; encapsulation is the implementation technique.</p></div>
+        </div>
+
+    </div>
+
+    <footer>
+        SAD Viva — Advanced Syllabus Questions | System Analysis & Design (CSC315) | All 6 Units Covered
+    </footer>
+</body>
+</html>

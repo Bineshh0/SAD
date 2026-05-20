@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6 — Object-Oriented Development | Detailed Notes</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#d4d4d4;line-height:1.8;padding:20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:1.8rem;background:linear-gradient(135deg,#a78bfa,#c4b5fd);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px;text-align:center}
+.sub{text-align:center;color:#666;font-size:.85rem;margin-bottom:30px}
+h2{color:#a78bfa;font-size:1.25rem;margin:28px 0 12px;padding:10px 16px;background:#a78bfa10;border-left:4px solid #a78bfa;border-radius:0 8px 8px 0}
+h3{color:#c4b5fd;font-size:1.05rem;margin:20px 0 8px}
+h4{color:#ddd6fe;font-size:.95rem;margin:14px 0 6px}
+p{margin-bottom:10px;font-size:.92rem}
+ul,ol{padding-left:22px;margin-bottom:12px;font-size:.92rem}
+li{margin-bottom:6px}
+.def{background:#12121a;border:1px solid #1e1e30;border-radius:10px;padding:14px 18px;margin:12px 0;font-size:.9rem}
+.def strong{color:#c4b5fd}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin:12px 0}
+th,td{padding:10px;border:1px solid #1e1e30;text-align:left}
+th{background:#1a1a2e;color:#c4b5fd;font-weight:600}
+tr:nth-child(even){background:#0e0e18}
+pre{background:#0e0e18;padding:14px;border-radius:8px;font-size:.82rem;overflow-x:auto;border:1px solid #1e1e30;color:#d4d4d4;font-family:'Courier New',monospace;margin:10px 0}
+footer{text-align:center;padding:30px;color:#444;font-size:.8rem;margin-top:30px}
+
+.nav-menu { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; background: #12121a; padding: 12px; border-radius: 8px; border: 1px solid #1e1e30; flex-wrap: wrap; }
+.nav-menu a { color: #67e8f9; text-decoration: none; font-size: 0.9rem; padding: 6px 12px; border-radius: 4px; background: #0a0a0f; border: 1px solid #22d3ee40; transition: all 0.2s; }
+.nav-menu a:hover { background: #22d3ee20; color: #fff; }
+.nav-menu a.active { background: #22d3ee; color: #0a0a0f; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav-menu">
+    <a href="detailed_notes.html" class="active">Detailed Notes</a>
+    <a href="study_oriented_notes.html">Study Oriented Notes</a>
+    <a href="concise_revision.html">Concise Revision</a>
+    <a href="important_questions.html">Important Questions</a>
+</div>
+<h1>🔮 Unit 6: Object-Oriented Analysis & Design</h1>
+<p class="sub">Detailed Notes — System Analysis and Design (CSC315) | 6 Teaching Hours</p>
+
+<!-- OOAD INTRODUCTION -->
+<h2>6.1 Object-Oriented Analysis and Design (OOAD)</h2>
+
+<div class="def">
+<strong>OOAD</strong> stands for Object-Oriented Analysis and Design. It is a software engineering approach that focuses on modeling real-world objects and their interactions. OOAD is based on the principles of object-oriented programming — encapsulation, inheritance, and polymorphism. It is iterative, incremental, and uses models to represent the system being developed.
+</div>
+
+<h3>6.1.1 Basic Characteristics of Object-Oriented Systems</h3>
+<table>
+<tr><th>Characteristic</th><th>Description</th></tr>
+<tr><td><strong>Modularity</strong></td><td>Break down complex systems into smaller, manageable components (objects).</td></tr>
+<tr><td><strong>Encapsulation</strong></td><td>Hide internal details and expose only necessary information to other components. Data and methods are bundled together inside an object.</td></tr>
+<tr><td><strong>Inheritance</strong></td><td>Reusability of code and characteristics through a hierarchy of classes. A child class inherits attributes and methods from a parent class.</td></tr>
+<tr><td><strong>Polymorphism</strong></td><td>The ability to use a single interface to represent different forms and behaviors. A method can behave differently in different classes.</td></tr>
+<tr><td><strong>Abstraction</strong></td><td>Represent real-world entities while ignoring unnecessary details. Focus only on what is essential.</td></tr>
+<tr><td><strong>Identity</strong></td><td>Each object has a unique identity that distinguishes it from other objects, often assigned through a reference or memory address.</td></tr>
+</table>
+
+<h3>6.1.2 OOAD vs Structured Design</h3>
+<table>
+<tr><th>Aspect</th><th>Structured Design</th><th>OOAD</th></tr>
+<tr><td>Approach</td><td>Procedural / Top-down decomposition</td><td>Modular / Bottom-up with objects</td></tr>
+<tr><td>Focus</td><td>Processes and functions</td><td>Objects (data + behavior together)</td></tr>
+<tr><td>Reusability</td><td>Low — functions tied to specific context</td><td>High — inheritance and polymorphism enable reuse</td></tr>
+<tr><td>Flexibility</td><td>Rigid — hard to adapt to changes</td><td>Flexible and scalable for changing requirements</td></tr>
+<tr><td>Complexity</td><td>Hard to manage in large systems</td><td>Managed through encapsulation and abstraction</td></tr>
+<tr><td>Diagrams</td><td>DFDs, ER Diagrams, Structure Charts</td><td>UML: Use Case, Class, Sequence, Activity, State</td></tr>
+</table>
+
+<!-- UML -->
+<h2>6.2 Introduction to Unified Modeling Language (UML)</h2>
+
+<div class="def">
+<strong>UML</strong> (Unified Modeling Language) is a standardized visual language that facilitates communication and understanding across the software development lifecycle. It provides a set of notations and diagrams to model software systems, making them easier to design, implement, and maintain. UML was developed to help system developers specify, visualize, construct, and document the artifacts of software systems.
+</div>
+
+<h3>Why Use UML?</h3>
+<ul>
+<li>Provides a ready-to-use, expressive visual modeling language</li>
+<li>Independent of particular programming languages and development processes</li>
+<li>Provides extensibility and specialization mechanisms</li>
+<li>Supports higher-level development concepts such as collaborations, frameworks, patterns, and components</li>
+<li>Integrates best practices from the software engineering community</li>
+</ul>
+
+<h3>Benefits of UML</h3>
+<ul>
+<li><strong>Clarity and Understanding:</strong> Common language and visual representation enhancing communication</li>
+<li><strong>Design Visualization:</strong> Aids in visualizing and conceptualizing complex systems</li>
+<li><strong>Documentation and Maintenance:</strong> Comprehensive documentation for system maintenance and updates</li>
+<li><strong>Team Collaboration:</strong> Stakeholders can share and refine their ideas and requirements effectively</li>
+</ul>
+
+<h3>6.2.1 UML Diagram Categories</h3>
+<table>
+<tr><th>Category</th><th>Purpose</th><th>Diagram Types</th></tr>
+<tr><td><strong>Structural Diagrams</strong></td><td>Show the static structure of the system and its parts — what ARE the objects and how ARE they related.</td><td>Class, Object, Component, Deployment</td></tr>
+<tr><td><strong>Behavioral Diagrams</strong></td><td>Show the dynamic behavior — how objects INTERACT and CHANGE over time.</td><td>Use Case, Activity, Sequence, State</td></tr>
+</table>
+
+<!-- STRUCTURAL DIAGRAMS -->
+<h2>6.3 Structural Diagrams</h2>
+
+<h3>6.3.1 Class Diagram</h3>
+<div class="def">
+A <strong>Class Diagram</strong> illustrates the static structure of a system, showing its classes, their attributes, methods (operations), and the relationships between them. It is the central modeling technique that runs through nearly all OO methods.
+</div>
+
+<h4>A Class Notation consists of three parts:</h4>
+<ol>
+<li><strong>Class Name:</strong> Appears in the first partition (top section).</li>
+<li><strong>Attributes:</strong> Appear in the second partition. The attribute type is shown after the colon. Example: <code>- owner: String</code></li>
+<li><strong>Operations (Methods):</strong> Appear in the third partition. Return type is shown after the colon. Example: <code>+ deposit(amount: Double): Boolean</code></li>
+</ol>
+
+<h4>Visibility of Class Members:</h4>
+<table>
+<tr><th>Symbol</th><th>Visibility</th><th>Meaning</th></tr>
+<tr><td><code>+</code></td><td>Public</td><td>Accessible from anywhere</td></tr>
+<tr><td><code>-</code></td><td>Private</td><td>Accessible only within the class itself</td></tr>
+<tr><td><code>#</code></td><td>Protected</td><td>Accessible from the class and its subclasses</td></tr>
+<tr><td><code>~</code></td><td>Package</td><td>Accessible within the same package</td></tr>
+</table>
+
+<h4>Class Diagram Example (BankAccount):</h4>
+<pre>
+┌──────────────────────────┐
+│       BankAccount        │
+├──────────────────────────┤
+│ - owner: String          │
+│ - balance: Double        │
+├──────────────────────────┤
+│ + deposit(amt: Double)   │
+│ - withdraw(amt: Double)  │
+└──────────────────────────┘
+</pre>
+
+<h4>Relationships in Class Diagrams:</h4>
+<table>
+<tr><th>Relationship</th><th>Symbol</th><th>Meaning</th></tr>
+<tr><td><strong>Association</strong></td><td>Solid line</td><td>Two classes are related. E.g., Student "enrolls in" Course.</td></tr>
+<tr><td><strong>Aggregation</strong></td><td>Hollow diamond ◇</td><td>"Has-a" relationship (weak). The part can exist independently. E.g., Department has Professors.</td></tr>
+<tr><td><strong>Composition</strong></td><td>Filled diamond ◆</td><td>"Has-a" relationship (strong). The part cannot exist without the whole. E.g., House has Rooms (destroy house = destroy rooms).</td></tr>
+<tr><td><strong>Inheritance</strong></td><td>Hollow triangle △</td><td>"Is-a" relationship. Child inherits from Parent. E.g., Student IS a Person.</td></tr>
+<tr><td><strong>Dependency</strong></td><td>Dashed arrow</td><td>One class depends on another temporarily. E.g., Order depends on PaymentGateway.</td></tr>
+</table>
+
+<h3>6.3.2 Object Diagram</h3>
+<div class="def">
+An <strong>Object Diagram</strong> represents a specific instance of a class diagram at a certain moment in time. It shows a snapshot of the detailed state of a system at a point in time.
+</div>
+<p>The difference is that a class diagram represents an abstract model consisting of classes and their relationships. However, an object diagram represents a concrete instance at a particular moment. Useful when you need to understand the interactions between objects in a particular system.</p>
+
+<h3>6.3.3 Component Diagram</h3>
+<div class="def">
+A <strong>Component Diagram</strong> depicts how components are wired together to form larger components or software systems. It illustrates the architectures of the software components and the dependencies between them. It provides a high-level view of the components and how they interact.
+</div>
+
+<h3>6.3.4 Deployment Diagram</h3>
+<div class="def">
+A <strong>Deployment Diagram</strong> helps model the physical aspect of an OO software system. It illustrates the physical deployment of software components within a hardware environment. It shows the architecture of the system as distribution of software artifacts to deployment targets (hardware nodes).
+</div>
+
+<!-- BEHAVIORAL DIAGRAMS -->
+<h2>6.4 Behavioral Diagrams</h2>
+
+<h3>6.4.1 Use Case Diagram</h3>
+<div class="def">
+A <strong>Use Case Diagram</strong> visually represents the interactions and relationships between different actors (users or external systems) and the various use cases (functional requirements) of a system. It provides a high-level view of how the system is expected to behave.
+</div>
+
+<h4>Key Notations:</h4>
+<table>
+<tr><th>Notation</th><th>Symbol</th><th>Description</th></tr>
+<tr><td><strong>Actor</strong></td><td>Stick figure</td><td>External entity that interacts with the system. Named by noun. Triggers use cases. Can be a person, another system, or hardware device.</td></tr>
+<tr><td><strong>Use Case</strong></td><td>Oval / Ellipse</td><td>A specific functionality the system can perform. Named by Verb + Noun (e.g., "Place Order", "Register Course").</td></tr>
+<tr><td><strong>Association</strong></td><td>Solid line</td><td>Connects actors to use cases, showing communication.</td></tr>
+<tr><td><strong>System Boundary</strong></td><td>Rectangle</td><td>A rectangle enclosing all use cases, representing the scope of the system.</td></tr>
+</table>
+
+<h4>Use Case Relationships:</h4>
+<table>
+<tr><th>Relationship</th><th>Symbol</th><th>Meaning</th><th>Memory Trick</th></tr>
+<tr><td><strong>Include</strong></td><td>Dashed arrow → included UC, label «include»</td><td>The base use case ALWAYS invokes the included use case. It is mandatory. Represents reuse of functionality.</td><td>Include = "I MUST do this"</td></tr>
+<tr><td><strong>Extend</strong></td><td>Dashed arrow → base UC, label «extend»</td><td>The extending use case may optionally add behavior to the base use case. The base is complete without it.</td><td>Extend = "I CAN do this (optional)"</td></tr>
+<tr><td><strong>Generalization</strong></td><td>Solid arrow with hollow triangle</td><td>A parent-child relationship where the child use case enhances the parent use case.</td><td>Is-a relationship between use cases</td></tr>
+</table>
+
+<h4>Use Case Diagram Example:</h4>
+<pre>
+  ┌──────────── Library System ────────────┐
+  │                                         │
+  │   ( Search Books )                      │
+  │       │                                 │
+  │   ( Borrow Book ) ---«include»---→ ( Login ) │
+  │       │                                 │
+  │   ( Return Book ) ---«extend»---→ ( Pay Fine ) │
+  │                                         │
+  │   ( Manage Inventory )                  │
+  └─────────────────────────────────────────┘
+  [User]──────────┘  │               [Librarian]──┘
+</pre>
+
+<h3>6.4.2 Activity Diagram</h3>
+<div class="def">
+<strong>Activity Diagrams</strong> are graphical representations of workflows of stepwise activities and actions with support for choice, iteration, and concurrency. They describe the flow of control of the target system, such as exploring complex business rules and operations, describing use cases, and business processes.
+</div>
+
+<h3>6.4.3 Sequence Diagram</h3>
+<div class="def">
+A <strong>Sequence Diagram</strong> depicts the interaction among objects during certain periods of time. It shows the order of interactions between objects arranged in a time sequence (top to bottom). Key concepts:
+</div>
+
+<ul>
+<li><strong>Activation:</strong> The time period during which an object performs an operation (shown as a thin rectangle on the lifeline).</li>
+<li><strong>Messages:</strong> The means by which objects communicate.
+  <ul>
+  <li><strong>Synchronous Message (solid arrowhead):</strong> Caller WAITS for the receiver to finish before continuing.</li>
+  <li><strong>Asynchronous Message (open arrowhead):</strong> Caller does NOT wait; it continues immediately.</li>
+  <li><strong>Simple Message:</strong> Transfers control without describing communication details.</li>
+  </ul>
+</li>
+</ul>
+
+<h4>Sequence Diagram Example (Borrow Book):</h4>
+<pre>
+  User          System         BookDB        Librarian
+   │               │              │              │
+   │──Search("X")─→│              │              │
+   │               │──Query──────→│              │
+   │               │←──Results────│              │
+   │←──Show List───│              │              │
+   │──Borrow(B1)──→│              │              │
+   │               │──CheckAvail─→│              │
+   │               │←──Available──│              │
+   │               │──Notify──────────────────→  │
+   │←──Confirmed───│              │              │
+   ▼               ▼              ▼              ▼ (time)
+</pre>
+
+<h3>6.4.4 State Diagram</h3>
+<div class="def">
+A <strong>State Diagram</strong> depicts the various state transitions or changes an object can experience during its lifetime, along with the events that cause those transitions.
+</div>
+
+<ul>
+<li><strong>State:</strong> A condition during the life of an object during which it satisfies some conditions, performs some actions, or waits for some events. Shown as a rectangle with rounded corners.</li>
+<li><strong>State Transition:</strong> The change in attribute values or links. Shown as a solid arrow with a guard condition and action.</li>
+<li><strong>Event:</strong> Something that takes place at a certain point in time, triggering a transition.</li>
+</ul>
+
+<h4>State Diagram Example (Library Book):</h4>
+<pre>
+  [●]──→ (Available) ──borrow──→ (Borrowed) ──return──→ (Available)
+                                     │
+                              overdue │
+                                     ▼
+                               (Overdue) ──pay fine & return──→ (Available)
+                                     │
+                               lost   │
+                                     ▼
+                                (Lost) ──→ [●] (end)
+</pre>
+
+<footer>
+Unit 6 Detailed Notes — System Analysis and Design (CSC315)
+</footer>
+</div>
+</body>
+</html>

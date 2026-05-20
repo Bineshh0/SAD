@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAD Board Question 2080 - Solved</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0a0a1a; color: #d1d5db; line-height: 1.8; padding: 30px; }
+        .wrap { max-width: 900px; margin: auto; }
+        h1 { text-align: center; font-size: 1.8em; padding: 24px; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; border-radius: 16px; margin-bottom: 10px; letter-spacing: -0.5px; }
+        .subtitle { text-align: center; color: #888; margin-bottom: 20px; font-style: italic; }
+        .group-hdr { text-align: center; font-size: 1.4em; color: #f59e0b; margin: 30px 0 10px; padding: 12px; border: 2px solid #f59e0b; border-radius: 12px; background: rgba(245, 158, 11, 0.05); }
+        .q-card { background: #18182f; border: 1px solid #2d2d4a; border-radius: 14px; padding: 22px 26px; margin: 22px 0; transition: border-color .3s; }
+        .q-card:hover { border-color: #ec4899; }
+        .q-num { display: inline-block; background: linear-gradient(135deg, #f59e0b, #ec4899); color: #fff; font-weight: 700; padding: 4px 14px; border-radius: 20px; font-size: .85em; margin-bottom: 4px; }
+        .marks { display: inline-block; background: #8b5cf6; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: .8em; margin-left: 8px; }
+        .q-title { color: #f59e0b; font-size: 1.1em; font-weight: 700; margin: 8px 0 14px; }
+        h4 { color: #ec4899; margin: 16px 0 8px; font-size: 1em; }
+        p { margin: 8px 0; text-align: justify; }
+        b { color: #fbbf24; }
+        em { color: #34d399; font-style: normal; }
+        ul, ol { margin: 8px 0 8px 22px; }
+        li { margin: 4px 0; }
+        .def { background: linear-gradient(135deg, #451a03, #4c1d95); padding: 14px 18px; border-radius: 10px; margin: 10px 0; border-left: 4px solid #ec4899; }
+        .solve { background: #1a1a3e; border: 1px solid #3b3b5e; padding: 14px; border-radius: 10px; margin: 10px 0; overflow-x: auto;}
+        .result { background: #14532d; border: 1px solid #22c55e; padding: 10px 14px; border-radius: 8px; margin: 10px 0; color: #86efac; font-weight: 600; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin: 14px 0; border-radius: 10px; overflow: hidden; }
+        th { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; padding: 10px; font-size: .9em; }
+        td { padding: 8px 10px; border: 1px solid #2d2d4a; background: #1a1a30; font-size: .9em; text-align: center; }
+        tr:nth-child(even) td { background: #1f1f3a; }
+        pre { background: #111128; padding: 14px; border-radius: 8px; overflow-x: auto; font-family: 'Courier New', monospace; color: #93c5fd; font-size: 0.95em; margin: 10px 0; border: 1px solid #2d2d4a; }
+        .diagram { border: 2px dashed #4b5563; padding: 20px; text-align: center; margin: 15px 0; border-radius: 10px; background: #111827; font-family: monospace; color: #6ee7b7; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>🚀 SAD Board Question 2080 — Solved</h1>
+    <p class="subtitle">System Analysis and Design (CSC315)</p>
+
+    <div class="group-hdr">📋 SECTION A — 10 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q1</span><span class="marks">10 marks</span>
+        <div class="q-title">SDLC, Waterfall Problems, and Agile Development</div>
+        
+        <h4>A. Activities at the heart of SDLC</h4>
+        <p>The core of the SDLC is <b>Analysis</b> (understanding what the system must do by gathering requirements) and <b>Design</b> (deciding how the system will fulfill those requirements by modeling data and processes).</p>
+
+        <h4>B. Problems with Traditional Waterfall SDLC</h4>
+        <ul>
+            <li><b>Rigid Progression:</b> Once a phase is completed, it's very difficult and costly to go back and change previous decisions.</li>
+            <li><b>Late Testing:</b> Testing occurs very late in the cycle. If core design flaws are found, the project may fail entirely.</li>
+            <li><b>Delayed Value:</b> The customer does not see a working product until the very end of the project.</li>
+            <li><b>Documentation Heavy:</b> Relies heavily on thick, static specification documents rather than adapting to changing user needs.</li>
+        </ul>
+
+        <h4>C. Agile Development</h4>
+        <p>Agile is an iterative and incremental approach to software development. Instead of building the whole system at once, it breaks the project into small, usable chunks (sprints) delivered every 1-4 weeks. It prioritizes individuals and interactions over processes, working software over comprehensive documentation, and responding to change over following a strict plan.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q2</span><span class="marks">10 marks</span>
+        <div class="q-title">Balancing DFDs & Online Movie Rental System</div>
+
+        <h4>A. Balancing DFDs</h4>
+        <p>Balancing refers to the conservation of inputs and outputs between different levels of a DFD. When a process in a Level-0 DFD is exploded into a Level-1 DFD, the exact same external data flows coming into and out of that specific process must be preserved in the child diagram. No new external data flows can magically appear or disappear.</p>
+
+        <h4>B. Context Diagram (Level-0 Concept)</h4>
+        <div class="diagram">
+[User] --(Registration Data)--> ( 0: Online Movie Rental System )
+( 0: Online Movie Rental System ) --(Subscription Confirmation)--> [User]
+
+[User] --(Movie Request/Payment)--> ( 0: Online Movie Rental System )
+( 0: Online Movie Rental System ) --(Video Stream)--> [User]
+
+( 0: Online Movie Rental System ) --(Transaction Details)--> [Bank]
+[Bank] --(Payment Status)--> ( 0: Online Movie Rental System )
+        </div>
+
+        <h4>C. Level-0 DFD (Explosion)</h4>
+        <div class="diagram">
+[User] --(Credentials)--> ( 1.0 Manage Account ) --(Account Info)--> [D1: Users]
+( 1.0 Manage Account ) --(Status)--> [User]
+
+[User] --(Search Query)--> ( 2.0 Browse Movies ) <--(Movie Data)-- [D2: Movies]
+( 2.0 Browse Movies ) --(Results)--> [User]
+
+[User] --(Payment)--> ( 3.0 Process Rent ) --(Txn Data)--> [Bank]
+( 3.0 Process Rent ) --(Payment Status)--> [D3: Transactions]
+( 3.0 Process Rent ) --(Auth Token)--> ( 4.0 Stream Movie )
+
+( 4.0 Stream Movie ) <--(Video File)-- [D2: Movies]
+( 4.0 Stream Movie ) --(Streamed Data)--> [User]
+        </div>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q3</span><span class="marks">10 marks</span>
+        <div class="q-title">Physical Database Design</div>
+
+        <h4>A. What is Physical Database Design?</h4>
+        <p>It is the process of translating the logical data model (ER diagrams) into specific database structures (tables, columns, data types) optimized for a specific Database Management System (DBMS) like MySQL or Oracle.</p>
+
+        <h4>B. Why is it important?</h4>
+        <p>It ensures data integrity, enforces security rules, and, most importantly, <b>optimizes performance</b>. Decisions made here regarding indexing, partitioning, and denormalization dictate how fast queries will run and how much storage the system will consume.</p>
+
+        <h4>C. Logical vs Physical Database Design</h4>
+        <table>
+            <tr><th>Logical Design</th><th>Physical Design</th></tr>
+            <tr><td>DBMS independent (theoretical model).</td><td>DBMS dependent (tailored to MySQL, Oracle, etc.).</td></tr>
+            <tr><td>Focuses on business requirements and entity relationships.</td><td>Focuses on performance, storage, and retrieval optimization.</td></tr>
+            <tr><td>Uses Entities, Attributes, and Relationships.</td><td>Uses Tables, Columns, Primary/Foreign Keys, and Data Types.</td></tr>
+            <tr><td>Highly normalized (usually to 3NF).</td><td>May involve intentional denormalization for faster read speeds.</td></tr>
+        </table>
+    </div>
+
+    <div class="group-hdr">📋 SECTION B — 5 Marks Each</div>
+
+    <div class="q-card">
+        <span class="q-num">Q4</span><span class="marks">5 marks</span>
+        <div class="q-title">Project Manager Activities during Planning</div>
+        <ul>
+            <li><b>Defining Scope:</b> Clearly stating what the system will and will not do.</li>
+            <li><b>Creating the Work Breakdown Structure (WBS):</b> Dividing the project into manageable tasks.</li>
+            <li><b>Estimating Resources:</b> Determining the budget, personnel, and hardware needed.</li>
+            <li><b>Scheduling:</b> Creating Gantt charts and PERT diagrams to set timelines.</li>
+            <li><b>Risk Management:</b> Identifying potential risks and creating mitigation strategies.</li>
+            <li><b>Developing Baseline Project Plan (BPP):</b> Finalizing the blueprint that will guide the execution phase.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q5</span><span class="marks">5 marks</span>
+        <div class="q-title">Corporate Strategic Planning Steps</div>
+        <ol>
+            <li><b>Define the Mission Statement:</b> Establish the core purpose and values of the organization.</li>
+            <li><b>Assess the Environment (SWOT Analysis):</b> Analyze internal Strengths/Weaknesses and external Opportunities/Threats.</li>
+            <li><b>Set Goals and Objectives:</b> Define broad goals and specific, measurable objectives.</li>
+            <li><b>Develop Strategy:</b> Formulate plans to achieve the objectives.</li>
+            <li><b>Align Information Systems:</b> Determine which IS projects are necessary to support the newly defined corporate strategies.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q6</span><span class="marks">5 marks</span>
+        <div class="q-title">Feasibility Study (Economic & Schedule)</div>
+        <p><b>Feasibility Study:</b> An assessment to determine if a proposed system makes sense to build for the organization given its resources and constraints.</p>
+        <ul>
+            <li><b>Economic Feasibility (Cost-Benefit Analysis):</b> Determines if the financial benefits of the new system outweigh the development and operational costs. Uses metrics like ROI, NPV, and Breakeven analysis.</li>
+            <li><b>Schedule Feasibility:</b> Assesses whether the project can be completed within the required timeframe and deadlines mandated by the business environment.</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q7</span><span class="marks">5 marks</span>
+        <div class="q-title">Requirements Determination & Worker Observation</div>
+        <p><b>Traditional Methods:</b> Interviews, Questionnaires, Document Analysis, and Observation.</p>
+        <h4>Observing Workers</h4>
+        <p><b>Advantages:</b> Provides highly accurate data on how tasks are <i>actually</i> performed (as opposed to how managers <i>think</i> they are performed). Reveals informal procedures and workarounds.</p>
+        <p><b>Pitfalls:</b> The Hawthorne Effect — workers may alter their normal behavior (work faster or follow ignored rules) simply because they know they are being watched, skewing the data.</p>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q8</span><span class="marks">5 marks</span>
+        <div class="q-title">ER Diagram: Students, Programs, Courses</div>
+        <div class="diagram">
+[ Program ] 1 ---------- M [ Student ]
+  |                            |
+  | (has)                      | (enrolls in)
+  |                            |
+  M                            M
+[ Course  ] M ---------- M [ Course_Enrollment ]
+
+Entities & Attributes:
+- Student (StudentID PK, Name, DOB)
+- Program (ProgramID PK, Title, Duration)
+- Course (CourseID PK, Title, Credits)
+- Course_Enrollment is an associative entity to resolve M:N relationship between Student and Course.
+        </div>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q9</span><span class="marks">5 marks</span>
+        <div class="q-title">Methods for Interacting with Systems</div>
+        <ul>
+            <li><b>Command Line Interface (CLI):</b> Users type explicit text commands (e.g., MS-DOS, Linux Terminal). Fast for experts, hard for novices.</li>
+            <li><b>Menu-Driven Interface:</b> Users navigate through hierarchical lists of options (e.g., ATM machines).</li>
+            <li><b>Form Fill-In:</b> Users enter data into designated text boxes (e.g., web registration pages).</li>
+            <li><b>Graphical User Interface (GUI):</b> Uses icons, windows, and pointers (e.g., Windows OS, mobile apps). Intuitive and standard.</li>
+            <li><b>Natural Language:</b> Voice or text interactions using conversational language (e.g., Siri, Chatbots).</li>
+        </ul>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q10</span><span class="marks">5 marks</span>
+        <div class="q-title">Major Activities of System Maintenance</div>
+        <p>Maintenance occurs after the system is deployed. Activities include:</p>
+        <ol>
+            <li><b>Obtaining Maintenance Requests:</b> Receiving bug reports or feature requests from users.</li>
+            <li><b>Transforming Requests into Changes:</b> Analyzing the request to understand its impact on the existing system.</li>
+            <li><b>Designing Changes:</b> Updating the system blueprints (DFDs, ERDs) to accommodate the change.</li>
+            <li><b>Implementing Changes:</b> Modifying the code, testing it thoroughly, and deploying the update.</li>
+        </ol>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q11</span><span class="marks">5 marks</span>
+        <div class="q-title">Class Diagram Example</div>
+        <p>A Class Diagram is a structural UML diagram that maps out the system's classes, their attributes, methods, and relationships.</p>
+        <div class="diagram">
++-------------------------+
+|        Customer         |
++-------------------------+
+| - custID: int           |
+| - name: string          |
+| - email: string         |
++-------------------------+
+| + placeOrder()          |
+| + checkHistory()        |
++-------------------------+
+           | 1
+           |
+           | places
+           |
+           v 0..*
++-------------------------+
+|         Order           |
++-------------------------+
+| - orderID: int          |
+| - date: Date            |
+| - totalAmount: float    |
++-------------------------+
+| + calculateTotal()      |
+| + processPayment()      |
++-------------------------+
+        </div>
+    </div>
+
+    <div class="q-card">
+        <span class="q-num">Q12</span><span class="marks">5 marks</span>
+        <div class="q-title">Short Notes</div>
+        <h4>a. Network Diagram</h4>
+        <p>A visual representation of project tasks and their dependencies. Used heavily in project scheduling (like PERT/CPM diagrams) to identify the critical path—the sequence of dependent tasks that dictates the shortest possible project duration.</p>
+
+        <h4>b. Structural and Behavioral Diagrams</h4>
+        <p>In UML, <b>Structural Diagrams</b> (e.g., Class Diagrams, Component Diagrams) show the static architecture of the system—what elements exist and how they are connected. <b>Behavioral Diagrams</b> (e.g., Use Case Diagrams, Sequence Diagrams, State Diagrams) show the dynamic operation of the system—how elements interact and change state over time.</p>
+    </div>
+
+</div>
+</body>
+</html>
